@@ -12,8 +12,10 @@ I joined ZYGO in the middle of February 2026 as a freelance marketing lead. ZYGO
 
 One of my first jobs was to write the press release for the seed round. The last story I worked on, in November, was [ZYGO's first proof of concept](https://www.zygo.be/news/puma-protector-first-project). Everything in between went into ongoing online visibility, some operational support and a marketing foundation the team could run itself.
 
-> As our freelance marketing consultant, Kjell helped us get our PR strategy on track. He knows what works in 2026 and set us up with the right tooling, so we can keep building our communication and branding ourselves.
-> <cite>Arne Depuydt, co-founder and CTO of ZYGO</cite>
+<figure class="testimonial">
+  <blockquote>As our freelance marketing consultant, Kjell helped us get our PR strategy on track. He knows what works in 2026 and set us up with the right tooling, so we can keep building our communication and branding ourselves.</blockquote>
+  <figcaption><strong>Arne Depuydt</strong><span>Co-founder and CTO of ZYGO</span></figcaption>
+</figure>
 
 ## The launch: one description of ZYGO, a new website and two press releases
 
