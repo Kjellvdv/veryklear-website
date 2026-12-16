@@ -33,21 +33,21 @@ A week after the seed release came a second one, in which ZYGO and inMotion Robo
 
 ## Online visibility: new pages, three LinkedIn accounts and one story everywhere
 
-After the launch, the site grew each time the company needed something new: a fuller Protector page, an about page, careers, and later an investor page. Careers turned out to be the surprise. Between April and late June it was the second-busiest page after the homepage, with the AI engineer role right behind it. And ZYGO did grow that year, from seven desks to sixteen, so welcome posts for new colleagues, and posts written with them, became part of the plan too.
+After the launch, the site expanded whenever the company needed a new page, an investor page among them, and got fine-tuned along the way with a custom cookie banner and forms. Careers turned out to be the surprise: between April and late June it was the second-busiest page after the homepage, with the AI engineer role right behind it. And ZYGO did grow that year, from seven desks to sixteen, so posts welcoming new colleagues became part of the plan too.
 
-On LinkedIn, ZYGO published from three accounts: the company page, Erik's and Arne's. All three started from a small following, so we decided early to build the founders' profiles alongside the company's, each with its own content plan. Erik wrote about business development and fundraising, and Arne about the platform and the engineering calls behind it. The company page covered ZYGO itself, from Hannover Messe and Security Essen to the Rising Star final in Deloitte's Technology Fast 50, plus the robot footage I filmed with the team, which drew some of the widest reach ZYGO got. Most of the longer pieces behind those posts started with interviews, like the blog on [what AI-native engineering looks like at ZYGO](https://www.zygo.be/news/engineering-at-zygo).
+On LinkedIn, ZYGO published from three accounts: the company page, Erik's and Arne's. All three started from a small following, so we decided early to build the founders' profiles alongside the company's, each with its own content plan. Erik wrote about business development and fundraising, Arne about the platform and the engineering calls behind it, and the company page about ZYGO itself, including the robot footage I filmed with the team, which drew some of the widest reach ZYGO got. I also supported the team with content before and after events such as Hannover Messe and Deloitte's Rising Star final. And most of the longer pieces started with interviews, like the blog on [what AI-native engineering looks like at ZYGO](https://www.zygo.be/news/engineering-at-zygo).
 
 ![A ZYGO LinkedIn post quoting Arne, CTO: most robotics companies build the best robot, we connect the best ones](./zygo/linkedin-post-best-robot-vs-best-platform.jpg)
 
-The story also had to hold up on pages ZYGO didn't write. So I reviewed inMotion Robotic's brochure before it went out, got an outdated profile on an investor network corrected, and put ZYGO's product names in a one-page list of definitions anyone on the team can check.
+The story also had to hold up on pages ZYGO didn't write, so I checked how partners described ZYGO and put the product names in a one-page list of definitions.
 
 The audience grew along the way, from a small base: the company page went from 435 to 922 followers over the year, and Google search sent 2,060 visits to the site from late February. But numbers like these stall the month nobody posts, so the last weeks went into making sure somebody would.
 
 ## The tracking: one CRM, a Monday overview and a quarterly report
 
-In April, ZYGO's relationships still lived in the founders' inboxes: 120 companies they had been in touch with over the past six months, which I pulled out of Arne's email. I moved them into Attio, with separate lists for sales, recruiting, press, and partners and suppliers. Then I connected the website's contact form to it, so new contacts landed in the right list on their own.
+In April, ZYGO's relationships still lived in the founders' inboxes: 120 companies they had been in touch with over the past six months, which I pulled out of Arne's email and into Attio, sorted into sales, recruiting, press and partners, with the website's contact form feeding new contacts straight in.
 
-Next came a way to see who was paying attention. A tool on the website names the companies behind anonymous visits, and from October those companies landed in the founders' Slack every Monday, in one short overview next to the people who had liked or commented on their LinkedIn posts that week. And every quarter, the founders got one report on LinkedIn, Google search and the website's visitors, so they could see what was working without logging into anything.
+To see who was paying attention, the founders got a Monday overview in Slack from October, with the companies visiting the website and the people engaging with their LinkedIn posts. And every quarter they got one report on LinkedIn, Google search and the website's visitors, so they could see what was working without logging into anything.
 
 ## The handover: six kits so the team carries on without me
 
