@@ -10,19 +10,20 @@ lang: en
 
 I joined ZYGO in the middle of February 2026 as its part-time marketing and growth lead, the first new person on the team that year. ZYGO builds the software that lets robots take on dull, dangerous and difficult work, starting with Protector, which runs autonomous security patrols on a four-legged robot from its hardware partner inMotion Robotic. The founders, Erik (CEO) and Arne (CTO), had built a team of embedded engineers, navigation specialists and developers, with Altin on UI design. But nobody was doing marketing.
 
-So my first job was the press release for the seed round, four weeks after I started. The last story I worked on, in November, was ZYGO's first proof of concept: the customer had planned four weeks to get the robot working, and it was patrolling within an hour of unboxing. I drafted [that story](https://www.zygo.be/news/puma-protector-first-project), Arne reworked it, and it went live under Arne's name. Everything in between went into a marketing foundation the team could run itself, and in December I handed it over. That handover is also what Arne picked out in a LinkedIn recommendation:
+So my first job was the press release for the seed round, four weeks after I started. The last story I worked on, in November, was [ZYGO's first proof of concept](https://www.zygo.be/news/puma-protector-first-project): the customer had planned four weeks to get the robot working, and it was patrolling within an hour of unboxing. Everything in between went into a marketing foundation the team could run itself, and in December I handed it over.
 
 > As our freelance marketing consultant, Kjell helped us get our PR strategy on track. He knows what works in 2026 and set us up with the right tooling, so we can keep building our communication and branding ourselves.
+> <cite>Arne Depuydt, co-founder and CTO of ZYGO</cite>
 
 ## The launch: one description of ZYGO, a new website and two press releases
 
-Before anyone could write a press release, ZYGO needed one agreed way to say what it sells. That part went quickly, because Erik already had a clear picture of what ZYGO was. What we still had to find was the word for it. Robotics company, software company and platform were all on the table, and "operating system" got dropped because ZYGO does more than the OS layer. So the seed announcement on 13 March described ZYGO as a software platform for Physical AI agents, and that's still how the site introduces the company today.
+Before the first press release, ZYGO needed one agreed way to say what it sells. Robotics company, software company and platform were all on the table, and "operating system" got dropped because ZYGO does more than the OS layer. So the seed announcement on 13 March described ZYGO as a software platform for Physical AI agents, and that's still how the site introduces the company today.
 
-The website had to say the same thing by then. Altin, ZYGO's in-house UI designer, designed it, while I wrote the copy, planned the pages and built a good share of it with him in Webflow. It went live on 12 March, a day before the announcement.
+Altin designed the new website, and I wrote the copy, planned the pages and built a good share of it with him in Webflow. It went live on 12 March, a day before the announcement.
 
 ![The ZYGO homepage hero in September 2026](./zygo/zygo-homepage-hero-sep-2026.png)
 
-A week after the seed release came a second one, in which ZYGO and inMotion Robotic unveiled Protector together. De Tijd ran the seed story the same day it went out. And on LinkedIn, the founders' own posts about the round drew more engagement than anything on the company page in ZYGO's first fourteen weeks.
+De Tijd ran the funding news the same day. A week after the press release came a second one, in which ZYGO and inMotion Robotic unveiled Protector together. And on LinkedIn, the founders' own posts about the round drew more engagement than anything on the company page in ZYGO's first fourteen weeks.
 
 ## Online visibility: new pages, three LinkedIn accounts and one story everywhere
 
@@ -32,27 +33,25 @@ On LinkedIn, ZYGO published from three accounts: the company page, Erik's and Ar
 
 ![A ZYGO LinkedIn post quoting Arne, CTO: most robotics companies build the best robot, we connect the best ones](./zygo/linkedin-post-best-robot-vs-best-platform.jpg)
 
-The story also had to hold up on pages ZYGO didn't write, so I checked how partners described ZYGO and put the product names in a one-page list of definitions.
+I also checked how partners described ZYGO, and put the product names in a one-page list of definitions.
 
-The audience grew along the way, from a small base: the company page went from 435 to 922 followers over the year, and Google search sent 2,060 visits to the site from late February. But numbers like these stall the month nobody posts, so the last weeks went into making sure somebody would.
+The audience grew along the way, from a small base: the company page went from 435 to 922 followers over the year, and Google search sent 2,060 visits to the site from late February.
 
 ## The tracking: one CRM, a Monday overview and a quarterly report
 
-In April, I set up Attio as ZYGO's CRM, with lists for sales, recruiting, press and partners, and the website's contact form feeding new contacts straight in.
+In April, I set up Attio as ZYGO's CRM, with lists for sales, recruiting, press and partners, and the website's contact form feeding new contacts straight in. From October, the founders also got a Monday overview in Slack of the companies visiting the website and the people engaging with their LinkedIn posts. And every quarter they got one report on LinkedIn, Google search and the website's visitors.
 
-To see who was paying attention, the founders got a Monday overview in Slack from October, with the companies visiting the website and the people engaging with their LinkedIn posts. And every quarter they got one report on LinkedIn, Google search and the website's visitors, so they could see what was working without logging into anything.
+## The handover: a toolkit so the team carries on without me
 
-## The handover: six kits so the team carries on without me
+When the engagement ended in December, I left ZYGO a set of kits and skills, among them:
 
-When the engagement ended in December, I left ZYGO six kits:
-
-- a LinkedIn kit that writes and designs posts for the company page and both founders
-- a pitch deck template
-- a brand kit with the logos, fonts, colours and the design rules for Protector visuals
+- a LinkedIn skill for Claude that writes and designs posts for the company page and both founders
+- a brand kit skill with the logos, fonts, colours and design rules for Protector visuals
 - a skill that builds the quarterly report
+- a pitch deck template
 - a timeline of every milestone and achievement since ZYGO started
-- a marketing onboarding guide for new hires: setting up their LinkedIn profile, what to post, how ZYGO's product names work, the email signature, and where the brand assets live
+- a marketing onboarding guide for new hires, from setting up their LinkedIn profile to where the brand assets live
 
-The LinkedIn kit, the brand kit and the report run as skills in Claude, so the rules travel with the task. When someone asks for a company-page post about a new colleague, the kit already knows ZYGO's voice, the exact product names and the house style, and nobody has to remember them.
+Next to those came a clean list of the marketing subscriptions and what depends on them, drafts for future content, and the output of the operational support I did along the way.
 
-And the foundation was already working before I left. In November, ZYGO's business and support manager, who joined in September, published a new job on the website and announced it on LinkedIn with a carousel, without any help from me.
+In November, before I'd even left, ZYGO's business and support manager, who joined in September, published a new job on the website and announced it on LinkedIn with a carousel, without any help from me.

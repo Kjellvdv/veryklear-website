@@ -434,6 +434,7 @@ a.next-card:hover .h-card{color:var(--red-deep)}
 .article-body li + li{margin-top:6px}
 .article-body h3:not(.h-card){font-size:1.15rem;font-weight:800;margin-top:28px}
 .article-body blockquote{margin:0;border-left:4px solid var(--red-deep);padding:4px 0 4px 22px;font-size:1.2rem;font-weight:700;line-height:1.5}
+.article-body blockquote cite{display:block;margin-top:10px;font-size:.95rem;font-weight:600;font-style:normal;color:var(--muted)}
 /* Sidebar (contents, author) on the left, article on the right. The hero starts
    at the sidebar's left edge and is as wide as the article column (Kjell, 2026-10-06). The
    article stays first in the HTML, so on mobile it comes before the sidebar. */
