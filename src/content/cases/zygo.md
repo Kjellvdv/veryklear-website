@@ -1,6 +1,6 @@
 ---
 title: "ZYGO: from seed funding to the first proof of concept"
-summary: "ZYGO had technical founders, a seed round to announce and no marketing function. Working part-time for ten months, I built its marketing foundation, then handed it over so the team could carry on without me."
+summary: "ZYGO had technical founders, a seed round to announce and no marketing function. Over ten months as its freelance marketing lead, I built its marketing foundation, then handed it over so the team could carry on without me."
 published_at: 2026-12-16
 client: ZYGO
 lang: en
@@ -8,7 +8,7 @@ lang: en
 
 ## Technical founders, a seed round to announce and no marketing function
 
-I joined ZYGO in the middle of February 2026 as its part-time marketing and growth lead, the first new person on the team that year. ZYGO builds the software that lets robots take on dull, dangerous and difficult work, starting with Protector, which runs autonomous security patrols on a four-legged robot from its hardware partner inMotion Robotic. The founders, Erik (CEO) and Arne (CTO), had built a team of embedded engineers, navigation specialists and developers, with Altin on UI design. But nobody was doing marketing.
+I joined ZYGO in the middle of February 2026 as a freelance marketing lead. ZYGO builds the software that lets robots take on dull, dangerous and difficult work, starting with PUMA Protector, which runs autonomous security patrols on a four-legged robot from its hardware partner inMotion Robotic. The founders, Erik (CEO) and Arne (CTO), had built a team of embedded engineers, navigation specialists and developers. But nobody was doing marketing.
 
 So my first job was the press release for the seed round, four weeks after I started. The last story I worked on, in November, was [ZYGO's first proof of concept](https://www.zygo.be/news/puma-protector-first-project): the customer had planned four weeks to get the robot working, and it was patrolling within an hour of unboxing. Everything in between went into a marketing foundation the team could run itself, and in December I handed it over.
 
@@ -19,7 +19,7 @@ So my first job was the press release for the seed round, four weeks after I sta
 
 Before the first press release, ZYGO needed one agreed way to say what it sells. Robotics company, software company and platform were all on the table, and "operating system" got dropped because ZYGO does more than the OS layer. So the seed announcement on 13 March described ZYGO as a software platform for Physical AI agents, and that's still how the site introduces the company today.
 
-Altin designed the new website, and I wrote the copy, planned the pages and built a good share of it with him in Webflow. It went live on 12 March, a day before the announcement.
+Altin, ZYGO's in-house UI designer, designed the new website, and I wrote the copy, planned the pages and built a good share of it with him in Webflow. It went live on 12 March, a day before the announcement.
 
 ![The ZYGO homepage hero in September 2026](./zygo/zygo-homepage-hero-sep-2026.png)
 
