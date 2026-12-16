@@ -10,7 +10,7 @@ lang: en
 
 I joined ZYGO in the middle of February 2026 as a freelance marketing lead. ZYGO builds the software that lets robots take on dull, dangerous and difficult work, starting with PUMA Protector, which runs autonomous security patrols on a four-legged robot from its hardware partner inMotion Robotic. The founders, Erik (CEO) and Arne (CTO), had built a team of embedded engineers, navigation specialists and developers. But nobody was doing marketing.
 
-So my first job was the press release for the seed round, four weeks after I started. The last story I worked on, in November, was [ZYGO's first proof of concept](https://www.zygo.be/news/puma-protector-first-project): the customer had planned four weeks to get the robot working, and it was patrolling within an hour of unboxing. Everything in between went into a marketing foundation the team could run itself, and in December I handed it over.
+One of my first jobs was to write the press release for the seed round. The last story I worked on, in November, was [ZYGO's first proof of concept](https://www.zygo.be/news/puma-protector-first-project). Everything in between went into ongoing online visibility, some operational support and a marketing foundation the team could run itself.
 
 > As our freelance marketing consultant, Kjell helped us get our PR strategy on track. He knows what works in 2026 and set us up with the right tooling, so we can keep building our communication and branding ourselves.
 > <cite>Arne Depuydt, co-founder and CTO of ZYGO</cite>
