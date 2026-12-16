@@ -443,6 +443,7 @@ a.next-card:hover .h-card{color:var(--red-deep)}
 .article-body .testimonial figcaption span{color:var(--muted)}
 .article-body .case-media{margin:32px 0 0}
 .article-body .case-media video{display:block;width:100%;max-width:420px;height:auto;margin:0 auto;border-radius:var(--radius-card);background:#071102}
+.article-body .case-media figcaption{margin-top:10px;text-align:center;font-size:.88rem;color:var(--muted)}
 .article-body .kit-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .article-body .kit{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-card);padding:22px 22px 20px}
 .article-body .kit-n{display:block;font-size:1.5rem;font-weight:500;line-height:1;color:var(--red-light)}
