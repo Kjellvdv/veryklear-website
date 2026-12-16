@@ -37,11 +37,9 @@ AI tools like ChatGPT and Google's AI Overviews now piece together what a compan
 
 The audience grew along the way: the company page went from 435 to 922 followers over the year, and Google search sent 2,060 visits to the site, many of them from candidates, but also from potential investors and buyers.
 
-## The tracking: one CRM, a Monday overview and a quarterly report
-
-In April, I set up Attio as ZYGO's CRM, with lists for sales, recruiting, press and partners, and the website's contact form feeding new contacts straight in. From October, the founders also got a Monday overview in Slack of the companies visiting the website and the people engaging with their LinkedIn posts. And every quarter they got one report on LinkedIn, Google search and the website's visitors.
-
 ## The handover: a toolkit so the team carries on without me
+
+In April, I set up Attio as ZYGO's CRM. I also built an overview so the founders could keep an eye on who was following them or engaging with the website and their LinkedIn channels, and every quarter they got one report on LinkedIn, Google search and the website's visitors.
 
 When the engagement ended in December, I left ZYGO a set of kits and skills, among them:
 
