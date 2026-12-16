@@ -19,7 +19,7 @@ One of my first jobs was to write the press release for the seed round. The last
 
 Before the first press release, ZYGO needed one agreed way to say what it sells. Robotics company, software company and platform were all on the table, and "operating system" got dropped because ZYGO does more than the OS layer. So the seed announcement on 13 March described ZYGO as a software platform for Physical AI agents, and that's still how the site introduces the company today.
 
-Altin, ZYGO's in-house UI designer, designed the new website, and I wrote the copy, planned the pages and built a good share of it with him in Webflow. It went live on 12 March, a day before the announcement.
+ZYGO's in-house UI designer designed the new website, and I wrote the copy, planned the pages and built a good share of it with him in Webflow. It went live on 12 March, a day before the announcement.
 
 ![The ZYGO homepage hero in September 2026](./zygo/zygo-homepage-hero-sep-2026.png)
 
