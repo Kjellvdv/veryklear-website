@@ -46,10 +46,10 @@ When the engagement ended in December, I left ZYGO a set of kits and skills, amo
 - a LinkedIn skill for Claude that writes and designs posts for the company page and both founders
 - a brand kit skill with the logos, fonts, colours and design rules for Protector visuals
 - a skill that builds the quarterly report
-- a pitch deck template
+- a presentation template, pitch decks included
 - a timeline of every milestone and achievement since ZYGO started
 - a marketing onboarding guide for new hires, from setting up their LinkedIn profile to where the brand assets live
 
 Next to those came a clean list of the marketing subscriptions and what depends on them, drafts for future content, and the output of the operational support I did along the way.
 
-In November, before I'd even left, ZYGO's business and support manager, who joined in September, published a new job on the website and announced it on LinkedIn with a carousel, without any help from me.
+In November, before I'd even left, ZYGO's business and support manager, who joined in September, published a new job on the website and announced it on LinkedIn with a carousel, without any help from me. She's also been eagerly using the brand kit for all sorts of documents and even printed signs.
