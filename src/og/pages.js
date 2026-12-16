@@ -41,7 +41,7 @@ export async function ogPages() {
     pages.push({ path: `/${PILLAR_SLUG[name]}`, title: plain(c.hero.title_html), label: 'Diensten' });
     pages.push({ path: `/artikels/${PILLAR_SLUG[name]}`, title: `Artikels over ${name.split(' ').map((w) => (w === w.toUpperCase() ? w : w.toLowerCase())).join(' ')}`, label: 'Artikels' });
   }
-  for (const entry of await getCollection('cases', (c) => c.data.lang === 'en')) {
+  for (const entry of await getCollection('cases', (c) => c.data.lang === 'en' && !c.data.draft)) {
     pages.push({ path: `/en/case-studies/${entry.id}`, title: entry.data.title, label: `Case study · ${entry.data.client}` });
   }
   for (const post of await getArticles()) {

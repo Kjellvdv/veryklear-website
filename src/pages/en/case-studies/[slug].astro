@@ -9,7 +9,7 @@ import { getCopy } from '../../../lib/copy.js';
 import { isUnlisted } from '../../../unlisted.js';
 
 export async function getStaticPaths() {
-  const cases = await getCollection('cases', (c) => c.data.lang === 'en');
+  const cases = await getCollection('cases', (c) => c.data.lang === 'en' && !c.data.draft);
   return cases.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 }
 

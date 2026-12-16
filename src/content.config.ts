@@ -39,6 +39,8 @@ const cases = defineCollection({
     lang: z.enum(['nl', 'en']),
     published_at: z.coerce.date(),
     numbers: z.array(z.object({ value: z.string(), label: z.string() })).default([]),
+    // true: no page and no share image, the file stays (hidden "for now").
+    draft: z.boolean().default(false),
   }),
 });
 

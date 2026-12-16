@@ -4,6 +4,8 @@ summary: "ZYGO had technical founders, a seed round to announce and no marketing
 published_at: 2026-12-16
 client: ZYGO
 lang: en
+# Hidden on Kjell's call, 2026-12-16. PDF preview: ~/brands/very-klear/projects/case-studies/zygo-case-study-preview.pdf
+draft: true
 ---
 
 ## Technical founders, a seed round to announce and no marketing function
