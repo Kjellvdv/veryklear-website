@@ -33,9 +33,9 @@ On LinkedIn, ZYGO published from three accounts: the company page, Erik's and Ar
 
 ![A ZYGO LinkedIn post quoting Arne, CTO: most robotics companies build the best robot, we connect the best ones](./zygo/linkedin-post-best-robot-vs-best-platform.jpg)
 
-I also checked how partners described ZYGO, and put the product names in a one-page list of definitions.
+AI tools like ChatGPT and Google's AI Overviews now piece together what a company does from everything written about it, partners' pages included, and when the names don't match, neither do the answers. So I also checked how partners described ZYGO, and put the product names in a one-page list of definitions.
 
-The audience grew along the way, from a small base: the company page went from 435 to 922 followers over the year, and Google search sent 2,060 visits to the site from late February.
+The audience grew along the way: the company page went from 435 to 922 followers over the year, and Google search sent 2,060 visits to the site, many of them from candidates, but also from potential investors and buyers.
 
 ## The tracking: one CRM, a Monday overview and a quarterly report
 
