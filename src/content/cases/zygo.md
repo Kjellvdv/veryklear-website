@@ -67,7 +67,7 @@ In November, before I'd even left, ZYGO's business and support manager, who join
   <thead><tr><th scope="col">February 2026</th><th scope="col">December 2026</th></tr></thead>
   <tbody>
     <tr><td>No agreed way to describe ZYGO</td><td>One description on the site and in every press release</td></tr>
-    <tr><td>The previous website</td><td>A new website that grew with the company</td></tr>
+    <tr><td>A simple HTML website</td><td>A new website that grew with the company</td></tr>
     <tr><td>435 followers on the company page</td><td>922 followers on the company page</td></tr>
     <tr><td>Contacts in the founders' inboxes</td><td>Contacts in one CRM</td></tr>
     <tr><td>No overview of which companies engaged</td><td>An overview of which companies engage, plus a quarterly report</td></tr>
