@@ -1,13 +1,6 @@
 ---
 title: "ZYGO: from seed funding to the first proof of concept"
 summary: "ZYGO had technical founders, a seed round to announce and no marketing function. Working part-time for ten months, I built its marketing foundation, then handed it over so the team could carry on without me."
-numbers:
-  - value: "6"
-    label: "kits handed over in December, so the team runs its own LinkedIn, pitch decks, brand and reporting"
-  - value: "120"
-    label: "companies moved out of the founders' inboxes and into one CRM in April"
-  - value: "#2"
-    label: "busiest page on the new site from April to June: careers, right after the homepage"
 published_at: 2026-12-16
 client: ZYGO
 lang: en
@@ -33,7 +26,7 @@ A week after the seed release came a second one, in which ZYGO and inMotion Robo
 
 ## Online visibility: new pages, three LinkedIn accounts and one story everywhere
 
-After the launch, the site expanded whenever the company needed a new page, an investor page among them, and got fine-tuned along the way with a custom cookie banner and forms. Careers turned out to be the surprise: between April and late June it was the second-busiest page after the homepage, with the AI engineer role right behind it. And ZYGO did grow that year, from seven desks to sixteen, so posts welcoming new colleagues became part of the plan too.
+After the launch, the site expanded whenever the company needed a new page, an investor page among them, and got fine-tuned along the way with a custom cookie banner and forms. ZYGO also grew that year, from seven desks to sixteen, so employer branding became part of the plan too, from the careers pages to posts welcoming new colleagues.
 
 On LinkedIn, ZYGO published from three accounts: the company page, Erik's and Arne's. All three started from a small following, so we decided early to build the founders' profiles alongside the company's, each with its own content plan. Erik wrote about business development and fundraising, Arne about the platform and the engineering calls behind it, and the company page about ZYGO itself, including the robot footage I filmed with the team, which drew some of the widest reach ZYGO got. I also supported the team with content before and after events such as Hannover Messe and Deloitte's Rising Star final. And most of the longer pieces started with interviews, like the blog on [what AI-native engineering looks like at ZYGO](https://www.zygo.be/news/engineering-at-zygo).
 
@@ -45,7 +38,7 @@ The audience grew along the way, from a small base: the company page went from 4
 
 ## The tracking: one CRM, a Monday overview and a quarterly report
 
-In April, ZYGO's relationships still lived in the founders' inboxes: 120 companies they had been in touch with over the past six months, which I pulled out of Arne's email and into Attio, sorted into sales, recruiting, press and partners, with the website's contact form feeding new contacts straight in.
+In April, I set up Attio as ZYGO's CRM, with lists for sales, recruiting, press and partners, and the website's contact form feeding new contacts straight in.
 
 To see who was paying attention, the founders got a Monday overview in Slack from October, with the companies visiting the website and the people engaging with their LinkedIn posts. And every quarter they got one report on LinkedIn, Google search and the website's visitors, so they could see what was working without logging into anything.
 
