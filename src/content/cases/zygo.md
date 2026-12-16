@@ -29,11 +29,10 @@ A week after the press release and [an article in De Tijd](https://www.tijd.be/o
 
 ## Online visibility: new pages, three LinkedIn accounts and one story everywhere
 
-After the launch, the site expanded whenever the company needed a new page, an investor page among them, and got fine-tuned along the way with things like a custom cookie banner and custom forms. ZYGO also grew that year, from seven desks to sixteen, so employer branding became part of the plan too, from the careers pages to posts welcoming new colleagues.
+After the launch, the site expanded whenever the company needed a new page, an investor page among them, and got fine-tuned along the way with things like a custom cookie banner, custom forms and a 404 page where Protector patrols the route and finds nothing. ZYGO also grew that year, from seven desks to sixteen, so employer branding became part of the plan too, from the careers pages to posts welcoming new colleagues.
 
 <figure class="case-media">
   <video src="/cases/zygo/protector-patrol.mp4" poster="/cases/zygo/protector-patrol-poster.jpg" width="720" height="720" autoplay muted loop playsinline preload="metadata" aria-label="Animation of Protector, ZYGO's four-legged security robot, on patrol"></video>
-  <figcaption>Protector on patrol, from the 404 page on zygo.be</figcaption>
 </figure>
 
 On LinkedIn, ZYGO published from three accounts: the company page, Erik's and Arne's. All three started from a small following, so we decided early to build the founders' profiles alongside the company's, each with its own content plan. Erik wrote about business development, events and the case for ZYGO, Arne about the platform and the engineering calls behind it, and the company page about ZYGO itself, including the robot footage I filmed with the team, which drew some of the widest reach ZYGO got. I also supported the team with content before and after events such as Hannover Messe and Deloitte's Rising Star final. The longer pieces started with interviews, like the blog on [what AI-native engineering looks like at ZYGO](https://www.zygo.be/news/engineering-at-zygo).
