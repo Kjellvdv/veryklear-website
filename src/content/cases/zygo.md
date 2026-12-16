@@ -23,7 +23,7 @@ ZYGO's in-house UI designer designed the new website, and I wrote the copy, plan
 
 ![The ZYGO homepage hero in September 2026](./zygo/zygo-homepage-hero-sep-2026.png)
 
-De Tijd ran the funding news the same day. A week after the press release came a second one, in which ZYGO and inMotion Robotic unveiled Protector together. And on LinkedIn, the founders' own posts about the round drew more engagement than anything on the company page in ZYGO's first fourteen weeks.
+A week after the press release and [an article in De Tijd](https://www.tijd.be/ondernemen/technologie/west-vlaamse-robothonden-maken-zich-klaar-voor-beveiligingstaken/10652350.html) came a second press release, in which ZYGO and inMotion Robotic unveiled Protector together. And on LinkedIn, the founders' own posts about the round drew more engagement than anything on the company page in ZYGO's first fourteen weeks.
 
 ## Online visibility: new pages, three LinkedIn accounts and one story everywhere
 
