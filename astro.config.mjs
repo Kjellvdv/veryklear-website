@@ -1,6 +1,8 @@
+import { URL } from 'node:url';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { REDIRECTS } from './src/redirects.js';
+import { isUnlisted } from './src/unlisted.js';
 
 export default defineConfig({
   // www.veryklear.com is the canonical home since 2026-10-14. The site is served by
@@ -13,7 +15,8 @@ export default defineConfig({
   trailingSlash: 'never',
   // Retired URLs: the server 301s them, Astro builds stubs from the same map.
   redirects: REDIRECTS,
-  integrations: [sitemap()],
+  // Unlisted pages (src/unlisted.js) stay out of the sitemap.
+  integrations: [sitemap({ filter: (page) => !isUnlisted(new URL(page).pathname) })],
   // Astro 5+ inlines small scripts into the HTML. The server's CSP allows
   // script-src 'self' only, so inline scripts would be blocked: keep every
   // script an external file in _astro/.

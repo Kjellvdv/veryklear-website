@@ -27,4 +27,19 @@ const copy = defineCollection({
   schema: z.record(z.string(), z.any()),
 });
 
-export const collections = { artikels, copy };
+/* Case studies, one Markdown file per case, images in a folder next to it.
+   Unlisted until the bilingual relaunch (src/unlisted.js). Never use a `slug:`
+   key: the glob loader would turn it into the id. */
+const cases = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/cases' }),
+  schema: z.object({
+    title: z.string(),
+    summary: z.string(),
+    client: z.string(),
+    lang: z.enum(['nl', 'en']),
+    published_at: z.coerce.date(),
+    numbers: z.array(z.object({ value: z.string(), label: z.string() })).default([]),
+  }),
+});
+
+export const collections = { artikels, copy, cases };

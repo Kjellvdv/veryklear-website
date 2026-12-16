@@ -1,0 +1,77 @@
+---
+// English case studies (Kjell, 2026-12-16). Unlisted until the bilingual
+// relaunch: nothing links here, noindex, no sitemap entry (src/unlisted.js).
+// Case text: src/content/cases/<case>.md. Copy around it: copy/en/case-study.yaml.
+import { getCollection, render } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import CtaFinal from '../../../components/CtaFinal.astro';
+import { getCopy } from '../../../lib/copy.js';
+import { isUnlisted } from '../../../unlisted.js';
+
+export async function getStaticPaths() {
+  const cases = await getCollection('cases', (c) => c.data.lang === 'en');
+  return cases.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const c = await getCopy('en/case-study');
+const site = await getCopy('site');
+const path = `/en/case-studies/${entry.id}`;
+const mail = `mailto:${site.footer.email}?subject=${encodeURIComponent(`${entry.data.client} case study`)}`;
+---
+
+<Base
+  title={`${entry.data.client} case study | Very Klear Marketing Agency`}
+  description={entry.data.summary}
+  path={path}
+  lang="en"
+  noindex={isUnlisted(path)}
+>
+  <section class="hero hero-page">
+    <div class="grain"></div>
+    <div class="wrap">
+      <div class="article-hero">
+        <span class="label" style="color:#fff;display:block">{c.label}</span>
+        <h1 class="h-page" style="margin-top:8px">{entry.data.title}</h1>
+        <p class="lead" style="margin-top:18px;color:rgba(255,255,255,.9)">{entry.data.summary}</p>
+      </div>
+    </div>
+  </section>
+
+  {entry.data.numbers.length > 0 && (
+    <section class="block block-first">
+      <div class="wrap">
+        <div class="grid-3">
+          {entry.data.numbers.map((n) => (
+            <div class="card card-paper">
+              <p style="font-size:2.2rem;font-weight:800;line-height:1.1">{n.value}</p>
+              <p class="muted" style="margin-top:8px">{n.label}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class={entry.data.numbers.length > 0 ? 'block' : 'block block-first'} style={entry.data.numbers.length > 0 ? 'padding-top:0' : undefined}>
+    <div class="wrap article-layout">
+      <article class="article-body article-main">
+        <Content />
+      </article>
+      <aside class="toc">
+        <div class="card card-paper" style="padding:26px">
+          <div class="byline">
+            <img src="/kjell-avatar.jpg" alt="" width="56" height="56" />
+            <div>
+              <span class="label">{c.author_label}</span>
+              <p style="margin-top:4px;font-weight:700">{c.author}</p>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <CtaFinal copy={c.cta} variant="paper" href={mail} />
+</Base>

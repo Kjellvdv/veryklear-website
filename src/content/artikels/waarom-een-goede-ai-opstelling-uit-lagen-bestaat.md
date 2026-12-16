@@ -50,4 +50,4 @@ Daarna zou ik focussen op [schrijfrichtlijnen voor je eigen stijl](/artikels/ai/
 
 Vervolgens bouw je skills en ga je manueel testen. Als alles op punt staat, kan je taken beginnen automatiseren.
 
-Klinkt dat wat te ingewikkeld, dan geef ik je graag meer info over [AI implementatie](/ai-implementeren). 
+Klinkt dat wat te ingewikkeld, dan geef ik je graag meer info over [AI implementatie](/ai). 

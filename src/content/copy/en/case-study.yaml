@@ -1,0 +1,13 @@
+# Copy around an English case study (www.veryklear.com/en/case-studies/<case>).
+# Added 2026-12-16 (Kjell): the ZYGO case, unlisted until the bilingual relaunch.
+# The case text itself lives in src/content/cases/<case>.md.
+# Change the text after the colon, keep the indentation.
+
+label: Case study
+author_label: Written by
+author: Kjell Vandevyvere
+
+cta:
+  heading: Working on something similar?
+  body: Send Kjell a line on where your marketing stands, and he'll tell you what he'd do first.
+  button: Email Kjell
