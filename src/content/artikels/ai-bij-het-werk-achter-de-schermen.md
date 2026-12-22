@@ -39,7 +39,7 @@ Administratief werk kan pijnlijk fout lopen. Daarom stel ik voor om bovenstaande
 
 Zolang iemand de eerste weken meekijkt, haal je fouten eruit voor ze bij een klant terechtkomen. 
 
-Blijf je alles nakijken, dan win je er natuurlijk geen tijd mee. Maar er is een verschil tussen een afbeelding die niet volledig on-brand is een fout in de boekhouding. Hoe je die afweging per taak kan maken, lees je in [wat je beter niet automatiseert met AI](/artikels/ai/wat-je-beter-niet-automatiseert-met-ai).
+Blijf je alles nakijken, dan win je er natuurlijk geen tijd mee. Maar er is een verschil tussen een afbeelding die niet volledig on-brand is en een fout in de boekhouding. Hoe je die afweging per taak kan maken, lees je in [wat je beter niet automatiseert met AI](/artikels/ai/wat-je-beter-niet-automatiseert-met-ai).
 
 ## Hoe ziet dat er in de praktijk uit?
 
@@ -47,10 +47,10 @@ Twee voorbeelden uit mijn eigen werk.
 
 Voor een klant bouwde ik met AI een koppeling die klantgegevens automatisch van de verkooplijst naar de lijst van de klantenopvolging zet. Zonder die koppeling moet iemand dat met de hand bijhouden.
 
-Zo'n workflow zet ik bewust pas aan op een moment dat ik er de eerste dagen bovenop kan zitten. De eerste run gaf bijvoorbeeld twee kleine fouten. Die zag ik meteen in de meldingen, waardoor ik snel kon reageren, de fouten eruit halen en de ik de meldingen duidelijker maken. Na enkele dagen draait het vanzelf zonder fouten.
+Zo'n workflow zet ik bewust pas aan op een moment dat ik er de eerste dagen bovenop kan zitten. De eerste run gaf bijvoorbeeld twee kleine fouten. Die zag ik meteen in de meldingen, waardoor ik snel kon reageren, de fouten eruit kon halen en de de meldingen duidelijker kon maken. Na enkele dagen draait het vanzelf zonder fouten.
 
 Een ander voorbeeld heeft met opvolging van klanten te maken. Bij Willow willen we dat iedereen wekelijks post en vaak is het moeilijk bij te houden of iedereen dat werkelijk doet. Daarom heb ik een agent gemaakt die elke week alle accounts afloopt en mij elke woensdag een Slack bericht stuurt met een overzicht van de klanten die nog een post moeten schrijven of inplannen.
 
-In geen van beide gevallen schrijft AI iets dat een klant leest. De agent bouwt mee aan iets dat mijn werk makkelijker maakt.Dat is voor een eerste project een veilige rol.
+In geen van beide gevallen schrijft AI iets dat een klant leest. De agent bouwt mee aan iets dat mijn werk makkelijker maakt. Dat is voor een eerste project een veilige rol.
 
 Het is ook geen essentieel proces, maar een handige taak die anders vaak vergeten wordt of gewoon niet gebeurt. Op deze manier [AI implementeren](/ai) geeft je wat vertrouwen om later andere taken aan te pakken.
