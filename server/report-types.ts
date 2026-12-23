@@ -3,7 +3,8 @@ export const RANGES = [7, 30, 90, 365] as const;
 /** The pages a visitor lands on when they act. */
 export const TARGET_PATHS = ["/strategiesessie", "/contact"] as const;
 
-/** What Very Klear sells, as pages. A session that opens one of these looked at the offer. */
+/** What Very Klear sells, as pages. A session that opens one of these looked at the offer.
+ *  The first four were retired on 2026-12-23 and stay listed for older visits. */
 export const SERVICE_PATHS = [
   "/diensten",
   "/positionering",

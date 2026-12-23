@@ -2,30 +2,13 @@ import { getCollection } from 'astro:content';
 
 export const PILLARS = ['Positionering', 'Marketingstrategie', 'AI implementeren'];
 
-// Anchor on /diensten for each pillar, used by article CTAs.
-export const PILLAR_ANCHOR = {
-  Positionering: 'positionering',
-  'Marketingstrategie': 'marketing-strategie',
-  'AI implementeren': 'ai-implementeren',
-};
-
-// Each pillar is a top-level section: /positionering, /marketing-strategie, /ai.
-// The section index lists its artikels, and artikels live under it:
-// /marketing-strategie/<slug>.
+// The artikel categories, in URLs: /artikels/<slug>. Until 2026-12-23 each also had a
+// service page at /<slug>, now in archive/2026-12-diensten/.
 export const PILLAR_SLUG = {
   Positionering: 'positionering',
   'Marketingstrategie': 'marketing-strategie',
   'AI implementeren': 'ai',
 };
-
-// Copy file for each pillar's dienst page: src/content/copy/<file>.yaml.
-export const PILLAR_COPY = {
-  Positionering: 'dienst-positionering',
-  'Marketingstrategie': 'dienst-marketing-strategie',
-  'AI implementeren': 'dienst-ai-implementeren',
-};
-
-export const pillarUrl = (name) => `/${PILLAR_SLUG[name]}`;
 
 export const pillarForSlug = (slug) => PILLARS.find((p) => PILLAR_SLUG[p] === slug);
 
@@ -33,7 +16,7 @@ export const pillarForSlug = (slug) => PILLARS.find((p) => PILLAR_SLUG[p] === sl
 export const pillarLower = (name) => name.split(' ').map((w) => (w === w.toUpperCase() ? w : w.toLowerCase())).join(' ');
 
 // Artikels live under /artikels/<pillar>/<slug>; the pillar's artikel list is
-// /artikels/<pillar>. The bare /<pillar> URL is the dienst page.
+// /artikels/<pillar>. 
 export const articleUrl = (post) => `/artikels/${PILLAR_SLUG[post.data.category]}/${post.id}`;
 export const pillarArticlesUrl = (name) => `/artikels/${PILLAR_SLUG[name]}`;
 

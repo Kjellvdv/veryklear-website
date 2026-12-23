@@ -14,12 +14,13 @@ const year = new Date().getFullYear();
         <p>{f.about}</p>
       </div>
       <div class="f-col"><h4>{f.col_services}</h4><ul>
-        <li><a href="/positionering">Positionering</a></li>
-        <li><a href="/marketing-strategie">Marketingstrategie</a></li>
-        <li><a href="/ai">AI implementeren</a></li>
+        <li><a href="/in-house">In-house</a></li>
+        <li><a href="/#samenwerken">Sprint</a></li>
+        <li><a href="/#samenwerken">Studio</a></li>
+        <li><a href="/ai-marketing-workshop">AI-marketingworkshop</a></li>
       </ul></div>
       <div class="f-col"><h4>{f.col_company}</h4><ul>
-        <li><a href="/in-house">In-house</a></li>
+        <li><a href="/#aanpak">Aanpak</a></li>
         <li><a href="/partners">Partners</a></li>
         <li><a href="/artikels">Artikels</a></li>
         <li><a href="/contact">Contact</a></li>
@@ -28,10 +29,6 @@ const year = new Date().getFullYear();
         <li><a href={`mailto:${f.email}`}>{f.email}</a></li>
         {f.phone && <li><a href={`tel:${f.phone.replace(/[^+\d]/g, '')}`}>{f.phone}</a></li>}
         <li>{f.address}</li>
-      </ul></div>
-      <div class="f-col"><h4>{f.col_made_by_us}</h4><ul>
-        <li><a href="https://vcrater.com" target="_blank" rel="noopener">VC Rater</a></li>
-        <li><a href="https://thecopygalaxy.com" target="_blank" rel="noopener">The Copy Galaxy</a></li>
       </ul></div>
     </div>
     <div class="f-bottom"><span>&copy; {year} {f.copyright}</span><span><a href="/privacy">{f.privacy}</a> &middot; BTW {f.vat_number}</span></div>

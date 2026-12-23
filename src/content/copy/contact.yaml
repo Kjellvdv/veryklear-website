@@ -16,9 +16,11 @@ form:
   email_label: E-mail
   email_placeholder: jij@jouwzaak.be
   topics_label: Waarover gaat het?
-  # The pillar names are added automatically in front of these.
-  topics_extra:
-  - Head of marketing
+  topics:
+  - In-house
+  - Sprint
+  - Studio
+  - AI-marketingworkshop
   - Weet ik nog niet
   message_label: Waar ben je mee bezig?
   message_placeholder: Een paar zinnen volstaan. Wat loopt er goed, wat niet?
@@ -59,4 +61,4 @@ after:
   - title: Strategiesessie
     text: Een uurtje samen om te verkennen wat je zoekt en of een samenwerking zinvol lijkt.
   - title: Voorstel
-    text: Als we de juiste partij zijn, stellen we een project of vaste samenwerking voor.
+    text: Als we de juiste partij zijn, stellen we een samenwerking voor.

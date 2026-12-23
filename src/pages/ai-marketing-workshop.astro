@@ -7,6 +7,7 @@ import Hero from '../components/Hero.astro';
 import Faq from '../components/Faq.astro';
 import CtaFinal from '../components/CtaFinal.astro';
 import ArticleCard from '../components/ArticleCard.astro';
+import Proof from '../components/Proof.astro';
 import { getCopy } from '../lib/copy.js';
 import { getArticles } from '../lib/articles.js';
 
@@ -40,6 +41,9 @@ const mail = `mailto:${site.footer.email}?subject=${encodeURIComponent(c.hero.ma
       </div>
     </div>
   </section>
+
+  {/* Who is behind it: the test readers asked first (2026-12-23). */}
+  <Proof />
 
   <section class="block" style="padding-top:0">
     <div class="wrap">

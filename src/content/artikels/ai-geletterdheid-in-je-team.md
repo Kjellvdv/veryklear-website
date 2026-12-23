@@ -32,6 +32,6 @@ Namen, cijfers, prijzen en data: daar zit AI het vaakst naast, en net die fouten
 
 ## Eerst de basis, dan de tools
 
-Een opleiding AI-geletterdheid voor je hele team geven we samen met een partner. Daar leert iedereen hoe AI werkt en hoe je het veilig gebruikt. Daarna beginnen wij aan de invoering zelf: de juiste tools instellen, de afspraken uitschrijven en mee bouwen aan het werk dat elke week terugkomt. Hoe dat eruitziet, lees je bij [AI implementeren](/ai).
+Een opleiding AI-geletterdheid voor je hele team geven we samen met een partner. Daar leert iedereen hoe AI werkt en hoe je het veilig gebruikt. Daarna beginnen wij aan de invoering zelf: de juiste tools instellen, de afspraken uitschrijven en mee bouwen aan het werk dat elke week terugkomt. Hoe dat eruitziet, lees je bij [In-house](/in-house).
 
 Een team dat de basis kent, durft AI ook meer te gebruiken. Denk aan wie in jouw zaak vandaag al met AI werkt: weten ze van elkaar welke gegevens ze erin stoppen?

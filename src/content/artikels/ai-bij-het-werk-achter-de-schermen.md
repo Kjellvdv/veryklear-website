@@ -53,4 +53,4 @@ Een ander voorbeeld heeft met opvolging van klanten te maken. Bij Willow willen 
 
 In geen van beide gevallen schrijft AI iets dat een klant leest. De agent bouwt mee aan iets dat mijn werk makkelijker maakt. Dat is voor een eerste project een veilige rol.
 
-Het is ook geen essentieel proces, maar een handige taak die anders vaak vergeten wordt of gewoon niet gebeurt. Op deze manier [AI implementeren](/ai) geeft je wat vertrouwen om later andere taken aan te pakken.
+Het is ook geen essentieel proces, maar een handige taak die anders vaak vergeten wordt of gewoon niet gebeurt. Op deze manier AI implementeren geeft je wat vertrouwen om later andere taken aan te pakken.

@@ -2,8 +2,8 @@
 import { render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import ArticleCard from '../../../components/ArticleCard.astro';
-import { getArticles, readingMinutes, formatDate, PILLAR_SLUG, pillarUrl, pillarArticlesUrl } from '../../../lib/articles.js';
-import { getCopy, fillPillar } from '../../../lib/copy.js';
+import { getArticles, readingMinutes, formatDate, PILLAR_SLUG, pillarArticlesUrl } from '../../../lib/articles.js';
+import { getCopy } from '../../../lib/copy.js';
 
 export async function getStaticPaths() {
   const posts = await getArticles();
@@ -59,7 +59,7 @@ const related = [
             <p class="muted" style="margin-top:8px">{c.cta_body}</p>
             <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
               <a class="btn btn-white" href={booking}>{c.cta_button}</a>
-              <a class="btn btn-ghost-white" href={pillarUrl(post.data.category)}>{fillPillar(c.cta_more, post.data.category)}</a>
+              <a class="btn btn-ghost-white" href="/#aanpak">{c.cta_more}</a>
             </div>
           </div>
         </div>

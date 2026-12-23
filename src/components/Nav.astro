@@ -5,17 +5,10 @@ import { getCopy } from '../lib/copy.js';
 const site = await getCopy('site');
 const { path = '' } = Astro.props;
 
-// Diensten opens a dropdown with the three diensten and the partners
-// (Kjell, 2026-10-21), plus the AI-marketingworkshop (Kjell, 2026-11-17).
-// On phones the sub-items show indented under it.
+// The Diensten dropdown went with the three services (Kjell, 2026-12-23). A link can
+// still take a `sub` list, which opens as a dropdown.
 const links = [
-  { href: '/diensten', label: 'Diensten', sub: [
-    { href: '/positionering', label: 'Positionering' },
-    { href: '/marketing-strategie', label: 'Marketingstrategie' },
-    { href: '/ai', label: 'AI implementeren' },
-    { href: '/ai-marketing-workshop', label: 'AI-marketingworkshop' },
-    { href: '/partners', label: 'Partners' },
-  ] },
+  { href: '/#aanpak', label: 'Aanpak' },
   { href: '/in-house', label: 'In-house' },
   { href: '/artikels', label: 'Artikels' },
   { href: '/contact', label: 'Contact' },
@@ -46,6 +39,11 @@ const isActive = (href) => (href === '/' ? path === '' || path === '/' : path ==
 <script>
   const nav = document.getElementById('nav');
   const btn = nav?.querySelector('.menu-btn');
+  // "Aanpak" jumps within the home page, so close the phone menu on a click.
+  nav?.querySelectorAll('.nav-links a').forEach((a) => a.addEventListener('click', () => {
+    nav.classList.remove('open');
+    btn?.setAttribute('aria-expanded', 'false');
+  }));
   btn?.addEventListener('click', () => {
     nav.classList.toggle('open');
     btn.setAttribute('aria-expanded', String(nav.classList.contains('open')));

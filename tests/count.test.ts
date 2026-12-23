@@ -9,7 +9,7 @@ describe("what a page visit records", () => {
     const { app, db } = setup();
     const res = await nav(
       app,
-      "/diensten?utm_source=linkedin&utm_medium=social&utm_campaign=launch&token=secret",
+      "/in-house?utm_source=linkedin&utm_medium=social&utm_campaign=launch&token=secret",
       {
         ua: PHONE_UA,
         headers: { Referer: "https://www.linkedin.com/in/someone-private/" },
@@ -18,7 +18,7 @@ describe("what a page visit records", () => {
     expect(res.status).toBe(200);
     const [row] = rows(db);
     expect(row).toMatchObject({
-      path: "/diensten",
+      path: "/in-house",
       ref_host: "linkedin.com",
       utm_source: "linkedin",
       utm_medium: "social",
@@ -40,12 +40,12 @@ describe("what a page visit records", () => {
     const { app, db } = setup();
     await nav(app, "/contact", {
       ua: UA,
-      headers: { Referer: "https://www.veryklear.com/diensten/" },
+      headers: { Referer: "https://www.veryklear.com/in-house/" },
     });
     expect(rows(db)[0]).toMatchObject({
       path: "/contact",
       ref_host: null,
-      from_path: "/diensten",
+      from_path: "/in-house",
       device: "desktop",
     });
   });
@@ -96,7 +96,7 @@ describe("what is not counted", () => {
     ["a non-HTML accept", "/", { headers: { Accept: "*/*" } }],
     ["an image fetch", "/", { headers: { "Sec-Fetch-Dest": "image" } }],
     ["a prefetch", "/", { headers: { "Sec-Purpose": "prefetch" } }],
-    ["a redirect", "/diensten/", {}],
+    ["a redirect", "/in-house/", {}],
     ["a retired URL", "/strategie", {}],
     ["a missing page", "/nope", {}],
     ["the numbers page", "/numeros", {}],
@@ -186,7 +186,7 @@ describe("automated traffic that looks like a browser", () => {
   it("adds up per day and reason", async () => {
     const { app, db, advance } = setup();
     await nav(app, "/", { headers: { "Accept-Language": null } });
-    await nav(app, "/diensten", { headers: { "Accept-Language": null } });
+    await nav(app, "/in-house", { headers: { "Accept-Language": null } });
     advance(DAY);
     await nav(app, "/", { headers: { "Accept-Language": null } });
     const perDay = rows(db, "filtered").map((r) => `${r.day}:${r.reason}:${r.n}`);
@@ -228,7 +228,7 @@ describe("the visitor's address behind Railway's edge", () => {
   it("tells visitors apart by their own address, not the edge node's", async () => {
     const { app, db } = setup();
     await nav(app, "/", behindEdge("198.51.100.1"));
-    await nav(app, "/diensten", behindEdge("198.51.100.1"));
+    await nav(app, "/in-house", behindEdge("198.51.100.1"));
     await nav(app, "/", behindEdge("198.51.100.2"));
     const v = rows(db).map((r) => r.visitor as string);
     expect(v[0]).toBe(v[1]);
@@ -259,7 +259,7 @@ describe("privacy", () => {
     const { app, db } = setup();
     const ip = "198.51.100.23";
     await nav(app, "/", { ip });
-    await nav(app, "/diensten", { ip });
+    await nav(app, "/in-house", { ip });
     await nav(app, "/", { ip, headers: { "Accept-Language": null } }); // lands in the tally
     const dump = JSON.stringify([rows(db), rows(db, "salts"), rows(db, "filtered")]);
     expect(dump).not.toContain(ip);
@@ -270,7 +270,7 @@ describe("privacy", () => {
   it("gives the same visitor the same hash on one day, and a new one the next day", async () => {
     const { app, db, advance } = setup();
     await nav(app, "/", { ip: "198.51.100.1" });
-    await nav(app, "/diensten", { ip: "198.51.100.1" });
+    await nav(app, "/in-house", { ip: "198.51.100.1" });
     await nav(app, "/", { ip: "198.51.100.2" });
     advance(DAY);
     await nav(app, "/", { ip: "198.51.100.1" });

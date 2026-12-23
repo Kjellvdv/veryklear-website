@@ -3,113 +3,214 @@
 # How to edit: change the text after the colon. Keep the indentation as it is.
 # Text after ">-" can run over several lines; it's joined into one paragraph.
 # Only fields ending in _html may contain <br> (line break). No bold in titles.
-# Save, and the preview at localhost:4321 updates.
+# Save, and the preview updates.
+#
+# Rewritten 2026-12-23 for the relaunch, from the `nl:` block in
+# ~/brands/very-klear/gtm/copy.yml. "Goedgekeurd" marks the lines Kjell approved
+# word for word: don't touch those without asking him. The rest is a proposal.
+# "Kjell leest alles na" holds for In-house and Sprint. In Studio the client approves.
 
 meta:
-  title: Very Klear Marketing Agency | positionering, marketingstrategie en AI
-  description: Marketing met technische diepgang. Positionering, marketingstrategie en AI implementeren in je bedrijf.
+  title: Contentmarketing voor kmo's | Very Klear Marketing Agency
+  description: Wij nemen de contentmarketing over van ambitieuze kmo's. Elke week content die klinkt als jouw bedrijf, vertrekkend van je positionering.
 
 hero:
-  title_html: Marketing met technische diepgang.<br />Van positionering tot AI.
-  lead: Nieuwe website? Doordachte content? Ondersteuning voor sales? Alles begint bij een helder verhaal. We brengen het samen in kaart en zetten de juiste tools op zodat ook AI jouw designs en schrijfstijl respecteert.
+  # Goedgekeurd: title_html en lead.
+  title_html: Elke week content die klinkt als jouw bedrijf.
+  lead: >-
+    Wij nemen de contentmarketing over van ambitieuze kmo's. We vertrekken van
+    je positionering, AI schrijft een eerste versie, en Kjell leest alles na
+    voor het online gaat.
   button_primary: Plan een strategiesessie
-  button_secondary: Bekijk onze diensten
+  button_secondary: Bekijk hoe we werken
 
-problems:
-  title: Waarom een helder verhaal zo belangrijk is
-  items:
-  - quote: '"Onze klanten komen via via, maar niemand weet eigenlijk waarom."'
-    body: Via via werkt. Maar het is niet schaalbaar. Ontdek exact waarom klanten voor jou kiezen, zodat je dat verhaal breder kan vertellen.
-    tag: Positionering
-  - quote: '"We doen een beetje van alles, en niets lijkt echt te werken."'
-    body: Zonder verhaal geen strategie. Wanneer je verhaal op punt staat, weet je ook wie je wil bereiken en hoe je dat best kan doen.
-    tag: Marketingstrategie
-  - quote: '"AI? Dat ziet er allemaal hetzelfde uit."'
-    body: Klopt. Omdat iedereen hetzelfde vraagt. Maar met een duidelijk verhaal en strikte richtlijnen krijg je beter en sneller resultaat.
-    tag: AI implementeren
+audience:
+  title: Je marketing groeit mee met je bedrijf
+  # Goedgekeurd: body.
+  body: >-
+    Voor ambitieuze kmo's die expertise verkopen: een boekhoudkantoor, een
+    advocatenkantoor, een IT- of rekruteringsbedrijf, een consultancy, of een
+    technisch bedrijf waar je product wat uitleg vraagt. Je doet de marketing nu
+    nog zelf, en je zoekt iemand met meer ervaring die het werk overneemt en mee
+    laat groeien met je bedrijf.
+  now:
+    title: Nu
+    body: Je doet de marketing tussen al je ander werk door.
+  later:
+    title: Straks
+    body: >-
+      Er komt elke week iets online, en jouw tijd gaat naar je klanten en je
+      groei.
 
-paths:
-  title: Even testen of zetten we alle puntjes op de i?
-  # Keep these two the same length: the two paths carry equal weight.
-  project:
-    label: Samen werken aan één project
-    title: Een duidelijk doel bereiken
-    body: Wil je je verhaal op punt zetten, marketingstrategie uitwerken of AI implementeren?
-    link: Naar de diensten →
-  fractional:
-    label: Wekelijks in-house meewerken
-    title: Een externe head of marketing
-    body: 'Elke week draaien we één of twee dagen mee om je volledige marketing te dragen met behulp van AI (en externe partners).'
-    link: Naar in-house →
-
-pillars:
-  title: Waar beginnen we?
-  link: Naar de diensten →
-  items:
+# The dark band. "Productmarketing" and "content engineering" are named here
+# once, explained in the same breath, and nowhere else on the page.
+method:
+  title: Zo maak je meer content en hou je zelf de controle
+  body: >-
+    We beginnen bij productmarketing: wie je klanten zijn, waarom ze voor jou
+    kiezen en hoe je dat vertelt. Daarbovenop bouwen we een systeem waarin AI
+    vanuit dat verhaal de eerste versies schrijft. Dat heet content engineering.
+    Zo hoef je niet elk stuk zelf te schrijven, en toch gaat er niets buiten dat
+    niemand nagelezen heeft.
+  steps:
   - title: Positionering
-    questions:
-    - In welke markt speel je echt?
-    - Wie is je ideale klant?
-    - Waarom kiest die voor jou?
-  - title: Marketingstrategie
-    questions:
-    - Welke kanalen wel, en welke niet?
-    - Veel content of veel diepgang?
-    - Meer focus op sales, marketing of product?
-  - title: AI implementeren
-    questions:
-    - Met welke tools en processen beginnen?
-    - Hoe kan ik marketing automatiseren?
-    - Wat blijft beter mensenwerk?
+    benefit: Je weet waarom je klanten voor jou kiezen, en het staat zwart op wit.
+    body: >-
+      We bellen een paar van je beste klanten op en vragen wat hen bij jou
+      bracht. Daaruit volgt wie je klant is, wat je belooft en wat je anders
+      maakt.
+  - title: Basis
+    benefit: Iedereen in je team vertrekt van hetzelfde verhaal, en elke AI-tool ook.
+    body: >-
+      We schrijven je positionering, je toon en je beste voorbeelden uit in
+      gewone tekstbestanden. Daar kan je team mee werken, en tools zoals ChatGPT
+      en Copilot ook.
+  - title: Schrijven
+    benefit: Een nieuw stuk begint niet meer bij een leeg blad.
+    body: >-
+      Alles wat je naar een lead of een klant stuurt, krijgt een eerste versie
+      vanuit die basis.
+  - title: Nalezen
+    benefit: Je weet dat er iemand met kennis van zaken naar elk stuk gekeken heeft.
+    body: >-
+      Werken we voor jou of samen met je team, dan legt Kjell elk stuk naast je
+      positionering en je toon voor het online gaat.
+  - title: Gevonden worden
+    # No promise about results in Google or in AI answers.
+    benefit: Wie iets opzoekt in Google of het aan een AI-tool vraagt, vindt bij jou een duidelijk antwoord.
+    body: >-
+      We schrijven pagina's die de vragen van je klanten gewoon beantwoorden,
+      met overal dezelfde gegevens.
 
-statement:
-  title: Geen full-time marketing team nodig?
-  body: 'Op 1 of 2 dagen per week regelen we alles: van socials tot sales-ondersteuning en website.'
-  # Facts must be true and checkable. No "seven years of AI".
-  facts:
-  - value: 7 jaar
-    text: B2B tech marketing, van startups tot scale-ups
-    # The number in this fact is counted from partners.yaml; {n} is replaced.
-  - value: '{n} partners'
-    text: vaste partners voor extra expertise
-    href: /partners
-  - value: 1 aanspreekpunt
-    text: van het eerste gesprek tot de uitvoering
-
-steps:
-  title: Een samenwerking verkennen?
+# "Sales enablement" is named here once. No posts for social media in this list.
+content_types:
+  title: Content is alles wat je een klant kan sturen
+  body: >-
+    Een blogartikel is maar een deel ervan, want alles wat bij jou de deur
+    uitgaat, kan van hetzelfde verhaal vertrekken.
   items:
-  - title: Boek een strategiesessie
-    body: Vertel ons wat je zoekt, waar je vastzit, en waar je naartoe wil.
-    meta: 60 minuten
-  - title: Krijg een voorstel
-    body: Als we de juiste partij zijn om je te helpen, stellen we de volgende stap voor.
-    meta: Project of in-house
-  - title: Start de samenwerking
-    body: Zodra alles in orde is, gaan we van start. Wij werken snel dus zorg maar dat je mee kan.
-    meta: We vliegen erin hé
+  - title: Gevonden worden
+    body: Blogartikels, gidsen en websitepagina's die antwoorden op wat je klanten zich afvragen.
+  - title: Vertrouwen geven
+    body: Klantverhalen, rapporten en inzichten die tonen wat je in huis hebt.
+  - title: Je sales helpen
+    body: >-
+      Presentaties, vergelijkingen en antwoorden op twijfels die je in een
+      verkoopgesprek kan gebruiken. Dat heet sales enablement, en het kan gaan
+      tot een pagina voor één specifieke lead.
 
-# Only shows once at least one artikel is published.
-recent:
-  title: Recent geschreven.
-  link: Alle artikels →
+# In-house leads: it takes the work off the owner's hands. Studio has no button
+# on purpose: it's a trial with almost no room, so never mention the number of
+# places. Prices from Kjell, 2026-12-23.
+tiers:
+  title: Kies zelf hoeveel je uit handen geeft
+  items:
+  - name: In-house
+    for_whom: Je wil je marketing uit handen geven aan iemand met meer ervaring.
+    body: >-
+      Wij draaien het systeem een tot drie dagen per week: je content, je site
+      en je vindbaarheid. Kjell leest alles na. Minstens drie maanden, en
+      daarna maandelijks opzegbaar.
+    price: Vanaf €3.000 per maand, excl. btw
+    link: Meer over In-house →
+    href: /in-house
+  - name: Sprint
+    for_whom: Je wil weten waarom klanten voor je kiezen, en daar met je eigen team op verder bouwen.
+    body: >-
+      We bellen eerst drie tot vijf van je klanten en werken met hun antwoorden
+      je positionering uit. Daarna bouwen we twee workflows, maken we samen de
+      eerste vier stukken en leren we je team ermee werken. In twee tot drie
+      weken.
+    price: €8.000 vaste prijs, excl. btw
+  # Goedgekeurd: Studio.
+  - name: Studio
+    for_whom: Je wil zelf schrijven vanuit een sterke basis.
+    body: >-
+      Je vult in wie je klanten zijn en hoe je klinkt. Studio stelt onderwerpen
+      voor en schrijft een eerste versie van je blogartikels. Jij past aan en
+      keurt goed, en Studio leert van je feedback. Voorlopig kan je Studio enkel
+      op proef gebruiken.
+    price: €50 per maand, excl. btw
+  choosing: >-
+    Twijfel je, begin dan bij de strategiesessie. Daar bekijken we samen welke
+    vorm bij je past.
+  button: Plan een strategiesessie
+
+# Kjell's own work, told by name and never as "we". No exact page count: it
+# dates too fast (Kjell, 2026-12-23).
+proof:
+  title: Je werkt met Kjell
+  intro: >-
+    Kjell Vandevyvere richtte Very Klear op en is je vaste aanspreekpunt. Een
+    van zijn klanten is het softwarebedrijf Willow.
+  # Goedgekeurd: body.
+  body: >-
+    Kjell bouwde dit systeem eerst bij Willow. Die site telt honderden pagina's
+    in het Nederlands en het Engels, en elke week komen er minstens tien bij.
+  person: Kjell Vandevyvere
+  role: Oprichter van Very Klear
+  fact:
+    value: 15 minuten nalezen
+    text: Zoveel tijd kost een klantverhaal bij Willow nog. Vroeger was dat een tot twee uur handwerk.
+
+why:
+  title: Waarom Very Klear
+  items:
+  - title: We luisteren eerst naar je klanten
+    body: >-
+      Zij vertellen waarom ze voor jou kiezen, en daar vertrekt alles van. Zo
+      klinkt je content als jouw bedrijf, ook al helpt AI met het schrijfwerk.
+  - title: We raden ook minder aan
+    body: >-
+      Wij zijn het bureau dat je even goed vertelt dat je iets niet moet doen.
+      Heb je al een pagina die haar werk doet, dan hoeft er geen nieuwe bij.
+  - title: We zijn niet de goedkoopste
+    body: >-
+      Goedkoper dan een groot bureau, maar duurder dan het nichtje dat ook wat
+      teksten schrijft. Wie enkel op prijs kiest, is bij ons aan het verkeerde
+      adres, en dat zeggen we liever nu dan later.
 
 faq:
   title: Wat we af en toe eens horen
   button: Stel je eigen vraag
   items:
-  - q: Voor wie werken jullie?
-    a: Voor bedrijven in Vlaanderen die willen groeien en het deftig willen doen. Technische bedrijven passen het best. Wie iets maakt of verkoopt dat wat uitleg vraagt, heeft het meest aan onze achtergrond.
+  - q: Klinkt AI-content niet allemaal hetzelfde?
+    a: >-
+      Ja, als niemand de tool vertelt wie je bent. Daarom schrijven we eerst je
+      positionering, je toon en je beste voorbeelden uit. Bij In-house en een
+      Sprint leest Kjell daarna elk stuk na voor het online gaat.
+  # Goedgekeurd: het ChatGPT-antwoord.
+  - q: Kunnen we dat niet zelf met ChatGPT?
+    a: >-
+      Dat kan. Wat meestal ontbreekt, is niet de tool maar het verhaal waar die
+      tool van vertrekt. In Very Klear Studio leg je dat verhaal eerst vast, en
+      daarna vertrekt elk artikel daarvan.
   - q: We krijgen al ons werk via via. Hebben wij dat wel nodig?
-    a: Mond-tot-mond is een goed kanaal, maar het is niet schaalbaar. De vraag is of je weet waarom het werkt, want dat vertelt je hoe je nog meer klanten kan krijgen.
-  - q: AI, is dat niet iets voor grote bedrijven?
-    a: Integendeel. Hoe kleiner je bedrijf, hoe makkelijker je ermee aan de slag kan. Zelfs met €100 per maand kom je trouwens al heel ver.
-  - q: Wat kost een samenwerking?
-    a: 'Dat hangt af van wat je zoekt en dat bespreken we na de strategiesessie, met een duidelijke scope. We zijn niet de goedkoopste maar zoals ze zeggen: "If you pay peanuts, you get monkeys."'
-  - q: Wat is het verschil tussen een project en in-house?
-    a: Op projectbasis spreken we een duidelijke scope af en krijg je waarvoor je betaalt. In-house werken we elke week een dag (of twee) bij jou mee en volgen we op wat er die week nodig is. We implementeren ook steeds nieuwe systemen waar je verder op kan bouwen. Hiervoor betaal je een vaste prijs per maand.
+    a: >-
+      Mond-tot-mond is een kanaal, en meestal een goed. De vraag is of je weet
+      waarom het werkt, want dat vertelt je hoe je er meer van krijgt. Daarom
+      begint het werk hier bij de klanten die je al hebt.
+  - q: We hebben al eens met een bureau gewerkt en daar kwam weinig uit.
+    a: >-
+      Dat gebeurt meestal omdat er begonnen wordt bij een kanaal of bij zoveel
+      mogelijk posts, en niet bij je klanten. Achteraf kan dan niemand zeggen of
+      het iets gedaan heeft. Hier is de eerste stap klein genoeg om op zich te
+      beoordelen.
+  - q: We hebben eigenlijk geen tijd om daaraan te beginnen.
+    a: >-
+      Daarom is de eerste stap één gesprek, en begint de positionering met een
+      paar telefoontjes naar je eigen klanten. Kies je In-house, dan doen wij het
+      werk en gaat jouw tijd naar het nalezen.
+  # The only mention of social media on this page (Kjell, 2026-12-23).
+  - q: Doen jullie ook sociale media?
+    a: Daarvoor werken we met partners.
+  # Answered here, quietly, and nowhere else on the page.
+  - q: Wat kost de strategiesessie?
+    a: De strategiesessie zelf kost niets.
 
 # Closing red block. Leave out to use the default from site.yaml.
 cta:
-  heading: Even bellen?
-  body: Graag wat meer info? Wil je uitzoeken of het een goede match zal zijn? Of gewoon eens een uurtje sparren over marketing? No problemo.
+  heading: Vertel ons waar je mee bezig bent
+  body: >-
+    Een uur over wat nu werkt en wat niet. Geen pitch. Denken we dat je ons niet
+    nodig hebt, dan zeggen we dat ook.

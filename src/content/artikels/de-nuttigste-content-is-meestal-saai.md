@@ -42,4 +42,4 @@ Dat het nu zo snel gaat, komt doordat we die instructies in het begin na elk art
 
 Noteer een week lang de vragen die je klanten stellen, aan de telefoon, in mails, in de winkel... Zet de vragen die het vaakst terugkomen op één pagina als FAQ met je echte antwoord. Dat is je eerste stuk content, en het werkt vanaf de dag dat het online staat.
 
-Meer over hoe we dat aanpakken vind je bij [marketingstrategie](/marketing-strategie).
+Meer over hoe we dat aanpakken vind je bij [onze aanpak](/#aanpak).

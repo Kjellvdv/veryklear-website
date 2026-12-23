@@ -94,7 +94,7 @@ describe("tallying signatures", () => {
   it("tallies a counted visit under its language group, per day", async () => {
     const { app, db } = setup(on);
     await nav(app, "/", { headers: { "Accept-Language": "en-US,en;q=0.9" } });
-    await nav(app, "/diensten", { headers: { "Accept-Language": "en-US,en;q=0.9" } });
+    await nav(app, "/in-house", { headers: { "Accept-Language": "en-US,en;q=0.9" } });
     await nav(app, "/", { ua: CHROME_UA, headers: { "Accept-Language": "nl-BE,nl;q=0.9" } });
     const all = signals(db);
     expect(all).toHaveLength(2);
@@ -114,11 +114,11 @@ describe("tallying signatures", () => {
 
   it("never keeps an address, a visitor hash, a path or a user agent", async () => {
     const { app, db } = setup(on);
-    await nav(app, "/diensten?utm_source=secret", { ip: "198.51.100.23", ua: PHONE_UA });
+    await nav(app, "/in-house?utm_source=secret", { ip: "198.51.100.23", ua: PHONE_UA });
     const dump = JSON.stringify(signals(db));
     for (const forbidden of [
       "198.51.100.23",
-      "diensten",
+      "in-house",
       "secret",
       "iPhone",
       "AppleWebKit",

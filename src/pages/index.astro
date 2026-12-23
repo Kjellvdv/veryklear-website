@@ -1,77 +1,71 @@
 ---
 // Copy lives in src/content/copy/home.yaml. This file is layout only.
+// Page-only styles sit in the <style> block below; shared ones in global.css.
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import Faq from '../components/Faq.astro';
 import CtaFinal from '../components/CtaFinal.astro';
-import ArticleCard from '../components/ArticleCard.astro';
-import { getArticles, PILLARS, pillarUrl } from '../lib/articles.js';
+import Proof from '../components/Proof.astro';
 import { getCopy } from '../lib/copy.js';
 
 const c = await getCopy('home');
-const partnerCount = Object.keys((await getCopy('partners')).items).length;
 const booking = (await getCopy('site')).booking_page;
-const recent = (await getArticles()).slice(0, 3);
 ---
 
 <Base title={c.meta.title} description={c.meta.description} path="/">
   <Hero title={c.hero.title_html} lead={c.hero.lead}>
     <a class="btn btn-white" href={booking}>{c.hero.button_primary}</a>
-    <a class="btn btn-ghost-white" href="/diensten">{c.hero.button_secondary}</a>
+    <a class="btn btn-ghost-white" href="#aanpak">{c.hero.button_secondary}</a>
   </Hero>
 
   <section class="block block-first">
-    <div class="wrap">
-      <div class="s-head">
-        <h2 class="h-section">{c.problems.title}</h2>
+    <div class="wrap audience">
+      <div>
+        <h2 class="h-section">{c.audience.title}</h2>
+        <p class="lead muted">{c.audience.body}</p>
       </div>
-      <div class="grid-3">
-        {c.problems.items.map((p) => (
-          <article class="card card-paper problem">
-            <p class="q">{p.quote}</p>
-            <p class="a muted">{p.body}</p>
-            <span class="tag">{p.tag}</span>
-          </article>
-        ))}
+      <div class="now-later">
+        <div class="card card-paper">
+          <h3 class="h-card">{c.audience.now.title}</h3>
+          <p class="muted">{c.audience.now.body}</p>
+        </div>
+        <div class="card card-tint">
+          <h3 class="h-card">{c.audience.later.title}</h3>
+          <p>{c.audience.later.body}</p>
+        </div>
       </div>
     </div>
   </section>
 
-  {/* The one dark band on the page: a rhythm break for the three services. */}
-  <section class="block block-dark">
+  {/* The one dark band on the page. Never next to a red block (design-spec). */}
+  <section class="block block-dark" id="aanpak">
     <div class="wrap">
-      <div class="s-head-row">
-        <div class="s-head">
-          <h2 class="h-section">{c.pillars.title}</h2>
-        </div>
-        <a class="btn btn-dark-line" href="/diensten">{c.pillars.link}</a>
+      <div class="method-head">
+        <h2 class="h-section">{c.method.title}</h2>
+        <p>{c.method.body}</p>
       </div>
-      <div class="grid-3">
-        {c.pillars.items.map((p, i) => (
-          <a class="card dark-card overview-card" href={pillarUrl(PILLARS[i])}>
-            <span class="big-num">{String(i + 1).padStart(2, '0')}</span>
-            <h3 class="h-card">{p.title}</h3>
-            <ul>{p.questions.map((q) => <li>{q}</li>)}</ul>
-            <span class="round-arrow" aria-hidden="true">→</span>
-          </a>
+      <ol class="method-steps">
+        {c.method.steps.map((s, i) => (
+          <li>
+            <span class="num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+            <h3 class="h-card">{s.title}</h3>
+            <p class="benefit">{s.benefit}</p>
+            <p class="how">{s.body}</p>
+          </li>
         ))}
-      </div>
+      </ol>
     </div>
   </section>
 
   <section class="block">
     <div class="wrap">
       <div class="s-head">
-        <h2 class="h-section">{c.paths.title}</h2>
+        <h2 class="h-section">{c.content_types.title}</h2>
+        <p class="lead">{c.content_types.body}</p>
       </div>
-      <div class="grid-2">
-        {[[c.paths.project, '/diensten'], [c.paths.fractional, '/in-house']].map(([p, href]) => (
-          <a class="card card-paper" href={href} style="text-decoration:none">
-            <span class="label">{p.label}</span>
-            <h3 class="h-card" style="margin-top:6px">{p.title}</h3>
-            <p class="muted">{p.body}</p>
-            <div class="card-foot"><span class="link-arrow">{p.link}</span></div>
-          </a>
+      <div class="grid-3 even-3 types">
+        {c.content_types.items.map((t) => (
+          <div class="card card-paper"><h3 class="h-card">{t.title}</h3><p class="muted">{t.body}</p></div>
         ))}
       </div>
     </div>
@@ -79,56 +73,37 @@ const recent = (await getArticles()).slice(0, 3);
 
   <section class="block" style="padding-top:0">
     <div class="wrap">
-      <div class="card card-grad cut statement">
-        <div class="grain"></div>
-        <div style="position:relative">
-          <h2>{c.statement.title}</h2>
-          <p class="muted" style="margin-top:16px;max-width:48ch">{c.statement.body}</p>
-        </div>
-        <div class="facts" style="position:relative">
-          {c.statement.facts.map((f) => {
-            const Tag = f.href ? 'a' : 'div';
-            const [fig, ...unit] = f.value.replace('{n}', String(partnerCount)).split(' ');
-            return <Tag class="fact" href={f.href}><b><span class="fig">{fig}</span> {unit.join(' ')}</b><span>{f.text}</span></Tag>;
-          })}
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" style="padding-top:0">
-    <div class="wrap">
-      <div class="s-head"><h2 class="h-section">{c.steps.title}</h2></div>
-      <div class="steps-track" aria-hidden="true"></div>
-      <div class="steps">
-        {c.steps.items.map((s) => (
-          <div class="card card-paper step">
-            <div class="n"></div>
-            <h3 class="h-card">{s.title}</h3>
-            <p class="muted">{s.body}</p>
-            <p class="meta">{s.meta}</p>
+      <div class="s-head" id="samenwerken" style="scroll-margin-top:32px"><h2 class="h-section">{c.tiers.title}</h2></div>
+      <div class="grid-3 even-3">
+        {c.tiers.items.map((t, i) => (
+          <div class={`card tier ${i === 0 ? 'card-tint' : 'card-paper'}`}>
+            <h3 class="tier-name">{t.name}</h3>
+            <p class="for-whom">{t.for_whom}</p>
+            <p class={i === 0 ? undefined : 'muted'}>{t.body}</p>
+            {t.price && <p class="price">{t.price}</p>}
+            {t.href && <div class="card-foot"><a class="link-arrow" href={t.href}>{t.link}</a></div>}
           </div>
         ))}
       </div>
+      <div class="choosing">
+        <p>{c.tiers.choosing}</p>
+        <a class="btn btn-red" href={booking}>{c.tiers.button}</a>
+      </div>
     </div>
   </section>
 
-  {/* Proof section (ZYGO story + quote) stays out until there's a real quote.
-      Nothing on this site is invented. */}
+  <Proof />
 
-  {recent.length > 0 && (
-    <section class="block" style="padding-top:0">
-      <div class="wrap">
-        <div class="s-head-row">
-          <div class="s-head"><h2 class="h-section">{c.recent.title}</h2></div>
-          <a class="link-arrow" href="/artikels">{c.recent.link}</a>
-        </div>
-        <div class={recent.length < 3 ? 'grid-2' : 'grid-3'}>
-          {recent.map((post, i) => <ArticleCard post={post} index={i} />)}
-        </div>
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="s-head"><h2 class="h-section">{c.why.title}</h2></div>
+      <div class="grid-3 even-3">
+        {c.why.items.map((w) => (
+          <div class="card card-paper"><h3 class="h-card">{w.title}</h3><p class="muted">{w.body}</p></div>
+        ))}
       </div>
-    </section>
-  )}
+    </div>
+  </section>
 
   <section class="block" style="padding-top:0">
     <div class="wrap faq-layout">
@@ -142,3 +117,45 @@ const recent = (await getArticles()).slice(0, 3);
 
   <CtaFinal copy={c.cta} />
 </Base>
+
+<style>
+  .audience{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+  .audience .lead{margin-top:20px}
+  .now-later{display:grid;gap:20px}
+
+  .method-head{display:grid;grid-template-columns:1fr 1.25fr;gap:24px 56px;align-items:start;margin-bottom:56px}
+  .method-head p{font-size:1.08rem;line-height:1.65;color:rgba(255,255,255,.82)}
+  .method-steps{list-style:none;margin:0;padding:0;border-bottom:1px solid #2b2b2b}
+  .method-steps li{display:grid;grid-template-columns:88px 190px 1fr 1.15fr;gap:32px;align-items:baseline;padding:28px 0;border-top:1px solid #2b2b2b}
+  .num{font-size:2.6rem;font-weight:500;line-height:1;letter-spacing:-.04em;color:var(--red-light);font-variant-numeric:tabular-nums}
+  .benefit{font-weight:600;line-height:1.5}
+  .how{font-size:.95rem;color:rgba(255,255,255,.72)}
+
+  /* The third card carries more text, so it gets more width. */
+  .types{grid-template-columns:1fr 1fr 1.45fr}
+
+  /* The tint has no border of its own; keep its text level with its neighbours. */
+  .card-tint{border:1px solid transparent}
+  .tier{display:flex;flex-direction:column}
+  .tier-name{font-size:1.6rem;font-weight:700;line-height:1.15;letter-spacing:-.01em}
+  .tier .for-whom{margin:12px 0 14px;font-weight:600;line-height:1.45}
+  /* Prices line up along the bottom; the In-house link sits under its price. */
+  .tier .price{margin-top:auto;padding-top:22px;font-weight:700}
+  .tier .card-foot{margin-top:0;padding-top:14px}
+  .choosing{display:flex;justify-content:space-between;align-items:center;gap:20px 40px;flex-wrap:wrap;margin-top:32px}
+  .choosing p{max-width:56ch;font-size:1.08rem}
+
+
+  /* Three cards of equal weight: straight from three columns to one, so there's
+     never a 2 + 1 row with a hole in it. */
+  @media (max-width:900px){
+    .even-3,.audience,.method-head{grid-template-columns:1fr}
+    .audience{gap:36px}
+    .method-head{margin-bottom:40px}
+    .method-steps li{grid-template-columns:64px 1fr;gap:10px 16px;padding:26px 0}
+    .benefit,.how{grid-column:2}
+  }
+  @media (max-width:560px){
+    .benefit,.how{grid-column:1/-1}
+  }
+</style>

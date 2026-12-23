@@ -2,13 +2,12 @@
 // Copy lives in src/content/copy/contact.yaml; contact details in site.yaml.
 // The one page without a hero (Kjell, 2026-10-07): it opens straight on the form.
 import Base from '../layouts/Base.astro';
-import { PILLARS } from '../lib/articles.js';
 import { getCopy } from '../lib/copy.js';
 import { FORM_ENDPOINT } from '../lib/form.js';
 
 const c = await getCopy('contact');
 const { footer: site, booking_page: booking } = await getCopy('site');
-const topics = [...PILLARS, ...c.form.topics_extra];
+const topics = c.form.topics;
 const [street, city] = site.address.split(', ');
 ---
 
