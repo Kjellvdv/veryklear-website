@@ -1,5 +1,5 @@
 # Copy around an English case study (www.veryklear.com/en/case-studies/<case>).
-# Added 2026-12-16 (Kjell): the ZYGO case, unlisted until the bilingual relaunch.
+# Added 2026-12-16 (Kjell): the ZYGO case. Listed since the English home page links to it.
 # The case text itself lives in src/content/cases/<case>.md.
 # Change the text after the colon, keep the indentation.
 
