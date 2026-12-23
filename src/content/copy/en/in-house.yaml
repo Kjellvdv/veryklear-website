@@ -31,8 +31,8 @@ timeline:
     text: We talk to a few of your customers and work out who you're for and why they choose you.
   - title: Write it down
     text: Your positioning, your voice and good examples go into files that your team and your AI tools can work from.
-  - title: Start publishing
-    text: Articles, case studies, web pages and sales material start going out, and you get a fixed weekly rhythm.
+  - title: Get to work
+    text: We start with what you need most, whether that's new content, a sharper website or material for your sales team.
   - title: Adjust as we learn
     text: We look at what your buyers and your sales team respond to, and we do more of that.
 
@@ -67,17 +67,23 @@ fit:
   - you already know exactly what you want and only need someone to carry it out
   - you don't have customers yet
 
+# Kjell, 2026-12-23: always a product marketing and content marketing approach, and the
+# client decides where the focus goes.
 included:
-  title: What you can expect from us
+  title: You decide where we focus
+  lead: >-
+    Product marketing and content marketing are always the basis, so everything
+    starts from who your customers are and why they choose you. What we work on
+    then depends on what you need most, and that can change along the way.
   extras:
-  - title: One person who owns your marketing
-    text: Kjell plans the work with you, does it or brings in the right person, and tells you what he'd skip.
-  - title: New content every week
-    text: AI drafts it from your positioning, and Kjell checks it before it goes out. You choose whether you want to approve everything too.
-  - title: Support for your team
-    text: Your designer or junior marketer gets someone senior to ask for advice, and sales gets material they can use with prospects.
-  - title: A setup that stays with you
-    text: The positioning, the instructions and the templates are yours, so your team can take over whenever you're ready.
+  - title: More content
+    text: Articles, case studies and reports that sound like your company. Kjell checks everything, and you choose whether you want to approve it too.
+  - title: A sharper website
+    text: Pages that explain what you do more clearly, and answer the questions your buyers ask.
+  - title: Sales enablement
+    text: Decks, comparisons and answers to common objections that your sales team can use with prospects.
+  - title: Conversion optimisation
+    text: We look at where visitors drop off and improve those pages, so it gets easier to contact you.
 
 compare:
   id: compare
@@ -126,7 +132,8 @@ faq:
     a: >-
       With Kjell, from the first call. He leads the work and checks what goes out.
       If you need a specialist, for design or photography for instance, we can
-      bring in one of our partners.
+      bring in one of our partners. And if you already have a designer or a junior
+      marketer, they get someone senior to ask for advice.
   - q: Our field is technical or regulated. How do you get the facts right?
     a: >-
       We work from your own documents and from interviews with your experts, and we

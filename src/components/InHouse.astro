@@ -116,7 +116,10 @@ const last = c.timeline.steps.length - 1;
 
   <section class="block" style="padding-top:0">
     <div class="wrap">
-      <div class="s-head"><h2 class="h-section">{c.included.title}</h2></div>
+      <div class="s-head">
+        <h2 class="h-section">{c.included.title}</h2>
+        {c.included.lead && <p class="lead">{c.included.lead}</p>}
+      </div>
       {c.included.base_title && <div class="card card-grad cut" style="padding:40px">
         <div class="grain"></div>
         <div style="position:relative;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center">
