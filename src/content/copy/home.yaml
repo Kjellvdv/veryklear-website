@@ -50,7 +50,7 @@ method:
     We beginnen bij productmarketing: wie je klanten zijn, waarom ze voor jou
     kiezen en hoe je dat vertelt. Daarbovenop bouwen we een systeem waarin AI
     vanuit dat verhaal de eerste versies schrijft. Dat heet content engineering.
-    Zo hoef je niet elk stuk zelf te schrijven, en toch gaat er niets buiten dat
+    Zo hoef je niet alles zelf te schrijven, en toch gaat er niets buiten dat
     niemand nagelezen heeft.
   steps:
   - title: Positionering
@@ -66,16 +66,16 @@ method:
       gewone tekstbestanden. Daar kan je team mee werken, en tools zoals ChatGPT
       en Copilot ook.
   - title: Schrijven
-    benefit: Een nieuw stuk begint niet meer bij een leeg blad.
+    benefit: Nieuwe content begint niet meer bij een leeg blad.
     body: >-
       Alles wat je naar een lead of een klant stuurt, krijgt een eerste versie
       vanuit die basis.
   - title: Nalezen
-    benefit: Je weet dat er iemand met kennis van zaken naar elk stuk gekeken heeft.
+    benefit: Je weet dat er iemand met kennis van zaken naar alles gekeken heeft.
     body: >-
-      Werken we voor jou of samen met je team, dan legt Kjell elk stuk naast je
-      positionering en je toon voor het online gaat. Of je ook elk stuk wil
-      goedkeuren, kies je zelf.
+      Werken we voor jou of samen met je team, dan legt Kjell alles naast je
+      positionering en je toon voor het online gaat. Als je alles zelf wil
+      nalezen, kan dat ook.
   - title: Gevonden worden
     # No promise about results in Google or in AI answers.
     benefit: Wie iets opzoekt in Google of het aan een AI-tool vraagt, vindt bij jou een duidelijk antwoord.
@@ -120,7 +120,7 @@ tiers:
     body: >-
       We bellen eerst drie tot vijf van je klanten en werken met hun antwoorden
       je positionering uit. Daarna bouwen we twee workflows, maken we samen de
-      eerste vier stukken en leren we je team ermee werken. In twee tot drie
+      eerste vier teksten en leren we je team ermee werken. In twee tot drie
       weken.
     price: €8.000 vaste prijs, excl. btw
   # Goedgekeurd: Studio.
@@ -179,7 +179,7 @@ faq:
     a: >-
       Ja, als niemand de tool vertelt wie je bent. Daarom schrijven we eerst je
       positionering, je toon en je beste voorbeelden uit. Bij In-house en een
-      Sprint leest Kjell daarna elk stuk na voor het online gaat.
+      Sprint leest Kjell daarna alles na voor het online gaat.
   # Goedgekeurd: het ChatGPT-antwoord.
   - q: Kunnen we dat niet zelf met ChatGPT?
     a: >-
