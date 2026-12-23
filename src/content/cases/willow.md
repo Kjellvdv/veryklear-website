@@ -47,7 +47,7 @@ I approved most of those posts myself. The rest came from Ali, a colleague, and 
 
 ## More people find the guides since their rebuild
 
-Willow also has three free social media guides, with more than sixty lessons in English and as many in Dutch. Most of them came over from the old site, and some of the advice had aged. So at the end of November I went through all of them with the same system. Every lesson got corrected, several were rewritten, and each guide now ends in quizzes and a certificate.
+Willow also has three free social media guides, with more than sixty lessons in English and as many in Dutch. In August we moved them over from Webflow as they were, even though some of the advice had aged. Then, at the end of November, I went through all of them with the same system. Every lesson got corrected, several were rewritten, and each guide now ends in quizzes and a certificate.
 
 More people started finding them within weeks. Between the launch and the rebuild, the guides brought in about five clicks a week. In the four weeks from 23 November that became about 21, which is also more than the roughly 13 a week they had on the old site. Those are small numbers, and it's only been a month, but they come from people looking for exactly what the lessons teach.
 
