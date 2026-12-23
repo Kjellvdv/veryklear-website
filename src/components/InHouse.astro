@@ -203,4 +203,6 @@ const last = c.timeline.steps.length - 1;
   .example-quote{margin:36px 0 0;max-width:62ch}
   .example-quote blockquote{margin:0;font-size:1.25rem;font-weight:600;line-height:1.5}
   .example-quote figcaption{margin-top:10px}
+  /* Two columns leave about three words a line on a phone. */
+  @media (max-width:560px){.timeline{grid-template-columns:1fr}}
 </style>
