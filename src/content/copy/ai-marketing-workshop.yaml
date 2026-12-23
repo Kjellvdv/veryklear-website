@@ -2,6 +2,9 @@
 # Added 2026-11-16 (Kjell): a fixed offer next to the open-ended /ai service.
 # One company (one person or a whole team), one full day at their office,
 # €1.400 excl. btw, transport extra beyond 100 km, a month of questions after.
+# Since 2026-12-23 (Kjell): we work from what the client already has and build ONE
+# workflow together, which they expand on themselves. Working out the positioning is
+# the Sprint. The fee comes off a Sprint booked within three months.
 # The point that sets it apart: done with you, not a classic workshop where you
 # do the work and an instructor watches over your shoulder.
 # Change the text after the colon, keep the indentation. Fields ending in _html
@@ -9,11 +12,11 @@
 
 meta:
   title: AI-marketingworkshop op maat | Very Klear Marketing Agency
-  description: 'Eén dag bij jou op kantoor zetten we samen je AI-marketingsysteem op, voor visuals, nieuwsbrieven, ads, sociale media en meer. €1.400 excl. btw.'
+  description: 'Eén dag bij jou op kantoor maken we van wat je al hebt een AI-systeem dat werkt, en bouwen we samen je eerste workflow. €1.400 excl. btw.'
 
 hero:
   title_html: AI-marketingworkshop op maat.<br />Eén dag samen, en ChatGPT of Claude kent je merk.
-  lead: Op één dag leggen we bij jou op kantoor vast wie je bent, hoe je schrijft en hoe je eruitziet, rechtstreeks in de AI-tool die je al gebruikt. Daardoor maak je daarna visuals, nieuwsbrieven, ads, posts en blogartikels die klinken en eruitzien als jouw bedrijf. We bouwen het samen met jou, op je eigen werk, voor €1.400 excl. btw.
+  lead: We vertrekken van wat je al hebt, zoals je website, je huisstijl en teksten waar je trots op bent. Op één dag zetten we dat bij jou op kantoor om in een AI-systeem dat werkt, in de tool die je al gebruikt. Daarna bouwen we samen één workflow, en met die als voorbeeld maak je de volgende zelf. €1.400 excl. btw.
   button_primary: Vraag een datum aan
   button_secondary: Eerst kennismaken
   mail_subject: AI-marketingworkshop
@@ -35,32 +38,32 @@ included:
   title: Wat heb je na één dag?
   items:
   - title: Je merk staat vast in je tool
-    text: Je verhaal, je schrijfstijl en je huisstijl staan uitgeschreven en liggen vast in je AI-tool. Zo hoef je nooit meer uit te leggen wie je bent.
-  - title: Een vaste instructie per taak
-    text: Voor elke taak die vaak terugkomt, zoals een nieuwsbrief, een advertentie of een post, krijg je een vaste instructie. Zo volgt het resultaat meteen je stijl, zonder dat je alles opnieuw moet uitleggen.
-  - title: In de tool die je al gebruikt
-    text: Alles werkt in Claude, Gemini of ChatGPT. Je hebt wel een betalend abonnement nodig.
-  - title: Getest op je eigen werk
-    text: We maken samen de eerste stukken en sturen bij tot ze klinken en eruitzien zoals jij het wil.
-  - title: Eén persoon of je hele team
-    text: Wie erbij zit, kies je zelf. En daarna werkt iedereen met dezelfde instructies.
-  - title: Een maand antwoorden
+    text: Je krijgt een project in ChatGPT, Claude of Gemini met je verhaal, je schrijfstijl, je huisstijl en je beste voorbeelden erin. Zo hoef je niet telkens opnieuw uit te leggen wie je bent.
+  - title: Je eerste workflow werkt
+    text: 'Je kiest één taak die vaak terugkomt, zoals je nieuwsbrief, een klantverhaal of een blogartikel. Daar schrijven we de vaste stappen voor uit: wat jij aanlevert, wat de tool ermee doet en waar jij nakijkt. Aan het einde heb je een tekst die klaar is om na te lezen.'
+  - title: Je bouwt zelf verder
+    text: We tonen je hoe die workflow in elkaar zit. Zo maak je de volgende zelf, op dezelfde basis.
+  - title: Je werkt in je eigen tool
+    text: Je moet geen nieuwe software leren, enkel een betalend abonnement hebben. Wie er die dag bij zit, kies je zelf. Dat kan jij alleen zijn, maar ook je hele team.
+  - title: Je hebt een eerste resultaat
+    text: We testen de workflow op echt werk van jou en sturen bij tot het klinkt en eruitziet zoals jij het wil.
+  - title: Je krijgt nog een maand antwoord
     text: Loop je daarna ergens op vast, dan mail je ons gewoon je vraag. De hele maand na de workshop beantwoorden we ze allemaal.
 
 steps:
   title: Hoe verloopt de dag?
   items:
   - title: We bereiden voor
-    text: Vooraf sturen we je een korte vragenlijst over je bedrijf, je klanten en wat je met AI wil maken, en vragen we wat voorbeelden, zoals je logo, je huisstijl en teksten waar je trots op bent. Liever samen invullen? Dan doen we dat op de dag zelf.
+    text: Vooraf sturen we je een korte vragenlijst over je bedrijf en je klanten, en vragen we wat voorbeelden, zoals je logo, je huisstijl en teksten waar je trots op bent. Je kiest ook al welke taak we aanpakken.
   - title: We zetten alles samen op
-    text: Een volledige dag bij jou op kantoor. Eerst zetten we de richtlijnen en skills op in je eigen tool, dan maken we samen de eerste visuals en teksten en sturen we bij tot alles klopt.
+    text: Een volledige dag bij jou op kantoor. Eerst leggen we je richtlijnen vast in je eigen tool. Daarna bouwen we samen de workflow die je koos, en testen we die op je eigen werk.
   - title: Je gaat zelf aan de slag
-    text: Daarna werk je er zelf mee. Loop je vast of wil je iets bijsturen, dan mail je ons en zoeken we het samen uit.
+    text: Je werkt met je eerste workflow, en wanneer je er klaar voor bent, begin je aan een tweede. Loop je vast of wil je iets bijsturen, dan mail je ons en zoeken we het samen uit.
 
 price:
   label: Prijs
   amount: €1.400 excl. btw
-  text: Een volledige dag bij jou op kantoor, overal in Vlaanderen. De voorbereiding en een maand vragen achteraf zijn inbegrepen. Ligt je kantoor meer dan 100 km van ons kantoor in Ieper, dan rekenen we de verplaatsing apart.
+  text: Een volledige dag bij jou op kantoor, overal in Vlaanderen. De voorbereiding en een maand vragen achteraf zijn inbegrepen. Ligt je kantoor meer dan 100 km van ons kantoor in Ieper, dan rekenen we de verplaatsing apart. Boek je binnen de drie maanden een Sprint, dan trekken we de prijs van de workshop daarvan af.
   button: Vraag een datum aan
 
 fit:
@@ -73,6 +76,7 @@ fit:
   no_title: Past niet als
   no:
   - je een opleiding AI-geletterdheid zoekt voor een grote groep, want daarvoor werken we met een partner
+  - je eerst nog wil uitzoeken waarom klanten voor jou kiezen, want daarvoor is er de Sprint
   - je wil dat AI alles alleen doet, zonder dat iemand nog meekijkt
   - je na de dag geen tijd vrijmaakt om het ook te gebruiken
 
@@ -88,12 +92,12 @@ faq:
   items:
   - q: Welke AI-tool heb ik nodig?
     a: Claude, Gemini of ChatGPT, met een betalend abonnement. Heb je er nog geen, dan helpen we je kiezen voor de dag.
-  - q: Wat kan ik er daarna mee maken?
-    a: 'Dat kies je zelf: visuals, nieuwsbrieven, ads, posts voor sociale media, blogartikels, landingspagina''s of webdesign. We laten werken wat jij nodig hebt.'
+  - q: Welke workflow bouwen we?
+    a: Die kies je zelf. Een taak die elke week of elke maand terugkomt, werkt het best, want daar heb je er meteen iets aan. Twijfel je tussen een paar, dan kiezen we samen voor de dag.
+  - q: Wat is het verschil met een Sprint?
+    a: In de workshop werken we met het verhaal dat je al hebt. In een Sprint bellen we eerst een paar van je klanten en werken we je positionering uit, en daarna bouwen we twee workflows en maken we de eerste stukken samen met je team. Begin je met de workshop en boek je binnen de drie maanden een Sprint, dan trekken we de prijs van de workshop daarvan af.
   - q: Werkt het ook als ik nog geen huisstijl of nieuwsbrief heb?
     a: Ja. We vertrekken van wat er al is, zoals je website, je logo en hoe je over je werk praat, en schrijven daar samen de richtlijnen uit. Een volledige huisstijl ontwerpen zit er niet in, maar je hebt er ook geen nodig om te beginnen.
-  - q: Wat kost de AI-marketingworkshop?
-    a: €1.400 excl. btw voor een volledige dag bij jou op kantoor, met de voorbereiding en een maand vragen achteraf. Ligt je kantoor meer dan 100 km van ons kantoor in Ieper, dan rekenen we de verplaatsing apart.
   - q: Hoe boek ik de workshop?
     a: Stuur ons een mail met een paar data die je passen. Wil je eerst kennismaken, dan plan je een strategiesessie van een uurtje en bekijken we samen of de dag bij je past.
 

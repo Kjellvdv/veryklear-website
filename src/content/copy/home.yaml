@@ -115,11 +115,12 @@ tiers:
     link: Meer over In-house →
     href: /in-house
   - name: Sprint
-    for_whom: Je wil het systeem zelf in handen, met je eigen team.
+    for_whom: Je wil weten waarom klanten voor je kiezen, en daar met je eigen team op verder bouwen.
     body: >-
-      Een paar weken samen: je positionering, de basis waar je team en je tools
-      van vertrekken, de eerste versies, en uitleg zodat jullie het daarna zelf
-      draaien.
+      We bellen eerst drie tot vijf van je klanten en werken met hun antwoorden
+      je positionering uit. Daarna bouwen we twee workflows, maken we samen de
+      eerste vier stukken en leren we je team ermee werken. In twee tot drie
+      weken.
     price: €8.000 vaste prijs, excl. btw
   # Goedgekeurd: Studio.
   - name: Studio
