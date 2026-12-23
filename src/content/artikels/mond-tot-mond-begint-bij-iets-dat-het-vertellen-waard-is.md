@@ -36,4 +36,4 @@ Een bedrijf dat goed werk levert, krijgt tevreden klanten. Een bedrijf dat weet 
 
 ## Waar kan je beginnen?
 
-Je hoeft niks nieuws te verzinnen. De kans is groot dat je zo'n moment al hebt, ergens in hoe je werkt, en dat het nu toevallig gebeurt in plaats van altijd. Vraag je laatste klanten eens waarom ze bij je kwamen en let op welk moment ze zelf aanhalen. Dat is ook waar [marketingstrategie](/marketing-strategie) bij ons begint: bij de klanten die je al hebt.
+Je hoeft niks nieuws te verzinnen. De kans is groot dat je zo'n moment al hebt, ergens in hoe je werkt, en dat het nu toevallig gebeurt in plaats van altijd. Vraag je laatste klanten eens waarom ze bij je kwamen en let op welk moment ze zelf aanhalen. Dat is ook waar [onze aanpak](/#aanpak) begint: bij de klanten die je al hebt.

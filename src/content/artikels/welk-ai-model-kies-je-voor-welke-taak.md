@@ -36,6 +36,6 @@ Met die denkknop gaat het net zo. Het maximum hebben we bijna nooit nodig.
 
 Begin onderaan. Probeer de taak eerst met het kleinste model, en is het resultaat goed, dan ben je klaar en had je ook het snelste antwoord. Mist het nuance of volgt het je instructies niet, ga dan één trap hoger. Na een paar weken weet je welk werk welk model vraagt, en dat blijft verrassend stabiel.
 
-Het telt het meest bij werk dat zich herhaalt. Een samenvatting van elke nieuwe aanvraag of een antwoord op elke vraag via je website gebeurt honderden keren, en daar maakt het model het verschil op je factuur. Bij de [automatisaties die we voor zaken bouwen](/ai) is dat dan ook een van de eerste keuzes: welk model doet deze stap, en welk de volgende.
+Het telt het meest bij werk dat zich herhaalt. Een samenvatting van elke nieuwe aanvraag of een antwoord op elke vraag via je website gebeurt honderden keren, en daar maakt het model het verschil op je factuur. Bij de automatisaties die we voor zaken bouwen is dat dan ook een van de eerste keuzes: welk model doet deze stap, en welk de volgende.
 
 Kijk de volgende keer voor je op verzenden drukt eens naar dat menuutje bovenaan. Grote kans dat er het zwaarste model staat, voor een mail die Haiku even deftig had geschreven.

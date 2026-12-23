@@ -40,4 +40,4 @@ Uit die vele gesprekken leer ik waar de klanten mee vastzitten. Dat is heel waar
 
 ## Eén verhaal, op twee plaatsen
 
-Samenwerking tussen sales en marketing klinkt als iets dat veel processen en inspanningen vraagt. In een kleine zaak kan het nochtans heel eenvoudig. Van informeel informatie doorgeven tot een simpel proces met AI dat elk gesprek analyseert en daar nieuwe inzichten uit haalt voor marketing. Of waarom begin je niet eens met een goed gesprek om samen de [marketingstrategie](/marketing-strategie) te bepalen?
+Samenwerking tussen sales en marketing klinkt als iets dat veel processen en inspanningen vraagt. In een kleine zaak kan het nochtans heel eenvoudig. Van informeel informatie doorgeven tot een simpel proces met AI dat elk gesprek analyseert en daar nieuwe inzichten uit haalt voor marketing. Of waarom begin je niet eens met een goed gesprek om samen de [marketingstrategie](/strategiesessie) te bepalen?

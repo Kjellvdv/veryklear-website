@@ -1,43 +1,34 @@
 # In-house page copy (www.veryklear.com/in-house). Was "Fractioneel" on
 # /fractioneel until 2026-10-21 (Kjell: "fractioneel is not the right word").
-# The offer: someone who works along one day a week. Systems get set up, and
-# the operational work happens too.
+# Aligned with the relaunch offer 2026-12-23: one to three days a week, at least
+# three months, preferably six. The page before that is in archive/2026-12-diensten/.
 # Change the text after the colon, keep the indentation. Fields ending in _html
 # may contain <br> (line break). No bold in titles.
 # No prices on this page: in-house pricing is null in products.yml.
 
 meta:
   title: Freelance head of marketing | Very Klear Marketing Agency
-  description: Je marketing uitbesteden aan een freelance head of marketing, een dag (of twee) per week bij jou op kantoor. Van strategie uitwerken tot systemen bouwen en het operationele werk uitvoeren.
+  description: Je marketing uitbesteden aan een freelance head of marketing, een tot drie dagen per week. We beginnen bij je positionering en maken elke week content die klinkt als jouw bedrijf.
 
 hero:
   title_html: Je marketing uitbesteden<br />aan een freelance head of marketing.
-  lead: Geen full-time marketing team nodig? Als freelance head of marketing draaien we elke week een dag (of twee) mee in jouw bedrijf. We vertrekken bij strategie, bouwen de systemen erachter en doen ook het operationele werk.
+  lead: We draaien een tot drie dagen per week mee in je bedrijf en nemen de marketing over die je nu zelf doet. We beginnen bij je positionering, bouwen daar een systeem rond en maken ook de content. Kjell leest alles na voor het online gaat.
   button_primary: Plan een strategiesessie
-  button_secondary: Vergelijk met een project
+  button_secondary: Vergelijk met een Sprint
 
+# Rewritten 2026-12-23 for the ambitious owner (gtm/icp.yml): never "it doesn't get done".
 when:
   title: Herkenbaar?
   items:
-  - Iedereen doet af en toe een beetje marketing.
-  - Je hebt een idee van wat er zou moeten gebeuren, maar niemand heeft er de tijd voor.
-  - Er is niet genoeg werk of budget om een voltijdse marketeer aan te werven.
-  - Een agency levert wat je vraagt, maar niemand denkt mee over wat je echt nodig hebt.
+  - Je doet de marketing nu zelf, tussen je klanten en je team door.
+  - Je bedrijf groeit, en je wil dat je marketing mee kan groeien.
+  - Je zoekt iemand met meer ervaring, maar voor een voltijdse marketeer is het nog te vroeg.
+  - Je wil iemand die mee nadenkt over wat je nodig hebt, en het daarna ook uitvoert.
 
-consequences:
-  title: En wat gebeurt er dan?
-  lead: Niemand doet iets verkeerd. Want er gebeurt niets. En groei blijft uit.
-  items:
-  - title: Alles hangt af van wie tijd heeft en het werk blijft vaak liggen.
-    text: Wat er wel gebeurt, hangt af van week tot week en er is geen duidelijk plan.
-  - title: De website en sociale media kanalen zijn niet meer van deze tijd.
-    text: Alles raakt verouderd, maar er is niemand met de juiste vaardigheden om het op punt te houden.
-  - title: Je betaalt te veel voor campagnes die niets opleveren.
-    text: 'Ads, social media, nieuwsbrieven besteed je allemaal uit aan een agency, maar niemand heeft het over het resultaat dat telt: jouw omzet.'
-
-# The 0 -> 1 timeline. Four steps; the first shows "0", the last "1".
+# Four steps. Was "Marketing opzetten van 0 naar 1" until 2026-12-23: three out of three
+# test readers with a running business didn't see themselves at 0.
 timeline:
-  title: Marketing opzetten van 0 naar 1
+  title: Zo verloopt de samenwerking
   steps:
   - title: Vertrekpunt
     text: Alles begint bij een duidelijk verhaal en een gerichte strategie.
@@ -50,38 +41,33 @@ timeline:
 
 included:
   title: Wat mag je verwachten van een vaste samenwerking?
-  base_label: De basis
-  base_title: We vertrekken vanuit een duidelijk doel en concreet marketingplan.
-  extra_label: Strategie + implementatie
+  # The step names next to it come from home.yaml (method.steps).
+  base_title: We vertrekken van je positionering en een concreet marketingplan.
   # Broadened 2026-10-21: systems get set up, and the operational work happens too.
   extras:
-  - title: Van marketingstrategie naar actie
-    text: Campagnes, content en marketingactiviteiten worden wekelijks opgevolgd.
+  - title: Elke week nieuwe content
+    text: Artikels, klantverhalen, websitepagina's en materiaal voor je sales. AI schrijft een eerste versie vanuit je positionering, en Kjell leest elk stuk na.
   - title: Systemen die blijven draaien
     text: Tools, automatisering en rapportering worden zo opgezet dat ze ook werken op de dagen dat we er niet zijn.
   - title: Samenwerken met je team
     text: In tijden van AI is marketing minder dan ooit een apart eilandje. We werken nauw samen met je team om de juiste tools en ondersteuning te voorzien.
   - title: Klantenbeheer
     text: Een CRM dat georganiseerd blijft, met gespreksnotities die achteraf nog iets zeggen.
-  - title: Van aanvraag naar verkoop
-    text: Marketing moet niet alleen leads bezorgen. We zorgen ook voor vlottere sales en tevreden klanten.
-  - title: Meer leads nodig?
-    text: We zorgen voor relevante signalen, al dan niet met gespecialiseerde partners.
 
 transformation:
   title: En na een paar maanden?
   lead: Je marketing heeft een eigenaar, en dat merk je elke week.
   before_title: Nu
   before:
-  - Marketing gebeurt als iemand er tijd voor vindt.
+  - Je doet de marketing zelf, tussen je ander werk door.
   - Je weet niet goed welke kanalen iets opbrengen.
   - Iedereen pakt sales aan op zijn manier.
   - Je CRM is een collectie visitekaartjes.
   - Elke nieuwe tool is weer een apart eilandje.
   after_title: Met een freelance head of marketing
   after:
-  - Elke week voert iemand het werk uit met een plan van aanpak.
-  - Je weet welke kanalen werken, en daar gaat je tijd naartoe.
+  - Er komt elke week iets online, en jouw tijd gaat naar je klanten en je groei.
+  - Je weet welke kanalen werken, en daar gaat je budget naartoe.
   - Sales heeft de juiste ondersteuning om consistent te werken.
   - Je CRM en je leadlijsten zijn bijgehouden, dus je weet wie je nog kan bellen.
   - Je tools sluiten op elkaar aan en blijven draaien op de dagen dat we er niet zijn.
@@ -93,32 +79,32 @@ mid_cta:
 
 # Two identical columns, same rows. No "recommended" badge: both paths weigh the same.
 compare:
-  title: Per project of een vaste samenwerking?
+  title: Een Sprint of In-house?
   columns:
-  - title: Een project
+  - title: Sprint
     rows:
-    - label: Wat je koopt
-      value: Eén duidelijk doel, met een duidelijke scope
+    - label: Wat je krijgt
+      value: Een systeem dat we samen met je team opbouwen
     - label: Duur
-      value: Meestal een paar weken
+      value: Een paar weken
     - label: Goed als
-      value: Je weet waar het knelt en dat eerst wil oplossen
+      value: Je het daarna zelf wil draaien, met je eigen team
     - label: Prijs
-      value: Per project met een duidelijke scope
+      value: Een vaste prijs voor het geheel
     - label: Daarna
-      value: Je beslist zelf of er iets bijkomt
-  - title: Wekelijkse samenwerking
+      value: Je team werkt er zelf mee verder
+  - title: In-house
     rows:
-    - label: Wat je koopt
-      value: 'Een head of marketing, een dag (of twee) per week op kantoor'
+    - label: Wat je krijgt
+      value: Een head of marketing die het systeem een tot drie dagen per week voor je draait
     - label: Duur
-      value: Doorlopend, met vaste momenten om bij te sturen
+      value: Minstens drie maanden, liefst zes
     - label: Goed als
-      value: Je iemand wil die wekelijks meewerkt en strategisch meedenkt
+      value: Je het werk uit handen wil geven
     - label: Prijs
       value: Een vaste prijs per maand
     - label: Daarna
-      value: Je neemt het zelf over of zoekt een vaste medewerker
+      value: We gaan samen verder, of je neemt het zelf over
 
 fit:
   yes_title: Past goed als
@@ -127,39 +113,31 @@ fit:
   - je je marketing wil uitbesteden, zonder voltijdse aanwerving
   - er niemand voltijds met marketing bezig is
   - je een partner zoekt, geen uitvoerder zonder mening
-  - je iets technisch maakt of verkoopt, daar passen we het best
+  - je expertise verkoopt, zoals een dienst of een technisch product
   no_title: Past niet als
   no:
-  - je enkel een paar posts op Instagram zoekt
+  - je enkel posts voor sociale media zoekt
   - je niet wil investeren in marketing
-  - je niet wil experimenteren en zelf alle controle wil
+  - je elk stuk liever zelf blijft schrijven
   - je enkel uitvoering wil, niet het denkwerk
-
-
-# VC Rater: Kjell's own product. Shown on this page only (Kjell, 2026-10-05).
-vcrater:
-  label: Ook van ons · VC Rater
-  title: Een (pre-)seed ronde aan het ophalen?
-  body: VC Rater zoekt de Europese investeerders die echt passen bij jouw ronde, op fase, sector, ticket en meer.
-  button: Vraag toegang tot VC Rater
 
 faq:
   title: Vragen over in-house
   items:
   - q: Wat doet een freelance head of marketing?
-    a: 'Hetzelfde als een head of marketing in loondienst: richting geven, kiezen wat telt en zorgen dat het ook gebeurt. Alleen werk je samen voor een dag (of twee) per week, zonder voltijdse aanwerving. Je marketing uitbesteden betekent hier dus niet dat ze uit handen is: we werken mee in je team.'
+    a: 'Hetzelfde als een head of marketing in loondienst: richting geven, kiezen wat telt en zorgen dat het ook gebeurt. Alleen werk je samen voor een tot drie dagen per week, zonder voltijdse aanwerving. Je geeft het werk uit handen, maar je beslist nog altijd mee, want we werken als een deel van je team.'
   - q: Waarom geen voltijdse marketeer aanwerven?
     a: 'Als er genoeg werk is voor een voltijdse marketingverantwoordelijke, doe dat zeker. Een freelance head of marketing is voor de fase ervoor: je hebt iemand nodig die richting geeft en het geheel opbouwt, maar nog geen volle job.'
   - q: Wat als we al een klein marketingteam hebben?
-    a: Dan werken we samen. We geven richting en bouwen de systemen, en je designer of junior krijgt iemand om mee te sparren en extra handen voor wat nu blijft liggen.
+    a: Dan werken we samen. We geven richting en bouwen de systemen, en je designer of junior krijgt iemand om mee te sparren en extra handen voor het uitvoerende werk.
   - q: Hoe lang loopt een in-house samenwerking?
-    a: Doorlopend, zolang het nut heeft.
+    a: Minstens drie maanden, en liefst zes. Zo is er tijd om je positionering uit te werken, de content op gang te brengen en bij te sturen. Daarna gaan we door zolang het nut heeft.
   - q: Hoe vaak zijn jullie er?
-    a: Een dag (of twee) per week, bij jou of online, plus tussendoor als er iets is. Altijd met dezelfde persoon.
+    a: Een tot drie dagen per week, bij jou of online, plus tussendoor als er iets is. Kjell is je vaste aanspreekpunt.
   - q: Wat als het niet klikt?
     a: Dan stoppen we en zoeken we eventueel een betere match.
   - q: Wat kost een freelance head of marketing?
-    a: Een vaste prijs per maand, afhankelijk van een dag of twee per week. Dat bespreken we na de strategiesessie.
+    a: Een vaste prijs per maand, afhankelijk van het aantal dagen per week. Dat bespreken we na de strategiesessie.
 
 cta:
   heading: Even testen of er een match is?

@@ -34,6 +34,6 @@ Belangrijker dan de tool is dat er maar één versie bestaat. Werkt de ene colle
 
 ## Wat levert het op?
 
-Met richtlijnen krijg je betere teksten, en je bent er sneller mee klaar omdat je achteraf minder moet verbeteren. De eerste versie staat dichter bij wat je zelf zou schrijven. Hoe we zo'n set richtlijnen samen opstellen en in je tools zetten, lees je bij [AI implementeren](/ai).
+Met richtlijnen krijg je betere teksten, en je bent er sneller mee klaar omdat je achteraf minder moet verbeteren. De eerste versie staat dichter bij wat je zelf zou schrijven. Hoe we zo'n set richtlijnen samen opstellen en in je tools zetten, lees je bij de [AI-marketingworkshop](/ai-marketing-workshop).
 
 Neem de laatste tekst die je met AI hebt gemaakt. Wat moest je er nog aan veranderen voor hij klonk als jouw zaak? Dat is precies wat in je richtlijnen hoort.

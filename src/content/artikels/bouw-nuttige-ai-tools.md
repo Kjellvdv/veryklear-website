@@ -28,7 +28,7 @@ Ik ben daar zelf ook ingetrapt. Begin april bouwde ik in een halfuur een persoon
 
 Een goed AI-project begint bij het werk dat zich herhaalt. Kijk naar wat jij of je volk elke week opnieuw doet, op dezelfde manier: dezelfde gegevens van een mail naar Excel overzetten, dezelfde herinnering sturen, dezelfde uitleg geven. Daar brengt automatisatie iets op, omdat je precies weet wat er nu gebeurt en hoeveel tijd het kost.
 
-Pas daarna kijk je welke oplossing past. Soms is dat AI. Soms is het een gewone koppeling tussen twee programma's die je al hebt. En soms bouw je beter niets, omdat het werk twee keer per maand voorkomt en vijf minuten duurt. Dat zeggen we ook gewoon, als het zo is. Hoe we die afweging samen maken, lees je bij [AI implementeren](/ai).
+Pas daarna kijk je welke oplossing past. Soms is dat AI. Soms is het een gewone koppeling tussen twee programma's die je al hebt. En soms bouw je beter niets, omdat het werk twee keer per maand voorkomt en vijf minuten duurt. Dat zeggen we ook gewoon, als het zo is. Die afweging maken we graag samen in een [strategiesessie](/strategiesessie).
 
 ## Welke vraag telt vandaag?
 

@@ -23,7 +23,7 @@ describe("serving pages", () => {
 
   it("answers HEAD like GET without a body", async () => {
     const { app } = setup();
-    const res = await request(app).head("/diensten").set("Host", HOST);
+    const res = await request(app).head("/in-house").set("Host", HOST);
     expect(res.status).toBe(200);
     expect(res.text).toBeFalsy();
   });
@@ -38,13 +38,13 @@ describe("serving pages", () => {
 
 describe("one URL per page", () => {
   it.each([
-    ["/diensten/", "/diensten"],
-    ["/diensten/index.html", "/diensten"],
-    ["//diensten", "/diensten"],
-    ["/diensten//", "/diensten"],
+    ["/in-house/", "/in-house"],
+    ["/in-house/index.html", "/in-house"],
+    ["//in-house", "/in-house"],
+    ["/in-house//", "/in-house"],
     ["/index.html", "/"],
-    ["/diensten/?utm_source=x", "/diensten?utm_source=x"],
-    ["/%64iensten", "/diensten"],
+    ["/in-house/?utm_source=x", "/in-house?utm_source=x"],
+    ["/%69n-house", "/in-house"],
   ])("301s %s to %s", async (from, to) => {
     const { app } = setup();
     const res = await nav(app, from);
@@ -54,8 +54,8 @@ describe("one URL per page", () => {
 
   it("301s a retired URL straight to its target, slash or not", async () => {
     const { app } = setup();
-    expect((await nav(app, "/strategie")).headers.location).toBe("/marketing-strategie");
-    expect((await nav(app, "/strategie/")).headers.location).toBe("/marketing-strategie");
+    expect((await nav(app, "/strategie")).headers.location).toBe("/");
+    expect((await nav(app, "/strategie/")).headers.location).toBe("/");
     expect((await nav(app, "/strategie")).status).toBe(301);
   });
 
@@ -109,20 +109,20 @@ describe("hosts and health", () => {
 
   it("redirects every other host to the canonical one, except the health check", async () => {
     const { app } = setup({ env: { CANONICAL_HOST: "www.veryklear.com" } });
-    const other = await nav(app, "/diensten?x=1", { host: "veryklear-production.up.railway.app" });
+    const other = await nav(app, "/in-house?x=1", { host: "veryklear-production.up.railway.app" });
     expect(other.status).toBe(301);
-    expect(other.headers.location).toBe("https://www.veryklear.com/diensten?x=1");
-    expect((await nav(app, "/diensten")).status).toBe(200);
+    expect(other.headers.location).toBe("https://www.veryklear.com/in-house?x=1");
+    expect((await nav(app, "/in-house")).status).toBe(200);
     expect((await request(app).get("/healthz").set("Host", "internal")).status).toBe(200);
   });
 
   it("sends frame and CSP headers on every response, redirects and the health check included", async () => {
     const { app } = setup({ env: { CANONICAL_HOST: "www.veryklear.com" } });
     const responses = [
-      await nav(app, "/diensten"), // a page
-      await nav(app, "/diensten/"), // a slash redirect
+      await nav(app, "/in-house"), // a page
+      await nav(app, "/in-house/"), // a slash redirect
       await nav(app, "/nope"), // the 404 page
-      await nav(app, "/diensten", { host: "veryklear-production.up.railway.app" }), // host redirect
+      await nav(app, "/in-house", { host: "veryklear-production.up.railway.app" }), // host redirect
       await request(app).get("/healthz").set("Host", "internal"),
     ];
     for (const res of responses) {

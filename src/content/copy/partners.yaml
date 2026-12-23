@@ -1,10 +1,10 @@
 # Partners page copy (www.veryklear.com/partners), also used for the partner cards
-# on the dienst pages and the diensten overview.
+# elsewhere on the site.
 #
 # Rules (from ~/brands/very-klear/gtm/products.yml):
 # - No partner is named on the site (Kjell, 2026-10-14: "name none"). Leave `name` empty.
 # - Never say where a partner is based.
-# - Partners are the delivery behind the pillars and fractioneel, not a fourth pillar.
+# - Partners are the delivery behind the system, not a service of their own.
 
 meta:
   title: Partners | Very Klear Marketing Agency
@@ -20,7 +20,7 @@ how:
   - title: Eén aanspreekpunt
     text: Je praat met ons, van het eerste gesprek tot de oplevering. De partner doet waar die goed in is.
   - title: Pas als het nodig is
-    text: Een partner komt erbij als een dienst of een in-house samenwerking uitwijst dat er extra expertise nodig is.
+    text: Een partner komt erbij als tijdens het werk blijkt dat er extra expertise nodig is.
   - title: Goed in één ding
     text: Vaste partners, elk gekozen voor één vak. Zo hoef je zelf niet te zoeken wie wat kan.
 

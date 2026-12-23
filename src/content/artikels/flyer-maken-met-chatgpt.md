@@ -38,6 +38,6 @@ Tip: open de flyer op je gsm, houd hem op armlengte en kijk drie seconden. Wat j
 
 ## Waar helpt AI je dan wel mee?
 
-ChatGPT blijft een prima hulp voor een kleine zaak. Het is goedkoop en snel, en je hoeft niet op een ontwerper te wachten voor een flyer die over twee weken alweer van het prikbord gaat. Het denkwerk over wat telt, doe je beter zelf, en dan doet de tool de rest deftig. Hoe we AI op die manier in het dagelijkse werk van een zaak inzetten, lees je bij [AI implementeren](/ai).
+ChatGPT blijft een prima hulp voor een kleine zaak. Het is goedkoop en snel, en je hoeft niet op een ontwerper te wachten voor een flyer die over twee weken alweer van het prikbord gaat. Het denkwerk over wat telt, doe je beter zelf, en dan doet de tool de rest deftig. Hoe we je AI-tool leren hoe jouw bedrijf eruitziet, lees je bij de [AI-marketingworkshop](/ai-marketing-workshop).
 
 Neem de laatste flyer die je hebt laten maken. Welke regel had je eigenlijk kunnen weglaten?

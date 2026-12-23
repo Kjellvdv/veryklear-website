@@ -60,18 +60,18 @@ describe("numbers", () => {
     const a = { ip: "198.51.100.1" };
     const b = { ip: "198.51.100.2" };
     await nav(app, "/", a);
-    await nav(app, "/diensten", { ...a, headers: { Referer: "https://www.linkedin.com/feed/" } });
+    await nav(app, "/in-house", { ...a, headers: { Referer: "https://www.linkedin.com/feed/" } });
     await nav(app, "/?utm_source=linkedin&utm_medium=social&utm_campaign=launch", b);
     // Six days ago at 23:00 still falls inside a 7-day window; seven days ago does not.
     set(Date.UTC(2026, 9, 7, 23, 0));
-    await nav(app, "/diensten", a);
+    await nav(app, "/in-house", a);
     set(Date.UTC(2026, 9, 6, 23, 0));
-    await nav(app, "/diensten", a);
+    await nav(app, "/in-house", a);
     set(Date.UTC(2026, 9, 13, 0, 30));
-    // Two clicks through to the contact page: one from /diensten, one typed in.
+    // Two clicks through to the contact page: one from /in-house, one typed in.
     await nav(app, "/contact", {
       ...a,
-      headers: { Referer: "https://www.veryklear.com/diensten" },
+      headers: { Referer: "https://www.veryklear.com/in-house" },
     });
     await nav(app, "/contact", b);
     return ctx;
@@ -91,14 +91,14 @@ describe("numbers", () => {
     expect(r.daily.at(-1)).toEqual({ day: "2026-10-13", views: 5, visitors: 2 });
     expect(r.pages).toHaveLength(3);
     expect(r.pages).toContainEqual(
-      expect.objectContaining({ path: "/diensten", visitors: 2, views: 2 }),
+      expect.objectContaining({ path: "/in-house", visitors: 2, views: 2 }),
     );
     expect(r.pages).toContainEqual(
       expect.objectContaining({ path: "/contact", visitors: 2, views: 2 }),
     );
     expect(r.routes).toEqual([
       { target: "/contact", source: "(direct)", visitors: 1, views: 1 },
-      { target: "/contact", source: "/diensten", visitors: 1, views: 1 },
+      { target: "/contact", source: "/in-house", visitors: 1, views: 1 },
     ]);
     expect(r.referrers).toContainEqual({ source: "linkedin.com", visitors: 1, views: 1 });
     expect(r.referrers).toContainEqual({ source: "(direct)", visitors: 3, views: 5 });
@@ -198,15 +198,15 @@ describe("session flows", () => {
     // A: home, diensten, a reload of diensten, contact
     await nav(app, "/", A);
     advance(MIN);
-    await nav(app, "/diensten", A);
+    await nav(app, "/in-house", A);
     advance(MIN);
-    await nav(app, "/diensten", A);
+    await nav(app, "/in-house", A);
     advance(MIN);
     await nav(app, "/contact", A);
     // B: the same route without the reload
     await nav(app, "/", B);
     advance(MIN);
-    await nav(app, "/diensten", B);
+    await nav(app, "/in-house", B);
     advance(MIN);
     await nav(app, "/contact", B);
     // C: one page only
@@ -228,7 +228,7 @@ describe("session flows", () => {
     expect(f.singlePage).toBe(2); // C, and D's first
     expect(f.pagesPerSession).toBe(2); // (3 + 3 + 1 + 1 + 2) / 5
     expect(f.paths).toEqual([
-      { pages: ["/", "/diensten", "/contact"], more: false, sessions: 2 },
+      { pages: ["/", "/in-house", "/contact"], more: false, sessions: 2 },
       { pages: ["/", "/artikels/ai"], more: false, sessions: 1 },
     ]);
   });
@@ -239,8 +239,8 @@ describe("session flows", () => {
     expect(f.entries[0]).toEqual({ path: "/", sessions: 4 });
     expect(f.exits).toContainEqual({ path: "/contact", sessions: 2 });
     expect(f.steps).toEqual([
-      { from: "/", to: "/diensten", sessions: 2 },
-      { from: "/diensten", to: "/contact", sessions: 2 },
+      { from: "/", to: "/in-house", sessions: 2 },
+      { from: "/in-house", to: "/contact", sessions: 2 },
       { from: "/", to: "/artikels/ai", sessions: 1 },
     ]);
   });
@@ -261,12 +261,12 @@ describe("session flows", () => {
       "INSERT INTO pageviews (ts, day, path, device, visitor) VALUES (?, '2026-10-13', ?, 'desktop', 'v1')",
     );
     const start = Date.UTC(2026, 9, 13, 9, 0);
-    ["/", "/diensten", "/ai", "/contact", "/privacy", "/partners", "/fractioneel"].forEach(
+    ["/", "/in-house", "/ai", "/contact", "/privacy", "/partners", "/fractioneel"].forEach(
       (path, i) => insert.run(start + i * MIN, path),
     );
     const f = (await get(app, "/numeros.json?days=7")).body.data.flows;
     expect(f.paths).toEqual([
-      { pages: ["/", "/diensten", "/ai", "/contact", "/privacy"], more: true, sessions: 1 },
+      { pages: ["/", "/in-house", "/ai", "/contact", "/privacy"], more: true, sessions: 1 },
     ]);
     expect(f.steps).toHaveLength(6); // steps are counted over the whole session
   });
@@ -276,7 +276,7 @@ describe("session flows", () => {
     await nav(app, "/", { headers: { "Accept-Language": null } });
     const journeys = (await get(app, "/numeros?tab=journeys&days=7")).text;
     expect(journeys).toContain("How visitors move through the site");
-    expect(journeys).toContain("/ &rarr; /diensten &rarr; /contact");
+    expect(journeys).toContain("/ &rarr; /in-house &rarr; /contact");
     const quality = (await get(app, "/numeros?tab=quality&days=7")).text;
     expect(quality).toContain("Left out as automated traffic");
     expect(quality).toContain("No browser language");
@@ -319,7 +319,7 @@ describe("session flows", () => {
       });
       // Later, a desktop visitor who typed the address.
       advance(60 * 60_000);
-      await nav(app, "/diensten", { ip: "198.51.100.2" });
+      await nav(app, "/in-house", { ip: "198.51.100.2" });
 
       const { recent } = (await get(app, "/numeros.json?days=7")).body.data.flows;
       expect(recent).toHaveLength(2);
@@ -330,7 +330,7 @@ describe("session flows", () => {
         campaign: "",
         lang: "nl-BE",
         device: "desktop",
-        pages: [{ path: "/diensten", at: 0 }],
+        pages: [{ path: "/in-house", at: 0 }],
       });
       expect(recent[1]).toMatchObject({
         pageCount: 3,
@@ -439,7 +439,7 @@ describe("tabs and charts", () => {
     const t = now() - 3 * 3_600_000;
     // Typed address: home, a service page, contact.
     put(db, t, "/", "direct");
-    put(db, t + MIN, "/diensten", "direct");
+    put(db, t + MIN, "/in-house", "direct");
     put(db, t + 2 * MIN, "/contact", "direct");
     // LinkedIn campaign tag: one article, no further.
     put(db, t, "/artikels/ai", "tagged", { utm: "LinkedIn" });
@@ -465,12 +465,12 @@ describe("tabs and charts", () => {
     const { app, db, now } = setup();
     const t = now() - 3_600_000;
     put(db, t, "/", "a");
-    put(db, t + MIN, "/diensten", "a");
+    put(db, t + MIN, "/in-house", "a");
     put(db, t, "/", "b");
     const { pages } = (await get(app, "/numeros.json?days=7")).body.data;
     expect(pages).toContainEqual({ path: "/", visitors: 2, views: 2, entries: 2, exits: 1 });
     expect(pages).toContainEqual({
-      path: "/diensten",
+      path: "/in-house",
       visitors: 1,
       views: 1,
       entries: 0,
@@ -494,7 +494,7 @@ describe("tabs and charts", () => {
     const { app } = setup();
     await nav(app, "/"); // counted
     await nav(app, "/", { headers: { "Accept-Language": null } }); // no language
-    await nav(app, "/diensten", { ua: "curl/8.4.0" }); // announced tool
+    await nav(app, "/in-house", { ua: "curl/8.4.0" }); // announced tool
     const r = (await get(app, "/numeros.json?days=7")).body.data;
     expect(r.automated.requests).toBe(2);
     expect(r.automated.share).toBeCloseTo(2 / 3);
@@ -522,7 +522,7 @@ describe("tabs and charts", () => {
     // The window opens at Belgian midnight six days earlier: 2026-10-06 22:00 UTC.
     const { app, db } = setup();
     put(db, Date.UTC(2026, 9, 13, 10, 5), "/", "a"); // 12:05 Belgian
-    put(db, Date.UTC(2026, 9, 13, 10, 40), "/diensten", "a");
+    put(db, Date.UTC(2026, 9, 13, 10, 40), "/in-house", "a");
     put(db, Date.UTC(2026, 9, 13, 10, 50), "/", "b");
     put(db, Date.UTC(2026, 9, 13, 9, 10), "/", "c"); // 11:10 Belgian
     put(db, Date.UTC(2026, 9, 6, 22, 30), "/", "d"); // first hour of the window

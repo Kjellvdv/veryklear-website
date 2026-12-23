@@ -12,12 +12,8 @@ booking_page: /strategiesessie
 nav:
   cta: Plan een strategiesessie
   menu_button: Menu
-  # The menu items themselves (Diensten, Fractioneel, ...) live in src/components/Nav.astro,
+  # The menu items themselves (Aanpak, In-house, ...) live in src/components/Nav.astro,
   # because each one is tied to a page address.
-
-# Shared bits on the three dienst pages (/positionering, /marketing-strategie, /ai).
-dienst_page:
-  all_partners: Alle partners →
 
 # Default closing red block. A page can override it with its own cta: section.
 cta:
@@ -26,11 +22,10 @@ cta:
   button: Plan een strategiesessie
 
 footer:
-  about: Positionering, marketingstrategie en AI implementeren. Op projectbasis, of in-house als je iemand wil die wekelijks meewerkt.
-  col_services: Diensten
+  about: Contentmarketing voor ambitieuze kmo's die expertise verkopen. Vanuit Ieper, voor heel Vlaanderen.
+  col_services: Samenwerken
   col_company: Very Klear
   col_contact: Contact
-  col_made_by_us: Door ons gemaakt
   # Legal details: keep in line with ~/brands/very-klear/memory/project_very-klear-entity.md
   email: kjell@veryklear.be
   # Shown on /contact and in the footer once filled in, e.g. '+32 470 12 34 56'.

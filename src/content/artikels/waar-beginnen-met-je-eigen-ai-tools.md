@@ -44,4 +44,4 @@ Door wekelijks te controleren of alles klopt en die details bij te sturen, krijg
 
 En alles wat je leert, neem je mee als inzichten voor een volgende project. Zo gaat het ook telkens sneller.
 
-Toch liever wat hulp om van start te gaan? Ontdek hoe wij [AI implementeren](/ai). Na een eerste project samen ben je er misschien wel volledig klaar voor. 
+Toch liever wat hulp om van start te gaan? Ontdek [hoe wij werken](/#aanpak). Na een eerste project samen ben je er misschien wel volledig klaar voor. 

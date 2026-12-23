@@ -3,7 +3,7 @@
 // links it. Titles come from the copy files, so they follow copy edits.
 import { getCollection } from 'astro:content';
 import { getCopy } from '../lib/copy.js';
-import { getArticles, PILLARS, PILLAR_SLUG, PILLAR_COPY } from '../lib/articles.js';
+import { getArticles, PILLARS, PILLAR_SLUG } from '../lib/articles.js';
 
 const plain = (html = '') => html.replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 
@@ -14,7 +14,6 @@ export const ogPath = (pathname) => {
 
 export async function ogPages() {
   const home = await getCopy('home');
-  const diensten = await getCopy('diensten');
   const inHouse = await getCopy('in-house');
   const partners = await getCopy('partners');
   const contact = await getCopy('contact');
@@ -26,7 +25,6 @@ export async function ogPages() {
 
   const pages = [
     { path: '/', title: plain(home.hero.title_html), label: "Contentmarketing voor ambitieuze kmo's" },
-    { path: '/diensten', title: plain(diensten.hero.title_html), label: 'Diensten' },
     { path: '/in-house', title: plain(inHouse.hero.title_html), label: 'In-house' },
     { path: '/partners', title: plain(partners.hero.title_html), label: 'Partners' },
     { path: '/contact', title: contact.form.title, label: 'Contact' },
@@ -37,8 +35,6 @@ export async function ogPages() {
     { path: '/404', title: notFound.title, label: '404' },
   ];
   for (const name of PILLARS) {
-    const c = await getCopy(PILLAR_COPY[name]);
-    pages.push({ path: `/${PILLAR_SLUG[name]}`, title: plain(c.hero.title_html), label: 'Diensten' });
     pages.push({ path: `/artikels/${PILLAR_SLUG[name]}`, title: `Artikels over ${name.split(' ').map((w) => (w === w.toUpperCase() ? w : w.toLowerCase())).join(' ')}`, label: 'Artikels' });
   }
   for (const entry of await getCollection('cases', (c) => c.data.lang === 'en' && !c.data.draft)) {

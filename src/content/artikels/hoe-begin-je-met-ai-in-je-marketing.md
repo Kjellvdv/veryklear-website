@@ -38,4 +38,4 @@ Als het werk gekozen is, de tools passen en de afspraken er liggen, kan je bouwe
 
 Geef het wel tijd. De systemen die ik voor mijn eigen marketing bouwde, zagen er de eerste week onhandig uit. In de derde week was het verschil duidelijk, omdat ze leerden van wat ik goedkeurde. Veel mensen stoppen in week twee en besluiten dat AI niets voor hen is.
 
-Hoe we die stappen samen zetten, per fase, lees je bij [AI implementeren](/ai). Denk ondertussen eens aan je voorbije week: welke taak heb je twee keer gedaan, op exact dezelfde manier?
+Hoe we die stappen samen zetten, lees je bij [onze aanpak](/#aanpak). Denk ondertussen eens aan je voorbije week: welke taak heb je twee keer gedaan, op exact dezelfde manier?

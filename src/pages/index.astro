@@ -5,11 +5,11 @@ import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import Faq from '../components/Faq.astro';
 import CtaFinal from '../components/CtaFinal.astro';
+import Proof from '../components/Proof.astro';
 import { getCopy } from '../lib/copy.js';
 
 const c = await getCopy('home');
 const booking = (await getCopy('site')).booking_page;
-const [figure, ...unit] = c.proof.fact.value.split(' ');
 ---
 
 <Base title={c.meta.title} description={c.meta.description} path="/">
@@ -73,7 +73,7 @@ const [figure, ...unit] = c.proof.fact.value.split(' ');
 
   <section class="block" style="padding-top:0">
     <div class="wrap">
-      <div class="s-head"><h2 class="h-section">{c.tiers.title}</h2></div>
+      <div class="s-head" id="samenwerken" style="scroll-margin-top:32px"><h2 class="h-section">{c.tiers.title}</h2></div>
       <div class="grid-3 even-3">
         {c.tiers.items.map((t, i) => (
           <div class={`card tier ${i === 0 ? 'card-tint' : 'card-paper'}`}>
@@ -91,26 +91,7 @@ const [figure, ...unit] = c.proof.fact.value.split(' ');
     </div>
   </section>
 
-  {/* Proof is Kjell's own work. No quotes or client logos until they're real. */}
-  <section class="block" style="padding-top:0">
-    <div class="wrap">
-      <div class="card card-grad cut statement">
-        <div class="grain"></div>
-        <div style="position:relative">
-          <h2>{c.proof.title}</h2>
-          <p class="proof-text">{c.proof.intro}</p>
-          <p class="proof-text">{c.proof.body}</p>
-        </div>
-        <div class="facts" style="position:relative">
-          <div class="fact person">
-            <img src="/kjell-avatar.jpg" alt="" width="72" height="72" loading="lazy" />
-            <div><strong>{c.proof.person}</strong><span>{c.proof.role}</span></div>
-          </div>
-          <div class="fact"><b><span class="fig">{figure}</span> {unit.join(' ')}</b><span>{c.proof.fact.text}</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <Proof />
 
   <section class="block" style="padding-top:0">
     <div class="wrap">
@@ -161,10 +142,6 @@ const [figure, ...unit] = c.proof.fact.value.split(' ');
   .choosing{display:flex;justify-content:space-between;align-items:center;gap:20px 40px;flex-wrap:wrap;margin-top:32px}
   .choosing p{max-width:56ch;font-size:1.08rem}
 
-  .proof-text{margin-top:16px;max-width:50ch;font-size:1.08rem;color:rgba(255,255,255,.92)}
-  .person{display:flex;align-items:center;gap:16px}
-  .person img{border-radius:50%;flex:none;background:#fff}
-  .person strong{display:block;font-size:1.05rem}
 
   /* Three cards of equal weight: straight from three columns to one, so there's
      never a 2 + 1 row with a hole in it. */
