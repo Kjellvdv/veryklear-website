@@ -2,12 +2,15 @@
 // Dark bar above the gradient hero (Kjell, 2026-10-01: "menu can stay dark").
 import { getCopy } from '../lib/copy.js';
 
-const site = await getCopy('site');
-const { path = '' } = Astro.props;
+const { path = '', lang = 'nl' } = Astro.props;
+const en = lang === 'en';
+const site = await getCopy(en ? 'en/site' : 'site');
+// The other language always opens its home page: only the home page exists in both.
+const other = en ? { href: '/', label: 'NL', lang: 'nl', title: 'Nederlands' } : { href: '/en', label: 'EN', lang: 'en', title: 'English' };
 
 // The Diensten dropdown went with the three services (Kjell, 2026-12-23). A link can
 // still take a `sub` list, which opens as a dropdown.
-const links = [
+const links = en ? site.nav.links : [
   { href: '/#aanpak', label: 'Aanpak' },
   { href: '/in-house', label: 'In-house' },
   { href: '/artikels', label: 'Artikels' },
@@ -18,8 +21,8 @@ const isActive = (href) => (href === '/' ? path === '' || path === '/' : path ==
 
 <header class="nav" id="nav">
   <div class="wrap nav-row">
-    <a href="/" aria-label="Very Klear, naar de startpagina"><svg class="logo" viewBox="0 0 960 163" aria-hidden="true"><use href="#vk-lockup" /></svg></a>
-    <nav class="nav-links" aria-label="Hoofdmenu">
+    <a href={en ? '/en' : '/'} aria-label={en ? site.nav.home_label : 'Very Klear, naar de startpagina'}><svg class="logo" viewBox="0 0 960 163" aria-hidden="true"><use href="#vk-lockup" /></svg></a>
+    <nav class="nav-links" aria-label={en ? site.nav.menu_label : 'Hoofdmenu'}>
       {links.map((l) => l.sub ? (
         <div class="nav-drop">
           <a href={l.href} class={isActive(l.href) || l.sub.some((s) => isActive(s.href)) ? 'is-active' : undefined} aria-current={isActive(l.href) ? 'page' : undefined} aria-haspopup="true">{l.label}<span class="nav-caret" aria-hidden="true"></span></a>
@@ -30,6 +33,7 @@ const isActive = (href) => (href === '/' ? path === '' || path === '/' : path ==
       ) : (
         <a href={l.href} class={isActive(l.href) ? 'is-active' : undefined} aria-current={isActive(l.href) ? 'page' : undefined}>{l.label}</a>
       ))}
+      <a href={other.href} hreflang={other.lang} lang={other.lang} aria-label={other.title}>{other.label}</a>
     </nav>
     <a class="nav-cta" href={site.booking_page}>{site.nav.cta}</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">{site.nav.menu_button}</button>

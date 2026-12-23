@@ -1,0 +1,171 @@
+# English home page copy (www.veryklear.com/en). Written for an international B2B
+# reader from the same positioning as home.yaml, not translated from it.
+# "Agreed" marks what Kjell settled on 2026-12-23; the rest is a proposal.
+# "Kjell checks every piece" holds for In-house and Sprint. In Studio the client approves.
+
+meta:
+  title: B2B content marketing | Very Klear Marketing Agency
+  description: Very Klear takes content marketing off the hands of ambitious B2B companies. Weekly content that sounds like your company, and starts from your positioning.
+
+hero:
+  # Agreed: title_html.
+  title_html: Weekly content that sounds like your company.
+  lead: >-
+    We take content marketing off the hands of ambitious B2B companies. We start
+    from your positioning, AI writes the first draft, and Kjell checks every
+    piece before it goes out.
+  button_primary: Book a strategy session
+  button_secondary: See how it works
+  secondary_href: '#how-it-works'
+
+audience:
+  title: For companies that sell something you have to explain
+  body: >-
+    You sell software, a technical product or a professional service, and your
+    buyers want to understand it before they talk to you. The founder or a small
+    team does the marketing today, probably with a few AI tools. Now you're
+    looking for someone with more experience to take it over and help it grow
+    with the company.
+  now:
+    title: Today
+    body: You write between meetings, and the AI drafts need so much editing that you might as well have started from scratch.
+  later:
+    title: With us
+    body: Something goes out every week, it sounds like you, and your time goes to your customers and your team.
+
+method:
+  id: how-it-works
+  title: Publish more and stay in control
+  body: >-
+    We start with product marketing: who your customers are, why they choose you
+    and how you say it. Content engineering comes next: we build a system around
+    that story, so AI drafts from what makes your company different.
+  steps:
+  - title: Position
+    benefit: You know why your customers chose you.
+    body: >-
+      We call a few of your best customers and ask what brought them to you.
+      Their answers shape your ideal customer profile, your positioning and your
+      messaging.
+  - title: Context
+    benefit: Your team and your AI tools work from the same story.
+    body: >-
+      We put your positioning, your voice and your best examples into plain text
+      files. ChatGPT, Claude and Copilot can all read them, and when something
+      changes, you change it once.
+  - title: Produce
+    benefit: Every new piece builds on what you already have.
+    body: >-
+      That covers articles, case studies, reports and website pages. It also
+      covers sales enablement, such as a deck, an answer to a common objection or
+      a page made for one specific lead.
+  - title: Review
+    benefit: Nothing goes out that a person hasn't read.
+    body: >-
+      When we work for you or with your team, Kjell checks every piece against
+      your positioning, your voice and the facts.
+  - title: Get found
+    benefit: Buyers who search on Google or ask an AI tool find a clear answer on your site.
+    body: >-
+      We write pages that answer their questions plainly, and we keep the facts
+      the same everywhere.
+
+tiers:
+  id: ways-to-work
+  title: Choose how much you hand over
+  items:
+  - name: In-house
+    for_whom: You want to hand your marketing to someone with more experience.
+    body: >-
+      We run the system one to three days a week, including your content, your
+      website and your search visibility. The minimum is three months, and after
+      that you can stop with one month's notice.
+    price: From €3,000 a month, excl. VAT
+  - name: Sprint
+    for_whom: You want your own team to run it, on a positioning that comes from your customers.
+    body: >-
+      We interview three to five of your customers and work out your positioning
+      from their answers. Then we build two workflows you choose, such as articles
+      and case studies, make the first four pieces together and train your team. It takes two to three weeks.
+    price: €8,000 fixed, excl. VAT
+  - name: Studio
+    for_whom: You'd rather write yourself, with a strong starting point.
+    body: >-
+      You tell our writing tool who your customers are and how you sound. It
+      suggests topics and drafts your blog posts, you edit and approve them, and
+      it learns from your feedback. Studio is still new, so it's invite-only for now.
+    price: €50 a month, excl. VAT
+  choosing: Not sure which one fits? Start with a strategy session, and we'll work it out together.
+  button: Book a strategy session
+
+# Kjell's own work, told by name and never as "we". No exact page count.
+proof:
+  title: You work with Kjell
+  intro: >-
+    Kjell Vandevyvere founded Very Klear, and he's the person you talk to from
+    the first call. One of his clients is Willow, a Belgian software company.
+  body: >-
+    He built this system at Willow first. That website has hundreds of pages in
+    English and Dutch, and he moved all of them to a new site at once without
+    losing search clicks. New pages have gone live every week since.
+  person: Kjell Vandevyvere
+  role: Founder of Very Klear
+  fact:
+    value: 15 minutes of review
+    text: That's what a customer story at Willow takes now, down from one to two hours. The sales team uses them with prospects.
+
+cases:
+  id: case-studies
+  title: See how it works in practice
+  link: Read the case study →
+  items:
+  - client: Willow
+    body: How a software company publishes every week in two languages, and what each check catches before a page goes live.
+    href: /en/case-studies/willow
+  - client: ZYGO
+    body: How a robotics start-up went from no marketing at all to a foundation its own team could run.
+    href: /en/case-studies/zygo
+
+why:
+  title: Why Very Klear
+  items:
+  - title: We listen to your customers first
+    body: They tell us why they chose you, and everything we write starts there.
+  - title: We'll also tell you what to skip
+    body: If a page already does its job, you don't need a new one. We don't charge per piece, so we have no reason to sell you more of them.
+  - title: You keep what we build
+    body: Your positioning, your voice and your instructions are ordinary text files. They stay yours, so you can carry on without us.
+
+faq:
+  title: Questions we often get
+  button: Ask your own question
+  items:
+  - q: Doesn't all AI content sound the same?
+    a: >-
+      It does when nobody tells the tools who you are. That's why we write down
+      your positioning, your voice and your best examples first. After that, a
+      person still reads every draft.
+  - q: We already use ChatGPT or Claude. What would you add?
+    a: >-
+      The story those tools should write from, and someone who checks what comes
+      out. You keep the tools you already pay for, and we set them up so that
+      everyone on your team gets the same quality from them.
+  - q: Our product is technical. Can you write about it?
+    a: >-
+      Yes, and we start by asking a lot of questions. We talk to your customers and
+      to the people who build the product, and you approve the facts before
+      anything goes out.
+  - q: Which languages do you work in?
+    a: >-
+      English and Dutch. We write each version for its own reader instead of
+      translating it word for word.
+  - q: Do we need to be in Belgium?
+    a: No. We work over video calls, and we're used to working with teams remotely.
+  - q: Do you do social media too?
+    a: We have partners for that.
+  - q: What does the strategy session cost?
+    a: The strategy session itself is free.
+
+cta:
+  heading: Tell us what you're working on
+  body: An hour on what works now and what doesn't. If we think you don't need us, we'll say so.

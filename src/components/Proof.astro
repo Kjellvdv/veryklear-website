@@ -1,9 +1,10 @@
 ---
-// The red "Je werkt met Kjell" block, on the home page and /in-house. Copy lives in
-// src/content/copy/home.yaml (proof), so both pages change together.
+// The red "Je werkt met Kjell" block, on the home page, /in-house and
+// the workshop page. Copy lives in home.yaml (proof), or en/home.yaml for lang="en".
 import { getCopy } from '../lib/copy.js';
 
-const c = await getCopy('home');
+const { lang = 'nl' } = Astro.props;
+const c = await getCopy(lang === 'en' ? 'en/home' : 'home');
 const [figure, ...unit] = c.proof.fact.value.split(' ');
 ---
 
