@@ -1,7 +1,7 @@
 # In-house page copy (www.veryklear.com/in-house). Was "Fractioneel" on
 # /fractioneel until 2026-10-21 (Kjell: "fractioneel is not the right word").
 # Aligned with the relaunch offer 2026-12-23: one to three days a week, at least
-# three months, preferably six. The page before that is in archive/2026-12-diensten/.
+# three months, then one month's notice (Kjell, 2026-12-23). The page before that is in archive/2026-12-diensten/.
 # Change the text after the colon, keep the indentation. Fields ending in _html
 # may contain <br> (line break). No bold in titles.
 # Prices from Kjell, 2026-12-23. The In-house starting price is for one day a week.
@@ -38,6 +38,21 @@ timeline:
     text: Een presentatie alleen doet niets. We steken de handen uit de mouwen om denkwerk om te zetten in concrete campagnes.
   - title: Bijsturen en versnellen
     text: AI-tools werken steeds beter en er komt ruimte vrij om te experimenteren en te optimaliseren.
+
+# Real example, every fact from the published artikel 22. Kjell, 2026-12-23: Willow shows
+# what In-house looks like, so it lives here and not on the workshop page.
+example:
+  title: Zo loopt het bij Willow
+  lead: Sinds april 2025 schrijft Kjell er bijna elke week een klantverhaal. Dat was eerst veel handwerk, en ondertussen is het een vaste routine.
+  steps:
+  - title: AI verzamelt de gegevens
+    text: Claude is verbonden met de tools van Willow. Het haalt de gegevens van de klant zelf op en schrijft een eerste versie.
+  - title: Kjell leest het verhaal na
+    text: Hij past nog twee of drie dingen aan. Daarna krijgt de klant het verhaal om goed te keuren.
+  - title: Sales gebruikt het elke dag
+    text: Twijfelt een prospect, dan stuurt het salesteam het klantverhaal dat daarbij past.
+  link: Lees hoe zo'n klantverhaal tot stand komt
+  href: /artikels/hoe-schrijf-je-een-klantverhaal-dat-je-verkoop-helpt
 
 included:
   title: Wat mag je verwachten van een vaste samenwerking?
@@ -98,7 +113,7 @@ compare:
     - label: Wat je krijgt
       value: Een head of marketing die het systeem een tot drie dagen per week voor je draait
     - label: Duur
-      value: Minstens drie maanden, liefst zes
+      value: Minstens drie maanden, daarna één maand opzeg
     - label: Goed als
       value: Je het werk uit handen wil geven
     - label: Prijs
@@ -131,11 +146,11 @@ faq:
   - q: Wat als we al een klein marketingteam hebben?
     a: Dan werken we samen. We geven richting en bouwen de systemen, en je designer of junior krijgt iemand om mee te sparren en extra handen voor het uitvoerende werk.
   - q: Hoe lang loopt een in-house samenwerking?
-    a: Minstens drie maanden, en liefst zes. Zo is er tijd om je positionering uit te werken, de content op gang te brengen en bij te sturen. Daarna gaan we door zolang het nut heeft.
+    a: Minstens drie maanden. Zo is er tijd om je positionering uit te werken, de content op gang te brengen en bij te sturen. Daarna beslissen we samen of we doorgaan, en vanaf dan kan je stoppen met één maand opzeg.
   - q: Hoe vaak zijn jullie er?
     a: Een tot drie dagen per week, bij jou of online, plus tussendoor als er iets is. Kjell is je vaste aanspreekpunt.
-  - q: Wat als het niet klikt?
-    a: Dan stoppen we en zoeken we eventueel een betere match.
+  - q: Wat gebeurt er met onze klantgegevens?
+    a: Jij beslist wat er in de AI-tools gaat. Voor marketing hebben we meestal geen vertrouwelijke gegevens nodig, en als we toch met klantgegevens werken, kunnen we ze eerst anoniem maken.
   - q: Wat kost een freelance head of marketing?
     a: Vanaf €3.000 per maand, excl. btw, voor een dag per week. Kies je voor twee of drie dagen, dan spreken we na de strategiesessie een vaste maandprijs af.
 

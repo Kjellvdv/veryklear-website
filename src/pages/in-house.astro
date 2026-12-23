@@ -70,6 +70,23 @@ const last = c.timeline.steps.length - 1;
   {/* Who does the work: the test readers' first question (2026-12-23). */}
   <Proof />
 
+  {c.example && (
+    <section class="block" style="padding-top:0">
+      <div class="wrap">
+        <div class="s-head">
+          <h2 class="h-section">{c.example.title}</h2>
+          <p class="lead">{c.example.lead}</p>
+        </div>
+        <div class="grid-3">
+          {c.example.steps.map((s) => (
+            <div class="card card-paper"><h3 class="h-card">{s.title}</h3><p class="muted">{s.text}</p></div>
+          ))}
+        </div>
+        <p style="margin-top:24px"><a class="link-arrow" href={c.example.href}>{c.example.link} →</a></p>
+      </div>
+    </section>
+  )}
+
   {/* Fit comes before what's included (Kjell, 2026-10-21). */}
   <section class="block" style="padding-top:0">
     <div class="wrap">
