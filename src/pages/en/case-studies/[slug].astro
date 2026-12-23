@@ -19,6 +19,9 @@ const c = await getCopy('en/case-study');
 const site = await getCopy('site');
 const path = `/en/case-studies/${entry.id}`;
 const mail = `mailto:${site.footer.email}?subject=${encodeURIComponent(`${entry.data.client} case study`)}`;
+// A long number like "1–2 hours → 15 min" may only break after its arrow, never
+// between a figure and its unit.
+const unbroken = (value) => value.replaceAll(' ', '\u00a0').replaceAll('→\u00a0', '→ ');
 ---
 
 <Base
@@ -42,10 +45,10 @@ const mail = `mailto:${site.footer.email}?subject=${encodeURIComponent(`${entry.
   {entry.data.numbers.length > 0 && (
     <section class="block block-first">
       <div class="wrap">
-        <div class="grid-3">
+        <div class="grid-3 case-numbers">
           {entry.data.numbers.map((n) => (
             <div class="card card-paper">
-              <p style="font-size:2.2rem;font-weight:800;line-height:1.1">{n.value}</p>
+              <p class="case-number">{unbroken(n.value)}</p>
               <p class="muted" style="margin-top:8px">{n.label}</p>
             </div>
           ))}
@@ -56,7 +59,7 @@ const mail = `mailto:${site.footer.email}?subject=${encodeURIComponent(`${entry.
 
   <section class={entry.data.numbers.length > 0 ? 'block' : 'block block-first'} style={entry.data.numbers.length > 0 ? 'padding-top:0' : undefined}>
     <div class="wrap article-layout">
-      <article class="article-body article-main">
+      <article class="article-body article-main case-body">
         <Content />
       </article>
       <aside class="toc">
@@ -75,3 +78,13 @@ const mail = `mailto:${site.footer.email}?subject=${encodeURIComponent(`${entry.
 
   <CtaFinal copy={c.cta} variant="paper" href={mail} />
 </Base>
+
+<style>
+  /* Sized so "1–2 hours → 15 min" stays on one line in a desktop tile. */
+  .case-number{font-size:1.75rem;font-weight:800;line-height:1.1}
+  /* Three tiles never sit two and one: straight from three columns to one. */
+  @media (max-width:900px){.case-numbers{grid-template-columns:1fr}}
+  /* Longer texts: more air above a heading, none above the one that opens the card. */
+  .case-body :global(> h2){margin-top:52px}
+  .case-body :global(> h2:first-child){margin-top:0}
+</style>
