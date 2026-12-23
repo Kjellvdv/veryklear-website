@@ -87,8 +87,8 @@ describe("numbers", () => {
     expect(r.daily.reduce((n: number, d: { views: number }) => n + d.views, 0)).toBe(
       r.totals.views,
     );
-    expect(r.daily[0]).toEqual({ day: "2026-10-07", views: 1, visitors: 1 });
-    expect(r.daily.at(-1)).toEqual({ day: "2026-10-13", views: 5, visitors: 2 });
+    expect(r.daily[0]).toEqual({ day: "2026-10-07", views: 1, visitors: 1, likely: 1 });
+    expect(r.daily.at(-1)).toEqual({ day: "2026-10-13", views: 5, visitors: 2, likely: 2 });
     expect(r.pages).toHaveLength(3);
     expect(r.pages).toContainEqual(
       expect.objectContaining({ path: "/in-house", visitors: 2, views: 2 }),
@@ -563,5 +563,61 @@ describe("tabs and charts", () => {
     for (const label of ["Wed 7", "Thu 8", "Fri 9", "Sat 10", "Sun 11", "Mon 12", "Tue 13"]) {
       expect(html).toContain(`>${label}</span>`);
     }
+  });
+});
+
+describe("likely real visitors", () => {
+  const enUS = { "Accept-Language": "en-US,en;q=0.9" };
+
+  it("counts a second page, another site, a campaign link or a local language, once per visitor", async () => {
+    const { app } = setup();
+    const visit = (last: number, url: string, headers: Record<string, string> = enUS) =>
+      nav(app, url, { ip: `198.51.100.${last}`, headers });
+
+    await visit(1, "/"); // one page, English: not likely
+    await visit(2, "/");
+    await visit(2, "/"); // a reload is not a second page
+    await visit(3, "/");
+    await visit(3, "/in-house"); // second page
+    await visit(4, "/", { ...enUS, Referer: "https://www.linkedin.com/feed/" }); // another site
+    await visit(5, "/", { ...enUS, Referer: "https://www.veryklear.be/" }); // our own redirect
+    await visit(6, "/?utm_source=newsletter"); // campaign link
+    await visit(7, "/", { "Accept-Language": "fr-BE,fr;q=0.9" }); // local language
+    await visit(8, "/", { "Accept-Language": "nl-BE" }); // two signs, one visitor
+    await visit(8, "/contact", { "Accept-Language": "nl-BE" });
+
+    const r = (await get(app, "/numeros.json?days=7")).body.data;
+    expect(r.totals.visitors).toBe(8);
+    expect(r.likely).toEqual({
+      visitors: 5,
+      previous: null,
+      secondPage: 2,
+      elsewhere: 2,
+      language: 2,
+    });
+    expect(r.daily.at(-1)).toMatchObject({ visitors: 8, likely: 5 });
+  });
+
+  it("copes with an unreadable language and an empty window", async () => {
+    const { app } = setup();
+    const empty = (await get(app, "/numeros.json")).body.data;
+    expect(empty.likely).toMatchObject({ visitors: 0, previous: null });
+    await nav(app, "/", { headers: { "Accept-Language": "*" } });
+    expect((await get(app, "/numeros.json")).body.data.likely.visitors).toBe(0);
+  });
+
+  it("compares with the window before, and shows both numbers on the page", async () => {
+    const { app, set } = setup({ start: Date.UTC(2026, 9, 5, 12) });
+    await nav(app, "/");
+    set(Date.UTC(2026, 9, 13, 12));
+    await nav(app, "/", { ip: "198.51.100.1" });
+    await nav(app, "/", { ip: "198.51.100.2" });
+    await nav(app, "/", { ip: "198.51.100.3", headers: enUS });
+    const r = (await get(app, "/numeros.json?days=7")).body.data;
+    expect(r.likely).toMatchObject({ visitors: 2, previous: 1 });
+    const html = (await get(app, "/numeros?days=7")).text;
+    expect(html).toContain("<b>2</b><span>Likely real visitors</span>");
+    expect(html).toContain("<b>3</b><span>All visitors, bots included</span>");
+    expect((await get(app, "/numeros?tab=quality")).text).toContain("At least one of these");
   });
 });

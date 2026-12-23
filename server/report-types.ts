@@ -15,6 +15,12 @@ export const SERVICE_PATHS = [
   "/fractioneel", // the same page before 2026-10-21
 ] as const;
 
+/** Our own addresses that redirect here. A visit from one of these didn't come from elsewhere. */
+export const OWN_HOSTS = ["veryklear.be", "veryklear.com"] as const;
+
+/** Browser languages of the people the site is written for. */
+export const LOCAL_LANGUAGES = ["nl", "fr", "de"] as const;
+
 export const TABS = [
   { id: "overview", label: "Overview" },
   { id: "sources", label: "Sources" },
@@ -38,7 +44,21 @@ export interface Report {
   totals: Counts & { sessions: number };
   /** The same measures for the equal-length window just before this one. */
   previous: (Counts & { sessions: number }) | null;
-  daily: { day: string; views: number; visitors: number }[];
+  /**
+   * Visitors who did something the automated traffic rarely does: opened a second page,
+   * came from another site or a campaign link, or browse in Dutch, French or German.
+   * An estimate next to the totals, never a filter: nobody is left out because of it.
+   * The three signs overlap, so they add up to more than `visitors`.
+   */
+  likely: {
+    visitors: number;
+    /** The same for the equal-length window before this one, null when that has no visitors. */
+    previous: number | null;
+    secondPage: number;
+    elsewhere: number;
+    language: number;
+  };
+  daily: { day: string; views: number; visitors: number; likely: number }[];
   /**
    * Visitors and page views per hour, from Belgian midnight six days ago up to
    * the current hour, whatever range was picked. `start` is the epoch ms of the hour.

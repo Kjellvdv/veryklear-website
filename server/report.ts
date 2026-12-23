@@ -6,6 +6,8 @@ import type { Db } from "./db";
 import { renderHtml } from "./report-view";
 import {
   type Flows,
+  LOCAL_LANGUAGES,
+  OWN_HOSTS,
   RANGES,
   type Report,
   type SessionRow,
@@ -144,6 +146,37 @@ function buildSignals(db: Db, from: string): Signals | null {
   };
 }
 
+const quoted = (list: readonly string[]) => list.map((x) => `'${x}'`).join(", ");
+/** One row per visitor per day, with the three signs of a real visitor as 0 or 1. */
+const SIGNS = `
+  SELECT day,
+         COUNT(DISTINCT path) >= 2 AS second_page,
+         MAX(utm_source IS NOT NULL
+             OR (ref_host IS NOT NULL AND ref_host NOT IN (${quoted(OWN_HOSTS)}))) AS elsewhere,
+         MAX(${LOCAL_LANGUAGES.map((l) => `lang LIKE '${l}' OR lang LIKE '${l}-%'`).join(" OR ")}) AS language
+    FROM pageviews WHERE day >= @from AND (@to IS NULL OR day < @to)
+   GROUP BY day, visitor`;
+
+/** Likely real visitors per day, and how many showed each sign. */
+function likelyVisitors(db: Db, from: string, to: string | null = null) {
+  const rows = db
+    .prepare(
+      `SELECT day, SUM(second_page OR elsewhere OR COALESCE(language, 0)) AS visitors,
+              SUM(second_page) AS second_page, SUM(elsewhere) AS elsewhere,
+              SUM(COALESCE(language, 0)) AS language
+         FROM (${SIGNS}) GROUP BY day`,
+    )
+    .all({ from, to }) as Raw[];
+  const sum = (key: string) => rows.reduce((total, r) => total + num(r[key]), 0);
+  return {
+    byDay: new Map(rows.map((r) => [str(r.day), num(r.visitors)])),
+    visitors: sum("visitors"),
+    secondPage: sum("second_page"),
+    elsewhere: sum("elsewhere"),
+    language: sum("language"),
+  };
+}
+
 /**
  * One window for everything: the last `days` UTC calendar days including today.
  * Totals, tables and charts all read `day >= from`, so they always agree.
@@ -163,11 +196,17 @@ export function buildReport(db: Db, days: number, now: number): Report {
          FROM pageviews WHERE day >= @from GROUP BY day`,
     ).map((r) => [str(r.day), r]),
   );
+  const { byDay: likelyByDay, ...likely } = likelyVisitors(db, from);
   const daily: Report["daily"] = [];
   for (let i = days - 1; i >= 0; i--) {
     const day = dayOf(now - i * DAY_MS);
     const r = byDay.get(day);
-    daily.push({ day, views: num(r?.views), visitors: num(r?.visitors) });
+    daily.push({
+      day,
+      views: num(r?.views),
+      visitors: num(r?.visitors),
+      likely: likelyByDay.get(day) ?? 0,
+    });
   }
 
   // When people visit, in Belgian time. Grouped by UTC hour in SQL, so the zone
@@ -331,6 +370,10 @@ export function buildReport(db: Db, days: number, now: number): Report {
     to,
     totals: { ...counts(t), sessions },
     previous,
+    likely: {
+      ...likely,
+      previous: previous ? likelyVisitors(db, prevFrom, from).visitors : null,
+    },
     daily,
     hourly,
     hours,

@@ -228,27 +228,28 @@ function overview(r: Report): string {
 
   return `
 <div class="cards">
-<div class="card"><b>${n(r.totals.visitors)}</b><span>Visitors</span>${delta(r.totals.visitors, prev?.visitors, r.days)}</div>
+<div class="card"><b>${n(r.likely.visitors)}</b><span>Likely real visitors</span>${delta(r.likely.visitors, r.likely.previous ?? undefined, r.days)}</div>
+<div class="card"><b>${n(r.totals.visitors)}</b><span>All visitors, bots included</span>${delta(r.totals.visitors, prev?.visitors, r.days)}</div>
 <div class="card"><b>${n(r.totals.views)}</b><span>Page views</span>${delta(r.totals.views, prev?.views, r.days)}</div>
 <div class="card"><b>${n(r.totals.sessions)}</b><span>Sessions</span>${delta(r.totals.sessions, prev?.sessions, r.days)}</div>
 <div class="card"><b>${n(b.reached)}</b><span>Sessions that reached contact or booking</span><span class="delta">${pct(b.reached, b.sessions)} of sessions</span></div>
 </div>
 ${section(
   "Visitors per day",
-  "The solid bar is people, the pale bar behind it is page views. A visitor is counted once per day.",
+  "The solid bar is likely real visitors, the pale bar behind it is everyone counted, bots that pass the filter included. A visitor is counted once per day.",
   columns(
-    r.daily.map((d) => ({ label: d.day, front: d.visitors, back: d.views })),
+    r.daily.map((d) => ({ label: d.day, front: d.likely, back: d.visitors })),
     {
-      unit: "Visitors and page views per day",
-      frontName: "visitors",
-      backName: "views",
+      unit: "Likely real visitors and all visitors per day",
+      frontName: "likely real",
+      backName: "in total",
       ticks: [shortDay(first), shortDay(last)],
     },
   ),
 )}
 ${section(
   "Visitors per hour, last 7 days",
-  "Belgian time, always the last seven days whatever range is picked. The solid bar is people, the pale bar behind it is page views. A visitor who comes back in another hour counts again, so the hours add up to more than the days.",
+  "Belgian time, always the last seven days whatever range is picked. The solid bar is all visitors, the pale bar behind it is page views. A visitor who comes back in another hour counts again, so the hours add up to more than the days.",
   hourlyChart(r.hourly),
 )}
 <div class="grid2">
@@ -515,6 +516,20 @@ function quality(r: Report): string {
 <div class="card"><b>${pct(r.automated.requests, total)}</b><span>of page requests were automated</span><span class="delta">${n(r.automated.requests)} left out, ${n(r.totals.views)} counted</span></div>
 </div>
 ${section(
+  "Likely real visitors",
+  "Some bots look exactly like a browser and pass every rule below. They rarely do any of these three things, so a visitor who does at least one counts as likely real. It is an estimate: a person who reads one page in an English browser is missed, and a bot that clicks on is counted. One visitor can show several signs.",
+  table(
+    ["Sign", "Visitors"],
+    [
+      ["Opened a second page", r.likely.secondPage],
+      ["Came from another site or a campaign link", r.likely.elsewhere],
+      ["Browses in Dutch, French or German", r.likely.language],
+      ["<b>At least one of these</b>", r.likely.visitors],
+    ],
+    { numeric: [1], bar: 1 },
+  ),
+)}
+${section(
   "Left out as automated traffic",
   "Requests that reached a real page and were not counted as visitors. Each is kept only as a daily total, with nothing that identifies it.",
   table(
@@ -543,7 +558,8 @@ ${signalsSection(r.signals)}
 <details class="notes"><summary>How these numbers are made</summary>
 <ul>
 <li><b>Visitor.</b> One browser on one day. Nothing identifies a person across days, so someone who comes on three days counts three times. People behind the same address and browser can merge into one.</li>
-<li><b>Page view.</b> A real person opening a page. Assets, prefetches, Do Not Track and Global Privacy Control are left out entirely.</li>
+<li><b>Likely real visitor.</b> A visitor who opened a second page, came from another site or a campaign link, or browses in Dutch, French or German. Worked out from the same visits, nothing extra is stored.</li>
+<li><b>Page view.</b> A browser opening a page. Assets, prefetches, Do Not Track and Global Privacy Control are left out entirely.</li>
 <li><b>Session.</b> One visitor's pages on one day, split after 30 minutes without a page. A reload is not a step. The time on the last page is not known.</li>
 <li><b>Source.</b> The campaign tag when there is one, else the referring site. Apps and some browsers send neither, so they show as direct.</li>
 <li><b>Left out.</b> Counted as totals per reason, without the visitor, page or user agent. Days are UTC; the hour and weekday charts use Belgian time.</li>
@@ -622,7 +638,8 @@ const BLURBS: Record<TabId, string> = {
   pages: "What gets read, where sessions begin and where they end.",
   journeys: "How people move through the site, route by route and session by session.",
   audience: "What they browse on, what language they use and when they visit.",
-  quality: "How much traffic was left out as automated, and why you can trust the rest.",
+  quality:
+    "How much traffic was left out as automated, and how much of the rest looks like people.",
 };
 
 export function renderHtml(r: Report, reportPath: string, tab: TabId = "overview"): string {
