@@ -80,6 +80,7 @@ const booking = (await getCopy('site')).booking_page;
             <h3 class="tier-name">{t.name}</h3>
             <p class="for-whom">{t.for_whom}</p>
             <p class={i === 0 ? undefined : 'muted'}>{t.body}</p>
+            {t.price && <p class="price">{t.price}</p>}
             {t.href && <div class="card-foot"><a class="link-arrow" href={t.href}>{t.link}</a></div>}
           </div>
         ))}
@@ -138,7 +139,9 @@ const booking = (await getCopy('site')).booking_page;
   .tier{display:flex;flex-direction:column}
   .tier-name{font-size:1.6rem;font-weight:700;line-height:1.15;letter-spacing:-.01em}
   .tier .for-whom{margin:12px 0 14px;font-weight:600;line-height:1.45}
-  .tier .card-foot{margin-top:auto;padding-top:22px}
+  /* Prices line up along the bottom; the In-house link sits under its price. */
+  .tier .price{margin-top:auto;padding-top:22px;font-weight:700}
+  .tier .card-foot{margin-top:0;padding-top:14px}
   .choosing{display:flex;justify-content:space-between;align-items:center;gap:20px 40px;flex-wrap:wrap;margin-top:32px}
   .choosing p{max-width:56ch;font-size:1.08rem}
 

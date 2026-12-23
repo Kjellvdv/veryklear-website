@@ -1,7 +1,7 @@
 # AI-marketingworkshop page (www.veryklear.com/ai-marketing-workshop).
 # Added 2026-11-16 (Kjell): a fixed offer next to the open-ended /ai service.
 # One company (one person or a whole team), one full day at their office,
-# €749 excl. btw, transport extra beyond 100 km, a month of questions after.
+# €1.400 excl. btw, transport extra beyond 100 km, a month of questions after.
 # The point that sets it apart: done with you, not a classic workshop where you
 # do the work and an instructor watches over your shoulder.
 # Change the text after the colon, keep the indentation. Fields ending in _html
@@ -9,11 +9,11 @@
 
 meta:
   title: AI-marketingworkshop op maat | Very Klear Marketing Agency
-  description: 'Eén dag bij jou op kantoor zetten we samen je AI-marketingsysteem op, voor visuals, nieuwsbrieven, ads, sociale media en meer. €749 excl. btw.'
+  description: 'Eén dag bij jou op kantoor zetten we samen je AI-marketingsysteem op, voor visuals, nieuwsbrieven, ads, sociale media en meer. €1.400 excl. btw.'
 
 hero:
   title_html: AI-marketingworkshop op maat.<br />Eén dag samen, en ChatGPT of Claude kent je merk.
-  lead: Op één dag leggen we bij jou op kantoor vast wie je bent, hoe je schrijft en hoe je eruitziet, rechtstreeks in de AI-tool die je al gebruikt. Daardoor maak je daarna visuals, nieuwsbrieven, ads, posts en blogartikels die klinken en eruitzien als jouw bedrijf. We bouwen het samen met jou, op je eigen werk, voor €749 excl. btw.
+  lead: Op één dag leggen we bij jou op kantoor vast wie je bent, hoe je schrijft en hoe je eruitziet, rechtstreeks in de AI-tool die je al gebruikt. Daardoor maak je daarna visuals, nieuwsbrieven, ads, posts en blogartikels die klinken en eruitzien als jouw bedrijf. We bouwen het samen met jou, op je eigen werk, voor €1.400 excl. btw.
   button_primary: Vraag een datum aan
   button_secondary: Eerst kennismaken
   mail_subject: AI-marketingworkshop
@@ -59,7 +59,7 @@ steps:
 
 price:
   label: Prijs
-  amount: €749 excl. btw
+  amount: €1.400 excl. btw
   text: Een volledige dag bij jou op kantoor, overal in Vlaanderen. De voorbereiding en een maand vragen achteraf zijn inbegrepen. Ligt je kantoor meer dan 100 km van ons kantoor in Ieper, dan rekenen we de verplaatsing apart.
   button: Vraag een datum aan
 
@@ -93,7 +93,7 @@ faq:
   - q: Werkt het ook als ik nog geen huisstijl of nieuwsbrief heb?
     a: Ja. We vertrekken van wat er al is, zoals je website, je logo en hoe je over je werk praat, en schrijven daar samen de richtlijnen uit. Een volledige huisstijl ontwerpen zit er niet in, maar je hebt er ook geen nodig om te beginnen.
   - q: Wat kost de AI-marketingworkshop?
-    a: €749 excl. btw voor een volledige dag bij jou op kantoor, met de voorbereiding en een maand vragen achteraf. Ligt je kantoor meer dan 100 km van ons kantoor in Ieper, dan rekenen we de verplaatsing apart.
+    a: €1.400 excl. btw voor een volledige dag bij jou op kantoor, met de voorbereiding en een maand vragen achteraf. Ligt je kantoor meer dan 100 km van ons kantoor in Ieper, dan rekenen we de verplaatsing apart.
   - q: Hoe boek ik de workshop?
     a: Stuur ons een mail met een paar data die je passen. Wil je eerst kennismaken, dan plan je een strategiesessie van een uurtje en bekijken we samen of de dag bij je past.
 

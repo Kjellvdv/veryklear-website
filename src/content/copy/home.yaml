@@ -100,16 +100,18 @@ content_types:
       tot een pagina voor één specifieke lead.
 
 # In-house leads: it takes the work off the owner's hands. Studio has no button
-# on purpose: it's a trial with almost no room. No prices here.
+# on purpose: it's a trial with almost no room, so never mention the number of
+# places. Prices from Kjell, 2026-12-23.
 tiers:
   title: Kies zelf hoeveel je uit handen geeft
   items:
   - name: In-house
-    for_whom: Je wil je marketing uit handen geven aan iemand die er elke dag mee bezig is.
+    for_whom: Je wil je marketing uit handen geven aan iemand met meer ervaring.
     body: >-
       Wij draaien het systeem een tot drie dagen per week: je content, je site
       en je vindbaarheid. Kjell leest alles na. Minstens drie maanden, liefst
       zes.
+    price: Vanaf €3.000 per maand, excl. btw
     link: Meer over In-house →
     href: /in-house
   - name: Sprint
@@ -117,7 +119,8 @@ tiers:
     body: >-
       Een paar weken samen: je positionering, de basis waar je team en je tools
       van vertrekken, de eerste versies, en uitleg zodat jullie het daarna zelf
-      draaien. Aan een vaste prijs.
+      draaien.
+    price: €8.000 vaste prijs, excl. btw
   # Goedgekeurd: Studio.
   - name: Studio
     for_whom: Je wil zelf schrijven vanuit een sterke basis.
@@ -126,6 +129,7 @@ tiers:
       voor en schrijft een eerste versie van je blogartikels. Jij past aan en
       keurt goed, en Studio leert van je feedback. Voorlopig kan je Studio enkel
       op proef gebruiken.
+    price: €50 per maand, excl. btw
   choosing: >-
     Twijfel je, begin dan bij de strategiesessie. Daar bekijken we samen welke
     vorm bij je past.

@@ -4,7 +4,7 @@
 # three months, preferably six. The page before that is in archive/2026-12-diensten/.
 # Change the text after the colon, keep the indentation. Fields ending in _html
 # may contain <br> (line break). No bold in titles.
-# No prices on this page: in-house pricing is null in products.yml.
+# Prices from Kjell, 2026-12-23. The In-house starting price is for one day a week.
 
 meta:
   title: Freelance head of marketing | Very Klear Marketing Agency
@@ -90,7 +90,7 @@ compare:
     - label: Goed als
       value: Je het daarna zelf wil draaien, met je eigen team
     - label: Prijs
-      value: Een vaste prijs voor het geheel
+      value: €8.000 vaste prijs, excl. btw
     - label: Daarna
       value: Je team werkt er zelf mee verder
   - title: In-house
@@ -102,7 +102,7 @@ compare:
     - label: Goed als
       value: Je het werk uit handen wil geven
     - label: Prijs
-      value: Een vaste prijs per maand
+      value: Vanaf €3.000 per maand, excl. btw
     - label: Daarna
       value: We gaan samen verder, of je neemt het zelf over
 
@@ -137,7 +137,7 @@ faq:
   - q: Wat als het niet klikt?
     a: Dan stoppen we en zoeken we eventueel een betere match.
   - q: Wat kost een freelance head of marketing?
-    a: Een vaste prijs per maand, afhankelijk van het aantal dagen per week. Dat bespreken we na de strategiesessie.
+    a: Vanaf €3.000 per maand, excl. btw, voor een dag per week. Kies je voor twee of drie dagen, dan spreken we na de strategiesessie een vaste maandprijs af.
 
 cta:
   heading: Even testen of er een match is?
