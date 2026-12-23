@@ -11,7 +11,7 @@ numbers:
 published_at: 2026-12-23
 client: Willow
 lang: en
-# Not approved yet (2026-12-23): Kjell reviews the wording on this page, then Willow. Don't deploy before both.
+# Approved for publication by Kjell, 2026-12-23.
 # Text is word for word ~/brands/very-klear/projects/case-studies/willow/drafts/willow-en.md.
 ---
 
