@@ -63,7 +63,8 @@ method:
     benefit: Nothing goes out that a person hasn't read.
     body: >-
       When we work for you or with your team, Kjell checks every piece against
-      your positioning, your voice and the facts.
+      your positioning, your voice and the facts. You decide whether you also
+      want to approve each one before it goes out.
   - title: Get found
     benefit: Buyers who search on Google or ask an AI tool find a clear answer on your site.
     body: >-
@@ -153,8 +154,8 @@ faq:
   - q: Our product is technical. Can you write about it?
     a: >-
       Yes, and we start by asking a lot of questions. We talk to your customers and
-      to the people who build the product, and you approve the facts before
-      anything goes out.
+      to the people who build the product. If you want, you can also approve every
+      piece before it goes out.
   - q: Which languages do you work in?
     a: >-
       English and Dutch. We write each version for its own reader instead of
