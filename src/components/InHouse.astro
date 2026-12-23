@@ -1,0 +1,203 @@
+---
+// The In-house page in both languages (/in-house and /en/in-house). Layout only: the
+// copy lives in src/content/copy/in-house.yaml and src/content/copy/en/in-house.yaml.
+// Was /fractioneel until 2026-10-21 (Kjell: "fractioneel is not the right word").
+import Base from '../layouts/Base.astro';
+import Hero from './Hero.astro';
+import Faq from './Faq.astro';
+import CtaFinal from './CtaFinal.astro';
+import Proof from './Proof.astro';
+import { getCopy } from '../lib/copy.js';
+
+const { lang = 'nl' } = Astro.props;
+const dir = lang === 'en' ? 'en/' : '';
+const c = await getCopy(`${dir}in-house`);
+const booking = (await getCopy(`${dir}site`)).booking_page;
+const steps = (await getCopy(`${dir}home`)).method.steps;
+const alternates = { nl: '/in-house', en: '/en/in-house' };
+const compareId = c.compare.id ?? 'vergelijking';
+const last = c.timeline.steps.length - 1;
+---
+
+<Base title={c.meta.title} description={c.meta.description} path={alternates[lang]} lang={lang} alternates={alternates}>
+  <Hero title={c.hero.title_html} lead={c.hero.lead}>
+    <a class="btn btn-white" href={booking}>{c.hero.button_primary}</a>
+    <a class="btn btn-ghost-white" href={`#${compareId}`}>{c.hero.button_secondary}</a>
+  </Hero>
+
+  {/* Sales-page arc (Kjell, 2026-10-21): problem, what it leads to, how it
+      runs, fit, what's included, transformation, call to action. `when`,
+      `consequences`, `transformation` and `mid_cta` only render when present. */}
+  {c.when && (
+    <section class="block block-first">
+      <div class="wrap">
+        <div class="s-head"><h2 class="h-section">{c.when.title}</h2></div>
+        <div class="grid-2 when">{c.when.items.map((w) => <div class="when-item">{w}</div>)}</div>
+      </div>
+    </section>
+  )}
+
+  {c.consequences && (
+    <section class="block" style="padding-top:0">
+      <div class="wrap">
+        <div class="s-head">
+          <h2 class="h-section">{c.consequences.title}</h2>
+          {c.consequences.lead && <p class="lead">{c.consequences.lead}</p>}
+        </div>
+        <div class="grid-3">
+          {c.consequences.items.map((i) => (
+            <div class="card card-paper"><h3 class="h-card">{i.title}</h3><p class="muted">{i.text}</p></div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class={c.when ? 'block' : 'block block-first'} style={c.when ? 'padding-top:0' : undefined}>
+    <div class="wrap">
+      <div class="s-head">
+        <h2 class="h-section">{c.timeline.title}</h2>
+      </div>
+      <div class="card card-paper" style="padding:44px 36px">
+        <div class="timeline">
+          {c.timeline.steps.map((s, i) => (
+            <div class={i === last ? 'tl end' : 'tl'}>
+              <div class="dot">{i + 1}</div>
+              <h3>{s.title}</h3>
+              <p>{s.text}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* Who does the work: the test readers' first question (2026-12-23). */}
+  <Proof lang={lang} />
+
+  {c.example && (
+    <section class="block" style="padding-top:0">
+      <div class="wrap">
+        <div class="s-head">
+          <h2 class="h-section">{c.example.title}</h2>
+          <p class="lead">{c.example.lead}</p>
+        </div>
+        <div class="grid-3">
+          {c.example.steps.map((s) => (
+            <div class="card card-paper"><h3 class="h-card">{s.title}</h3><p class="muted">{s.text}</p></div>
+          ))}
+        </div>
+        {c.example.quote && (
+          <figure class="example-quote">
+            <blockquote>“{c.example.quote}”</blockquote>
+            <figcaption class="muted">{c.example.quote_by}</figcaption>
+          </figure>
+        )}
+        <p style="margin-top:24px"><a class="link-arrow" href={c.example.href}>{c.example.link} →</a></p>
+      </div>
+    </section>
+  )}
+
+  {/* Fit comes before what's included (Kjell, 2026-10-21). */}
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="grid-2 fit">
+        <div class="card card-paper yes">
+          <h3 class="h-card">{c.fit.yes_title}</h3>
+          <ul>{c.fit.yes.map((l) => <li>{l}</li>)}</ul>
+        </div>
+        <div class="card card-tint no">
+          <h3 class="h-card">{c.fit.no_title}</h3>
+          <ul>{c.fit.no.map((l) => <li>{l}</li>)}</ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="s-head"><h2 class="h-section">{c.included.title}</h2></div>
+      {c.included.base_title && <div class="card card-grad cut" style="padding:40px">
+        <div class="grain"></div>
+        <div style="position:relative;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center">
+          <div>
+            <h3 class="h-card" style="font-size:1.5rem">{c.included.base_title}</h3>
+          </div>
+          <div class="leads-to" style="margin-top:0">{steps.map((s) => <span>{s.title}</span>)}</div>
+        </div>
+      </div>}
+      <div class="grid-2" style={c.included.base_title ? 'margin-top:20px' : undefined}>
+        {c.included.extras.map((e) => (
+          <div class="card card-paper"><h3 class="h-card">{e.title}</h3><p class="muted">{e.text}</p></div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {c.transformation && (
+    <section class="block" style="padding-top:0">
+      <div class="wrap">
+        <div class="s-head">
+          <h2 class="h-section">{c.transformation.title}</h2>
+          {c.transformation.lead && <p class="lead">{c.transformation.lead}</p>}
+        </div>
+        <div class="before-after">
+          <div class="card card-paper ba-before">
+            <span class="label">{c.transformation.before_title}</span>
+            <ul>{c.transformation.before.map((l) => <li>{l}</li>)}</ul>
+          </div>
+          <div class="card card-tint ba-after">
+            <span class="label">{c.transformation.after_title}</span>
+            <ul>{c.transformation.after.map((l) => <li>{l}</li>)}</ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
+
+  {c.mid_cta && (
+    <section class="block" style="padding-top:0">
+      <div class="wrap">
+        <div class="card card-paper mid-cta">
+          <div><h3 class="h-card">{c.mid_cta.title}</h3><p class="muted">{c.mid_cta.text}</p></div>
+          <a class="btn btn-red" href={booking}>{c.mid_cta.button}</a>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="block" style="padding-top:0;scroll-margin-top:24px" id={compareId}>
+    <div class="wrap">
+      <div class="s-head">
+        <h2 class="h-section">{c.compare.title}</h2>
+      </div>
+      <div class="compare">
+        {c.compare.columns.map((col) => (
+          <div class="card card-paper">
+            <h3 class="h-card">{col.title}</h3>
+            <dl>
+              {col.rows.map((r) => <><dt>{r.label}</dt><dd>{r.value}</dd></>)}
+            </dl>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap faq-layout">
+      <div class="s-head" style="margin-bottom:0">
+        <h2 class="h-section">{c.faq.title}</h2>
+      </div>
+      <Faq items={c.faq.items} />
+    </div>
+  </section>
+
+  <CtaFinal copy={c.cta} lang={lang} />
+</Base>
+
+<style>
+  .example-quote{margin:36px 0 0;max-width:62ch}
+  .example-quote blockquote{margin:0;font-size:1.25rem;font-weight:600;line-height:1.5}
+  .example-quote figcaption{margin-top:10px}
+</style>

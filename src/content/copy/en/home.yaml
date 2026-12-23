@@ -82,6 +82,8 @@ tiers:
       website and your search visibility. The minimum is three months, and after
       that you can stop with one month's notice.
     price: From €3,000 a month, excl. VAT
+    link: More about In-house →
+    href: /en/in-house
   - name: Sprint
     for_whom: You want your own team to run it, on a positioning that comes from your customers.
     body: >-
@@ -113,7 +115,7 @@ proof:
   role: Founder of Very Klear
   fact:
     value: 15 minutes of review
-    text: That's what a customer story at Willow takes now, down from one to two hours. The sales team uses them with prospects.
+    text: That's what a customer story at Willow takes Kjell now, down from one to two hours. The sales team uses them with prospects.
 
 cases:
   id: case-studies
