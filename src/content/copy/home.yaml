@@ -144,10 +144,13 @@ proof:
   intro: >-
     Kjell Vandevyvere richtte Very Klear op en is je vaste aanspreekpunt. Een
     van zijn klanten is het softwarebedrijf Willow.
-  # Goedgekeurd: body.
+  # Vervangt "elke week komen er minstens tien bij" (Kjell, 2026-12-23): testlezers
+  # vonden dat klinken als een contentfabriek.
   body: >-
     Kjell bouwde dit systeem eerst bij Willow. Die site telt honderden pagina's
-    in het Nederlands en het Engels, en elke week komen er minstens tien bij.
+    in het Nederlands en het Engels. Hij verhuisde ze in één keer naar een nieuwe
+    site, zonder kliks uit Google te verliezen, en sindsdien komen er elke week
+    nieuwe pagina's bij.
   person: Kjell Vandevyvere
   role: Oprichter van Very Klear
   fact:
