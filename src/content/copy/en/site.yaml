@@ -1,8 +1,9 @@
 # Menu, footer and booking for the English pages (/en). Dutch version: copy/site.yaml.
 # Contact and legal details aren't repeated here: they come from the Dutch file.
 
-# Opens Google's own booking page, because /strategiesessie is in Dutch.
-booking_page: https://calendar.app.google/AQVohqbcP6ytDX1S6
+# Opens our own scheduler's English link (Kjell, 2026-12-24), because /strategiesessie
+# is in Dutch.
+booking_page: https://clndr.kjellv.com/book/veryklear-en
 
 nav:
   home_label: Very Klear, to the home page
