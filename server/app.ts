@@ -63,8 +63,8 @@ export function createApp({
 
   // Security headers go on every response this server makes, redirects and
   // /healthz included: they sit above both, so a scanner never meets a bare one.
-  // Two policies: the site's pages need their own scripts and styles, the Google
-  // Calendar booking frame and the form endpoint; the numbers page needs nothing
+  // Two policies: the site's pages need their own scripts and styles, the frame
+  // with our own scheduler and the form endpoint; the numbers page needs nothing
   // but its inline CSS.
   const sitePolicy = helmet({
     // Browsers then send the referrer to our own pages only, so a click to the
@@ -81,7 +81,7 @@ export function createApp({
         "font-src": ["'self'"],
         "connect-src": ["'self'", "https://forms.veryklear.com"],
         "form-action": ["'self'", "https://forms.veryklear.com"],
-        "frame-src": ["https://calendar.google.com"],
+        "frame-src": ["https://clndr.kjellv.com"],
         "frame-ancestors": ["'none'"],
         "base-uri": ["'self'"],
         "object-src": ["'none'"],

@@ -1,5 +1,5 @@
 ---
-// Booking page with the Google Calendar booking page embedded. Every "Plan een
+// Booking page with our own scheduler (Tempo) embedded. Every "Plan een
 // strategiesessie" button on the site points here. Copy lives in
 // src/content/copy/strategiesessie.yaml; the booking addresses in site.yaml.
 // No hero, like contact (Kjell, 2026-10-14): it opens straight on the calendar.
@@ -19,7 +19,6 @@ const { booking_url, booking_embed } = await getCopy('site');
           <p class="muted" style="margin-top:8px">{c.intro.lead}</p>
         </div>
         <div class="booking-embed">
-          <p class="booking-loading" aria-hidden="true">{c.loading}</p>
           <iframe class="booking-frame" src={booking_embed} title={c.frame_title} loading="lazy"></iframe>
         </div>
         <p class="booking-open"><a class="btn btn-red" href={booking_url} target="_blank" rel="noopener">{c.open_button}</a></p>
