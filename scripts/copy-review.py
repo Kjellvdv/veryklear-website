@@ -26,7 +26,7 @@ Yaml12Loader.add_implicit_resolver(
 
 ROOT = Path(__file__).resolve().parent.parent / "src/content/copy"
 PAGES = [
-    ("home", "/"), ("in-house", "/in-house"), ("partners", "/partners"), ("strategiesessie", "/strategiesessie"),
+    ("home", "/"), ("in-house", "/in-house"), ("sprint", "/sprint"), ("partners", "/partners"), ("strategiesessie", "/strategiesessie"),
     ("ai-marketing-workshop", "/ai-marketing-workshop"),
     ("contact", "/contact"), ("artikels", "/artikels"), ("privacy", "/privacy"), ("404", "(404)"),
     ("site", "nav, footer, closing block"),

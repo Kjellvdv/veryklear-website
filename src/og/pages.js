@@ -15,6 +15,7 @@ export const ogPath = (pathname) => {
 export async function ogPages() {
   const home = await getCopy('home');
   const inHouse = await getCopy('in-house');
+  const sprint = await getCopy('sprint');
   const partners = await getCopy('partners');
   const contact = await getCopy('contact');
   const artikels = await getCopy('artikels');
@@ -26,6 +27,7 @@ export async function ogPages() {
   const pages = [
     { path: '/', title: plain(home.hero.title_html), label: "Contentmarketing voor ambitieuze kmo's" },
     { path: '/in-house', title: plain(inHouse.hero.title_html), label: 'In-house' },
+    { path: '/sprint', title: plain(sprint.hero.title_html), label: 'Sprint' },
     { path: '/partners', title: plain(partners.hero.title_html), label: 'Partners' },
     { path: '/contact', title: contact.form.title, label: 'Contact' },
     { path: '/strategiesessie', title: sessie.intro.title, label: 'Strategiesessie' },

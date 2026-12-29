@@ -5,11 +5,12 @@ import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import Faq from '../components/Faq.astro';
 import CtaFinal from '../components/CtaFinal.astro';
-import Proof from '../components/Proof.astro';
 import { getCopy } from '../lib/copy.js';
 
 const c = await getCopy('home');
-const booking = (await getCopy('site')).booking_page;
+const site = await getCopy('site');
+const booking = site.booking_page;
+const mailto = (subject) => `mailto:${site.footer.email}?subject=${encodeURIComponent(subject)}`;
 ---
 
 <Base title={c.meta.title} description={c.meta.description} path="/">
@@ -80,19 +81,13 @@ const booking = (await getCopy('site')).booking_page;
             <h3 class="tier-name">{t.name}</h3>
             <p class="for-whom">{t.for_whom}</p>
             <p class={i === 0 ? undefined : 'muted'}>{t.body}</p>
-            {t.price && <p class="price">{t.price}</p>}
-            {t.href && <div class="card-foot"><a class="link-arrow" href={t.href}>{t.link}</a></div>}
+            <p class="price">{t.price ?? t.status}</p>
+            <div class="card-foot"><a class="link-arrow" href={t.href ?? mailto(t.mail_subject)}>{t.link}</a></div>
           </div>
         ))}
       </div>
-      <div class="choosing">
-        <p>{c.tiers.choosing}</p>
-        <a class="btn btn-red" href={booking}>{c.tiers.button}</a>
-      </div>
     </div>
   </section>
-
-  <Proof />
 
   <section class="block" style="padding-top:0">
     <div class="wrap">
@@ -144,13 +139,9 @@ const booking = (await getCopy('site')).booking_page;
   .tier{display:flex;flex-direction:column}
   .tier-name{font-size:1.6rem;font-weight:700;line-height:1.15;letter-spacing:-.01em}
   .tier .for-whom{margin:12px 0 14px;font-weight:600;line-height:1.45}
-  /* Prices line up along the bottom; the In-house link sits under its price. */
+  /* Prices line up along the bottom, each with its link under it. */
   .tier .price{margin-top:auto;padding-top:22px;font-weight:700}
   .tier .card-foot{margin-top:0;padding-top:14px}
-  .choosing{display:flex;justify-content:space-between;align-items:center;gap:20px 40px;flex-wrap:wrap;margin-top:32px}
-  .choosing p{max-width:56ch;font-size:1.08rem}
-
-
   /* Three cards of equal weight: straight from three columns to one, so there's
      never a 2 + 1 row with a hole in it. */
   @media (max-width:900px){

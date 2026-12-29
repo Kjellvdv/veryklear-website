@@ -1,0 +1,77 @@
+# Sprint page (www.veryklear.com/sprint). Asked for by Kjell on 2026-12-29.
+# Scope and price: ~/brands/very-klear/gtm/products.yml (tiers, dwy), agreed 2026-12-23.
+# No number of weeks anywhere on the site (Kjell, 2026-12-29).
+# "Werkwijze" is the word here for what we call a workflow internally.
+# Change the text after the colon, keep the indentation. Fields ending in _html
+# may contain <br> (line break). No bold in titles.
+
+meta:
+  title: Sprint voor je contentmarketing | Very Klear Marketing Agency
+  description: We bellen drie tot vijf van je klanten, werken uit waarom ze voor jou kozen, en leren je team daar zelf content mee te maken. €8.000 vaste prijs, excl. btw.
+
+hero:
+  label: Sprint
+  title_html: Weet waarom klanten voor jou kiezen, en maak daar zelf content van.
+  lead: We bellen eerst een paar van je klanten en werken uit waarom ze met jou in zee gaan. Daarna leren we je team om daar zelf content van te maken, met de AI-tool die jullie al gebruiken.
+  button_primary: Plan een strategiesessie
+  button_secondary: Bekijk hoe het verloopt
+
+when:
+  title: Herkenbaar?
+  items:
+  - Je hebt iemand in huis die content maakt, ook al is het maar tussen ander werk door.
+  - Iedereen in je bedrijf vertelt je verhaal een beetje anders.
+  - Jullie gebruiken ChatGPT of Copilot, maar de teksten zouden ook van een concurrent kunnen zijn.
+  - Je wil je marketing in eigen handen houden.
+
+steps:
+  title: Hoe verloopt een Sprint?
+  items:
+  - title: We bellen je klanten
+    text: Jij kiest drie tot vijf klanten en laat hun weten dat we bellen. We vragen hoe ze bij jou terechtkwamen, waarom ze voor jou kozen en wat ze over je vertellen aan anderen.
+  - title: We schrijven je verhaal uit
+    text: Met hun antwoorden maken we een duidelijk beeld van je ideale klant, van wat je die belooft en van wat jou onderscheidt van de concurrentie. Dat heet je positionering. Jij leest mee en stuurt bij.
+  - title: We leren het aan je AI-tool
+    text: Je positionering, je toon en je beste teksten komen in de tool die je team al gebruikt, zoals ChatGPT, Claude of Copilot. Zo moet niemand nog telkens opnieuw uitleggen wie jullie zijn.
+  - title: We leggen twee werkwijzen vast
+    text: Een werkwijze is een vast stappenplan voor een tekst die vaak terugkomt, zoals een blogartikel of een klantverhaal. Met die twee werkwijzen schrijft je team samen met ons de eerste teksten, vier in totaal, en wij lezen ze na.
+  - title: Je team neemt het over
+    text: We geven je team een halve dag opleiding. Loopt er daarna iemand vast, dan mag die ons nog een maand lang alles vragen.
+
+price:
+  label: Vaste prijs
+  amount: €8.000 excl. btw
+  text: Alles hierboven zit in die prijs. Volgde je binnen de drie maanden ervoor onze AI-marketingworkshop, dan trekken we wat je daarvoor betaalde ervan af.
+  button: Plan een strategiesessie
+
+fit:
+  yes_title: Past goed als
+  yes:
+  - er iemand is die er daarna mee verder kan, ook al doet die marketing er maar bij
+  - je klanten hebt die we mogen bellen
+  - je aan andere bedrijven verkoopt
+  - je al met AI werkt, of ermee wil beginnen
+  no_title: Past niet als
+  no:
+  - je de content liever helemaal uit handen geeft, want daarvoor is er In-house
+  - je een nieuwe website, een huisstijl of een CRM zoekt
+  - je enkel posts voor sociale media wil
+  - je één dag samen aan de slag wil met wat je al hebt, want daarvoor is er de AI-marketingworkshop
+
+faq:
+  title: Vragen over een Sprint
+  items:
+  - q: Wat zeggen jullie tegen onze klanten?
+    a: Dat we voor jou bellen, en dat we graag horen hoe zij de samenwerking ervaren. We verkopen hun niets. Jij kiest wie we bellen, en ze weten het vooraf.
+  - q: Wat moeten we zelf doen?
+    a: Je kiest de klanten, je leest de positionering na en je team maakt samen met ons de eerste teksten. Daar komt nog een halve dag opleiding bij.
+  - q: Welke AI-tool hebben we nodig?
+    a: De tool die je team al gebruikt, zoals ChatGPT, Claude of Copilot, met een betalend abonnement. Heb je er nog geen, dan helpen we je kiezen.
+  - q: Wat is het verschil met de AI-marketingworkshop?
+    a: In de workshop werken we één dag met het verhaal dat je al hebt. In een Sprint gaan we dat verhaal eerst bij je klanten halen, en daarna schrijft je team samen met ons de eerste teksten.
+  - q: En als we daarna toch hulp willen?
+    a: Dan kan je overstappen naar In-house. We draaien dan een tot drie dagen per week mee in je team, en we vertrekken van wat er in de Sprint gemaakt is.
+
+cta:
+  heading: Past een Sprint bij jou?
+  body: Dat bekijken we samen in een uur. Is iets anders beter, dan zeggen we dat ook.

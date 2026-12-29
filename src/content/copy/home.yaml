@@ -79,8 +79,7 @@ method:
     benefit: Je weet dat elke tekst past bij jouw bedrijf.
     body: >-
       We lezen elke tekst na en leggen die naast je positionering en je toon. Zo
-      zijn we zeker dat alles wat er staat daarmee overeenkomt. Schrijf je liever
-      zelf met Studio, dan lees je ook zelf na.
+      zijn we zeker dat alles wat er staat daarmee overeenkomt.
   - title: Gevonden worden
     # No promise about results in Google or in AI answers.
     benefit: Wie iets opzoekt in Google of het aan ChatGPT vraagt, vindt bij jou een duidelijk antwoord.
@@ -126,26 +125,28 @@ tiers:
     href: /in-house
   - name: Sprint
     for_whom: Je wil weten waarom klanten voor je kiezen, en daar met je eigen team op verder bouwen.
+    # No number of weeks (Kjell, 2026-12-29).
     body: >-
       We bellen eerst drie tot vijf van je klanten en werken met hun antwoorden
-      je positionering uit. Daarna bouwen we twee workflows, maken we samen de
-      eerste vier stukken en leren we je team ermee werken. In twee tot drie
-      weken.
+      je positionering uit. Daarna maken we twee vaste werkwijzen en samen de
+      eerste vier teksten, en leren we je team ermee werken.
     price: €8.000 vaste prijs, excl. btw
-  # Goedgekeurd: Studio.
+    link: Meer over Sprint →
+    href: /sprint
+  # In test with one company, so no price and no "try it" (Kjell, 2026-12-29).
   - name: Studio
     for_whom: Je wil zelf schrijven vanuit een sterke basis.
     body: >-
-      Je vult in wie je klanten zijn en hoe je klinkt. Studio stelt onderwerpen
-      voor en schrijft een eerste versie van je blogartikels. Jij past aan en
-      keurt goed, en Studio leert van je feedback. Voorlopig kan je Studio enkel
-      op proef gebruiken.
-    price: €50 per maand, excl. btw
-  choosing: >-
-    Twijfel je, begin dan bij de strategiesessie. Daar bekijken we samen welke
-    vorm bij je past.
-  button: Plan een strategiesessie
+      In Studio vul je in wie je klanten zijn en hoe je klinkt. Studio stelt
+      onderwerpen voor en schrijft een eerste versie van je blogartikels. Jij
+      past aan en keurt goed, en Studio leert van je feedback. We testen het nog,
+      dus voorlopig kan niet iedereen erbij.
+    status: Nog in test
+    link: Mail ons voor meer info →
+    mail_subject: Very Klear Studio
 
+# Not on the home page since 2026-12-29 (Kjell: too much about Willow, too personal). Still
+# used by src/components/Proof.astro on /in-house and /ai-marketing-workshop.
 # Kjell's own work, told by name and never as "we". No exact page count: it
 # dates too fast (Kjell, 2026-12-23).
 proof:
@@ -170,15 +171,19 @@ why:
     body: >-
       Zij vertellen waarom ze voor jou kiezen, en daar vertrekt alles van. Zo
       klinkt je content als jouw bedrijf, ook al helpt AI met het schrijfwerk.
-  - title: We raden ook minder aan
+  # AI from the inside, and results over vanity (Kjell, 2026-12-29). They replace "We raden
+  # ook minder aan" and "We zijn niet de goedkoopste".
+  - title: We kennen AI van binnenuit
     body: >-
-      Wij zijn het bureau dat je even goed vertelt dat je iets niet moet doen.
-      Heb je al een pagina die haar werk doet, dan hoeft er geen nieuwe bij.
-  - title: We zijn niet de goedkoopste
+      We bouwden al systemen met AI binnen heel verschillende bedrijven, van een
+      start-up met weinig middelen tot een gevestigd bedrijf met een heel team.
+      Daardoor weten we wat bij een bedrijf zoals het jouwe werkt, en wat je
+      beter nog even laat.
+  - title: We mikken op omzet, niet op likes
     body: >-
-      Goedkoper dan een groot bureau, maar duurder dan het nichtje dat ook wat
-      teksten schrijft. Wie enkel op prijs kiest, is bij ons aan het verkeerde
-      adres, en dat zeggen we liever nu dan later.
+      We vertrekken van waar je met je bedrijf naartoe wil. Daarbij stellen we
+      een strategie voor, voor je content of voor hoe je je product in de markt
+      zet. Pas daarna maken we iets, en we kijken of het ook klanten oplevert.
 
 faq:
   title: Wat we af en toe eens horen

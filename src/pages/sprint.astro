@@ -1,0 +1,96 @@
+---
+// Copy lives in src/content/copy/sprint.yaml. This file is layout only.
+// The middle of the three ways of working (Kjell, 2026-12-29), built from the same
+// blocks as /ai-marketing-workshop.
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import Faq from '../components/Faq.astro';
+import CtaFinal from '../components/CtaFinal.astro';
+import { getCopy } from '../lib/copy.js';
+
+const c = await getCopy('sprint');
+const booking = (await getCopy('site')).booking_page;
+---
+
+<Base title={c.meta.title} description={c.meta.description} path="/sprint">
+  <Hero title={c.hero.title_html} lead={c.hero.lead} label={c.hero.label}>
+    <a class="btn btn-white" href={booking}>{c.hero.button_primary}</a>
+    <a class="btn btn-ghost-white" href="#verloop">{c.hero.button_secondary}</a>
+  </Hero>
+
+  <section class="block block-first">
+    <div class="wrap">
+      <div class="s-head"><h2 class="h-section">{c.when.title}</h2></div>
+      <div class="grid-2 when">{c.when.items.map((w) => <div class="when-item">{w}</div>)}</div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0;scroll-margin-top:32px" id="verloop">
+    <div class="wrap">
+      <div class="s-head"><h2 class="h-section">{c.steps.title}</h2></div>
+      <ol class="sprint-steps card card-paper">
+        {c.steps.items.map((s, i) => (
+          <li>
+            <span class="num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+            <h3 class="h-card">{s.title}</h3>
+            <p class="muted">{s.text}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0" id="prijs">
+    <div class="wrap">
+      <div class="card card-grad cut cta-final">
+        <div class="grain"></div>
+        <div style="position:relative">
+          <span class="label">{c.price.label}</span>
+          <h2 style="margin-top:6px">{c.price.amount}</h2>
+          <p class="muted">{c.price.text}</p>
+        </div>
+        <div style="position:relative"><a class="btn btn-white" href={booking}>{c.price.button}</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="grid-2 fit">
+        <div class="card card-paper yes">
+          <h3 class="h-card">{c.fit.yes_title}</h3>
+          <ul>{c.fit.yes.map((l) => <li>{l}</li>)}</ul>
+        </div>
+        <div class="card card-tint no">
+          <h3 class="h-card">{c.fit.no_title}</h3>
+          <ul>{c.fit.no.map((l) => <li>{l}</li>)}</ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap faq-layout">
+      <div class="s-head" style="margin-bottom:0">
+        <h2 class="h-section">{c.faq.title}</h2>
+      </div>
+      <Faq items={c.faq.items} />
+    </div>
+  </section>
+
+  <CtaFinal copy={c.cta} variant="paper" />
+</Base>
+
+<style>
+  .sprint-steps{list-style:none;margin:0;padding:8px 36px}
+  .sprint-steps li{display:grid;grid-template-columns:76px 250px 1fr;gap:32px;align-items:start;padding:28px 0}
+  .sprint-steps li + li{border-top:1px solid var(--line)}
+  .sprint-steps li p{margin-top:0;line-height:1.6;text-wrap:pretty}
+  /* Same number as the five steps on the home page: its top lines up with the text. */
+  .num{font-size:2.6rem;font-weight:500;line-height:.727;margin-top:6px;letter-spacing:-.04em;color:var(--red-light);font-variant-numeric:tabular-nums}
+  @media (max-width:900px){
+    .sprint-steps{padding:4px 24px}
+    .sprint-steps li{grid-template-columns:60px 1fr;gap:10px 16px}
+    .sprint-steps li p{grid-column:1/-1}
+  }
+</style>

@@ -11,6 +11,7 @@ export const SERVICE_PATHS = [
   "/marketing-strategie",
   "/ai",
   "/in-house",
+  "/sprint",
   "/ai-marketing-workshop",
   "/fractioneel", // the same page before 2026-10-21
 ] as const;
