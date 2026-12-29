@@ -82,7 +82,10 @@ const last = c.timeline.steps.length - 1;
             <div class="card card-paper"><h3 class="h-card">{s.title}</h3><p class="muted">{s.text}</p></div>
           ))}
         </div>
-        <p style="margin-top:24px"><a class="link-arrow" href={c.example.href}>{c.example.link} →</a></p>
+        <p class="example-links">
+          <a class="link-arrow" href={c.example.href}>{c.example.link} →</a>
+          <a class="link-arrow" href={c.example.case_href} hreflang="en">{c.example.case_link} →</a>
+        </p>
       </div>
     </section>
   )}

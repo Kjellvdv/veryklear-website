@@ -28,7 +28,7 @@ const copy = defineCollection({
 });
 
 /* Case studies, one Markdown file per case, images in a folder next to it.
-   Unlisted until the bilingual relaunch (src/unlisted.js). Never use a `slug:`
+   Linked from the home page and /in-house. Never use a `slug:`
    key: the glob loader would turn it into the id. */
 const cases = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/cases' }),

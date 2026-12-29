@@ -91,6 +91,21 @@ const mailto = (subject) => `mailto:${site.footer.email}?subject=${encodeURIComp
 
   <section class="block" style="padding-top:0">
     <div class="wrap">
+      <div class="s-head" id="cases" style="scroll-margin-top:32px"><h2 class="h-section">{c.cases.title}</h2></div>
+      <div class="grid-2">
+        {c.cases.items.map((k) => (
+          <div class="card card-paper tier">
+            <h3 class="tier-name">{k.client}</h3>
+            <p class="muted" style="margin-top:12px">{k.body}</p>
+            <div class="card-foot"><a class="link-arrow" href={k.href} hreflang="en" aria-label={`${k.client}: ${c.cases.link.replace(' →', '')}`}>{c.cases.link}</a></div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
       <div class="s-head"><h2 class="h-section">{c.why.title}</h2></div>
       <div class="grid-3 even-3">
         {c.why.items.map((w) => (

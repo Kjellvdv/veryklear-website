@@ -22,7 +22,7 @@ const c = await getCopy('home');
         </div>
         <div class="fact clients">
           <strong>{c.proof.clients.label}</strong>
-          <ul>{c.proof.clients.items.map((x) => <li><b>{x.name}</b><span>{x.what}</span></li>)}</ul>
+          <ul>{c.proof.clients.items.map((x) => <li><b>{x.href ? <a href={x.href} hreflang="en">{x.name}</a> : x.name}</b><span>{x.what}</span></li>)}</ul>
         </div>
       </div>
     </div>
@@ -38,5 +38,6 @@ const c = await getCopy('home');
   .clients ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
   .clients li{display:grid;grid-template-columns:76px 1fr;gap:12px;align-items:baseline}
   .clients li b{display:block;font-size:.95rem;line-height:1.4}
+  .clients li a{color:inherit;text-decoration:underline;text-underline-offset:3px}
   .clients li span{margin-top:0}
 </style>
