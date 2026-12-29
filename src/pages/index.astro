@@ -59,7 +59,7 @@ const booking = (await getCopy('site')).booking_page;
 
   <section class="block">
     <div class="wrap">
-      <div class="s-head">
+      <div class="s-head types-head">
         <h2 class="h-section">{c.content_types.title}</h2>
         <p class="lead">{c.content_types.body}</p>
       </div>
@@ -131,6 +131,10 @@ const booking = (await getCopy('site')).booking_page;
   .num{font-size:2.6rem;font-weight:500;line-height:.727;margin-top:6px;letter-spacing:-.04em;color:var(--red-light);font-variant-numeric:tabular-nums}
   .benefit{font-weight:600;line-height:1.5}
   .how{font-size:.95rem;line-height:1.6;color:rgba(255,255,255,.72);text-wrap:pretty}
+
+  /* Wide enough for the title and the intro to stay on one line each. */
+  .types-head{max-width:none}
+  .types-head .lead{max-width:none;text-wrap:pretty}
 
   /* The third card carries more text, so it gets more width. */
   .types{grid-template-columns:1fr 1fr 1.45fr}
