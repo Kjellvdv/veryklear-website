@@ -3,8 +3,8 @@ title: Is SEO nog iets waard nu mensen aan AI vragen stellen?
 description: Wat je bedrijf vindbaar maakt in Google, helpt ook als een klant
   zijn vraag aan ChatGPT stelt.
 category: Marketingstrategie
-published_at: 2026-12-24
-draft: true
+published_at: 2026-12-29
+draft: false
 image: /artikels/seo-in-tijden-van-ai.jpg
 image_alt: Een hand met een rode smartphone boven het klaptafeltje van een
   treinstoel, met een notitieboekje en een beker, en een werktas op de
@@ -21,7 +21,7 @@ Ja. Bij Willow, een softwarebedrijf waarvoor ik de marketing doe, is het aantal 
 
 ## Wat is het verschil tussen SEO en GEO?
 
-Bij SEO wil je hoog in Google staan. Daarvoor heb je goede pagina's nodig, en ook links van andere websites naar de jouwe. GEO is de naam voor hetzelfde werk bij AI-assistenten, en daar telt vooral dat je ook elders vermeld wordt.
+Bij SEO wil je hoog in Google (en Bing) staan. Daarvoor heb je goede pagina's nodig, en ook links van andere websites naar de jouwe. GEO is de naam voor hetzelfde werk bij AI-assistenten, en daar telt vooral dat je ook elders vermeld wordt.
 
 Een deel daarvan heb je zelf in de hand: je website, je sociale media en soms ook een vermelding in een lijstje of een gids. Zorg er wel voor dat je naam, je diensten en je uitleg overal overeenkomen.
 
@@ -49,4 +49,4 @@ Ik nam zelf de proef op de som. Toen ik zocht op "boekhoudkantoor ieper", kreeg 
 
 Ook bij AI heb je dan minder concurrentie. Zet dus op je website wat je doet, voor wie en in welke regio. Komt daar nog een vermelding in een lijst bij, enkele posts op sociale media en een artikel in de krant, dan sta je volgens mij al een flink stuk voor op de meeste kantoren in je streek.
 
-Begin met de vragen die klanten je nu al stellen, want daar ken je het antwoord al op. Spannend is dat niet, maar [de nuttigste content is meestal saai](/artikels/marketing-strategie/de-nuttigste-content-is-meestal-saai). Hoe wij zoiets aanpakken, lees je bij [onze aanpak](/#aanpak).
+Hoe wij zoiets aanpakken, lees je bij [onze aanpak](/#aanpak).
