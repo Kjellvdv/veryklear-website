@@ -6,9 +6,8 @@ category: Marketingstrategie
 published_at: 2026-12-29
 draft: false
 image: /artikels/seo-in-tijden-van-ai.jpg
-image_alt: Een hand met een rode smartphone boven het klaptafeltje van een
-  treinstoel, met een notitieboekje en een beker, en een werktas op de
-  stoel ernaast.
+image_alt: Een treinreiziger houdt een rode smartphone vast, met een rugzak op
+  schoot, twee treinstoelen ervoor en een paraplu naast het raam.
 ---
 
 Een starter zit op de trein en zoekt een boekhoudkantoor. Vroeger typte hij een paar woorden in Google. Nu stelt hij zijn vraag misschien aan ChatGPT, in volle zinnen, en krijgt hij meteen een paar namen terug. Heeft het dan nog zin om aan je plaats in Google te werken?
