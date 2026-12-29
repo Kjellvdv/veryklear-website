@@ -8,7 +8,7 @@
 # Rewritten 2026-12-23 for the relaunch, from the `nl:` block in
 # ~/brands/very-klear/gtm/copy.yml. "Goedgekeurd" marks the lines Kjell approved
 # word for word: don't touch those without asking him. The rest is a proposal.
-# "Kjell leest alles na" holds for In-house and Sprint. In Studio the client approves.
+# "We lezen alles na" holds for In-house and Sprint. In Studio the client approves.
 
 meta:
   title: Contentmarketing voor kmo's | Very Klear Marketing Agency
@@ -53,35 +53,42 @@ method:
     vanuit dat verhaal de eerste versies schrijft. Dat heet content engineering.
     Zo hoef je niet alles zelf te schrijven, en toch wordt er niets gepubliceerd
     dat niemand nagelezen heeft.
+  # Rewritten for readers who don't know marketing (Kjell, 2026-12-29): say what
+  # happens and why, and never suggest they don't know their own customers.
   steps:
   - title: Positionering
-    benefit: Je weet waarom je klanten voor jou kiezen, en het staat zwart op wit.
+    benefit: Je weet waarom klanten voor jou kiezen en niet voor een concurrent.
     body: >-
-      We bellen een paar van je beste klanten op en vragen wat hen bij jou
-      bracht. Daaruit volgt wie je klant is, wat je belooft en wat je anders
-      maakt.
-  - title: Basis
-    benefit: Iedereen in je team vertrekt van hetzelfde verhaal, en elke AI-tool ook.
+      We bellen een paar van je beste klanten en vragen waarom ze met jou werken.
+      Zo krijg je een duidelijk beeld van je ideale klant, van wat je die
+      belooft en van wat jou onderscheidt van de concurrentie.
+  - title: Vastleggen
+    benefit: Iedereen in je team vertelt hetzelfde verhaal, en AI ook.
     body: >-
-      We schrijven je positionering, je toon en je beste voorbeelden uit in
-      gewone tekstbestanden. Daar kan je team mee werken, en tools zoals ChatGPT
-      en Copilot ook.
+      Wat je klanten vertellen, zetten we op papier, samen met hoe jij klinkt en
+      een paar van je beste teksten als voorbeeld. Je team kan daarop terugvallen
+      als het iets schrijft, en je kan het ook aan ChatGPT of Copilot geven.
   - title: Schrijven
-    benefit: Een nieuw stuk begint niet meer bij een leeg blad.
+    benefit: De eerste versie gaat al over jouw bedrijf, en niet over eender welk.
     body: >-
-      Alles wat je naar een lead of een klant stuurt, krijgt een eerste versie
-      vanuit die basis.
+      Vraag je ChatGPT zomaar een tekst, dan krijg je iets wat bij elk bedrijf
+      kan passen. Daarom geven wij eerst mee wat er over jouw bedrijf op papier
+      staat. Pas daarna schrijft AI een eerste versie van je blogartikel, je
+      klantverhaal of je presentatie.
   - title: Nalezen
-    benefit: Je weet dat er iemand met kennis van zaken naar elk stuk gekeken heeft.
+    benefit: Je weet dat elke tekst past bij jouw bedrijf.
     body: >-
-      Werken we voor jou of samen met je team, dan legt Kjell elk stuk naast je
-      positionering en je toon voor het online gaat.
+      We lezen elke tekst na en leggen die naast je positionering en je toon. Zo
+      zijn we zeker dat alles wat er staat daarmee overeenkomt. Schrijf je liever
+      zelf met Studio, dan lees je ook zelf na.
   - title: Gevonden worden
     # No promise about results in Google or in AI answers.
-    benefit: Wie iets opzoekt in Google of het aan een AI-tool vraagt, vindt bij jou een duidelijk antwoord.
+    benefit: Wie iets opzoekt in Google of het aan ChatGPT vraagt, vindt bij jou een duidelijk antwoord.
     body: >-
-      We schrijven pagina's die de vragen van je klanten gewoon beantwoorden,
-      met overal dezelfde gegevens.
+      Mensen zoeken met een vraag, zoals wat iets kost, hoe het werkt of wie het
+      kan leveren. We schrijven pagina's die op zulke vragen antwoorden, met
+      overal dezelfde informatie over je bedrijf. Dat helpt Google en AI-tools om
+      te begrijpen wie je bent en wat je doet.
 
 # "Sales enablement" is named here once. No posts for social media in this list.
 content_types:
@@ -98,7 +105,7 @@ content_types:
     body: >-
       Presentaties, vergelijkingen en antwoorden op twijfels die je in een
       verkoopgesprek kan gebruiken. Dat heet sales enablement, en het kan gaan
-      tot een pagina voor één specifieke lead.
+      tot een pagina voor één specifieke prospect.
 
 # In-house leads: it takes the work off the owner's hands. Studio has no button
 # on purpose: it's a trial with almost no room, so never mention the number of
@@ -110,7 +117,7 @@ tiers:
     for_whom: Je wil je marketing uit handen geven aan iemand met meer ervaring.
     body: >-
       Wij draaien het systeem een tot drie dagen per week: je content, je site
-      en je vindbaarheid. Kjell leest alles na. Minstens drie maanden, en
+      en je vindbaarheid. We lezen alles na. Minstens drie maanden, en
       daarna maandelijks opzegbaar.
     price: Vanaf €3.000 per maand, excl. btw
     link: Meer over In-house →
@@ -179,7 +186,7 @@ faq:
     a: >-
       Ja, als niemand de tool vertelt wie je bent. Daarom schrijven we eerst je
       positionering, je toon en je beste voorbeelden uit. Bij In-house en een
-      Sprint leest Kjell daarna elk stuk na voor het online gaat.
+      Sprint lezen we daarna alles na voor het online gaat.
   # Goedgekeurd: het ChatGPT-antwoord.
   - q: Kunnen we dat niet zelf met ChatGPT?
     a: >-

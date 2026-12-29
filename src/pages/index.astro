@@ -126,10 +126,11 @@ const booking = (await getCopy('site')).booking_page;
   .method-head{display:grid;grid-template-columns:1fr 1.25fr;gap:24px 56px;align-items:start;margin-bottom:56px}
   .method-head p{font-size:1.08rem;line-height:1.65;color:rgba(255,255,255,.82)}
   .method-steps{list-style:none;margin:0;padding:0;border-bottom:1px solid #2b2b2b}
-  .method-steps li{display:grid;grid-template-columns:88px 190px 1fr 1.15fr;gap:32px;align-items:baseline;padding:28px 0;border-top:1px solid #2b2b2b}
-  .num{font-size:2.6rem;font-weight:500;line-height:1;letter-spacing:-.04em;color:var(--red-light);font-variant-numeric:tabular-nums}
+  /* Tops line up, not baselines: the number is much bigger than the text beside it. */
+  .method-steps li{display:grid;grid-template-columns:76px 176px 1fr 1.6fr;gap:32px;align-items:start;padding:30px 0;border-top:1px solid #2b2b2b}
+  .num{font-size:2.6rem;font-weight:500;line-height:.727;margin-top:6px;letter-spacing:-.04em;color:var(--red-light);font-variant-numeric:tabular-nums}
   .benefit{font-weight:600;line-height:1.5}
-  .how{font-size:.95rem;color:rgba(255,255,255,.72)}
+  .how{font-size:.95rem;line-height:1.6;color:rgba(255,255,255,.72);text-wrap:pretty}
 
   /* The third card carries more text, so it gets more width. */
   .types{grid-template-columns:1fr 1fr 1.45fr}
