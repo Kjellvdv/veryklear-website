@@ -82,7 +82,7 @@ const ids = en
   <section class="block" style="padding-top:0">
     <div class="wrap">
       <div class="s-head" id={ids.tiers} style="scroll-margin-top:32px"><h2 class="h-section">{c.tiers.title}</h2></div>
-      <div class="grid-3 even-3">
+      <div class={c.tiers.items.length === 3 ? 'grid-3 even-3' : 'grid-2'}>
         {c.tiers.items.map((t, i) => (
           <div class={`card tier ${i === 0 ? 'card-tint' : 'card-paper'}`}>
             <h3 class="tier-name">{t.name}</h3>
@@ -92,6 +92,17 @@ const ids = en
             <div class="card-foot"><a class="link-arrow" href={t.href}>{t.link}</a></div>
           </div>
         ))}
+      </div>
+      <div class="card card-paper tier-extra">
+        <div>
+          <h3 class="tier-name">{c.tiers.extra.name}</h3>
+          <p class="for-whom">{c.tiers.extra.for_whom}</p>
+        </div>
+        <p class="muted">{c.tiers.extra.body}</p>
+        <div>
+          <p class="price">{c.tiers.extra.status}</p>
+          <a class="link-arrow" href={c.tiers.extra.href}>{c.tiers.extra.link}</a>
+        </div>
       </div>
     </div>
   </section>
@@ -163,6 +174,11 @@ const ids = en
   /* Prices line up along the bottom, each with its link under it. */
   .tier .price{margin-top:auto;padding-top:22px;font-weight:700}
   .tier .card-foot{margin-top:0;padding-top:14px}
+  /* Studio, wide under the ways of working together: something extra, not one more of them. */
+  .tier-extra{display:grid;grid-template-columns:1fr 1.7fr auto;gap:20px 40px;align-items:start;margin-top:20px}
+  .tier-extra .for-whom{margin-top:10px;font-weight:600;line-height:1.45}
+  .tier-extra .price{font-weight:700;margin-bottom:12px}
+  @media (max-width:900px){.tier-extra{grid-template-columns:1fr;gap:14px}}
   /* Three cards of equal weight: straight from three columns to one, so there's
      never a 2 + 1 row with a hole in it. */
   @media (max-width:900px){

@@ -127,14 +127,28 @@ tiers:
     # No number of weeks (Kjell, 2026-12-29).
     body: >-
       We bellen eerst drie tot vijf van je klanten en werken met hun antwoorden
-      je positionering uit. Daarna leggen we voor twee soorten teksten een vast
-      stappenplan vast, maken we samen de eerste vier en leren we je team ermee
-      werken.
+      je positionering uit. Daarna schrijven we voor twee soorten teksten
+      een stappenplan uit, maken we samen de eerste vier en leren we je team
+      ermee werken.
     price: €8.000 vaste prijs, excl. btw
     link: Meer over Sprint →
     href: /sprint
-  # In test with one company, so no price and no "try it" (Kjell, 2026-12-29).
-  - name: Studio
+  # On the home page since 2026-12-29 (Kjell). Details and price: ai-marketing-workshop.yaml.
+  - name: Workshop
+    for_whom: Je wil zelf met AI aan de slag, en iemand die het samen met jou opzet.
+    body: >-
+      We komen een volledige dag naar je kantoor en zetten je verhaal, je
+      schrijfstijl en je huisstijl in de AI-tool die je al gebruikt. Daarna werken
+      we samen één taak uit die vaak terugkomt, zoals je nieuwsbrief. Boek je
+      binnen de drie maanden een Sprint, dan gaat de prijs van de workshop daarvan
+      af.
+    price: €1.400 voor een volledige dag, excl. btw
+    link: Meer over de workshop →
+    href: /ai-marketing-workshop
+  # The wide card under the others: something extra, not a fourth way of working together
+  # (Kjell, 2026-12-29). In test with one company, so no price and no "try it".
+  extra:
+    name: Studio
     for_whom: Je wil zelf schrijven vanuit een sterke basis.
     body: >-
       In Studio vul je in wie je klanten zijn en hoe je klinkt. Studio stelt
@@ -206,12 +220,13 @@ why:
       Daardoor weten we wat bij een bedrijf zoals het jouwe werkt, en wat je
       beter nog even laat.
   # The slogan "omzet, niet op likes" went after five of six panel readers didn't buy it.
-  - title: We werken naar meer omzet toe
+  # Not only revenue: the goal can also be hiring or a funding round (Kjell, 2026-12-29).
+  - title: We werken mee aan je bedrijfsdoelen
     body: >-
-      We vragen eerst waar je met je bedrijf naartoe wil. Daar stellen we een
-      strategie bij voor, voor je content of voor de manier waarop je je aanbod in
-      de markt zet. Pas daarna maken we iets, en we volgen samen met jou op wat het
-      oplevert.
+      Nieuwe klanten vinden vraagt andere marketing dan mensen aanwerven of een
+      kapitaalronde voorbereiden. Daarom vragen we eerst waar je met je bedrijf
+      naartoe wil, en stellen we daar een strategie bij voor. Pas daarna maken we
+      content, en die moet je dichter bij dat doel brengen.
 
 faq:
   title: Veelgestelde vragen
@@ -227,7 +242,8 @@ faq:
     a: >-
       Dat kan. Wat meestal ontbreekt, is niet de tool maar het verhaal waar die
       tool van vertrekt. Bij In-house en in een Sprint leggen wij dat verhaal
-      samen met jou vast. In Studio, dat we nog testen, doe je dat zelf.
+      samen met jou vast. Heb je het zelf al goed op papier, dan zetten we het in de
+      workshop op één dag in je eigen AI-tool.
   - q: We krijgen al ons werk via via. Hebben wij dat wel nodig?
     a: >-
       Via via is een van de beste manieren om klanten te krijgen, dus hou dat
@@ -267,5 +283,5 @@ cta:
   heading: Vertel ons waar je mee bezig bent
   body: >-
     In een losse babbel bekijken we wat er kan en of we bij elkaar passen. Je
-    houdt er sowieso een paar ideeën aan over, waar je zelf of met iemand anders
-    mee verder kan.
+    houdt er sowieso een paar ideeën aan over, waar je zelf, met ons of met
+    iemand anders mee verder kan.
