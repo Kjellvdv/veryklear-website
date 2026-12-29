@@ -1,9 +1,11 @@
 # Copy around an English case study (www.veryklear.com/en/case-studies/<case>).
-# Added 2026-12-16 (Kjell): the ZYGO case. Linked from the Dutch home page since 2026-12-29.
-# The case text itself lives in src/content/cases/<case>.md.
+# Added 2026-12-16 (Kjell): the ZYGO case. Dutch versions since 2026-12-29: copy/case-study.yaml.
+# The case text itself lives in src/content/cases/en/<case>.md.
 # Change the text after the colon, keep the indentation.
 
 label: Case study
+# For the browser title and the mail subject.
+page_name: '{client} case study'
 author_label: Written by
 author: Kjell Vandevyvere
 

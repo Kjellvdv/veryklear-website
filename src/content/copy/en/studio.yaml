@@ -1,0 +1,80 @@
+# English Studio page (www.veryklear.com/en/studio). Same offer and structure as studio.yaml,
+# written for an international B2B reader. In test, so no price, no date, and never how many
+# places there are (Kjell, 2026-12-29). Blog posts only for now. The client approves.
+
+meta:
+  title: Studio, write your own blog posts with AI | Very Klear Marketing Agency
+  description: Tell Studio once who your customers are and how you sound. It then suggests topics and drafts your blog posts, and you approve every one.
+
+# Which blocks the page shows, in this order (src/components/ServicePage.astro).
+sections: [when, steps, price, fit, faq]
+# The buttons open a mail to us with this subject instead of the booking page.
+mail_subject: Very Klear Studio
+
+hero:
+  label: Studio
+  title_html: Write your own blog posts, and never start from a blank page again.
+  lead: You tell Studio once who your customers are and how you sound. After that, it suggests topics and writes a first draft each time. You make the changes and decide what gets published.
+  button_primary: Email us for more info
+  button_secondary: See how it works
+  secondary: steps
+
+when:
+  title: Sound familiar?
+  items:
+  - You like writing, but you don't always know what to write about.
+  - You already use ChatGPT, and you still explain who you are every single time.
+  - You start a post full of energy, and three weeks later it still isn't finished.
+  - You want the last word on every text with your name on it.
+
+steps:
+  title: How does Studio work?
+  items:
+  - title: You tell it who you are
+    text: You fill in what you sell, who you sell it to and how you want to sound. You can add documents too, such as a deck or texts you're proud of. Studio sums up what it understood, and you correct what's wrong.
+  - title: You pick a topic
+    text: Studio suggests topics that match what your customers want to know. You keep the good ones, change what could be better and drop the rest.
+  - title: Studio writes a first draft
+    text: You get a short or a long blog post. For a long one, Studio looks things up as well, and you see which sources it used. If you want more say in it, it asks you a few questions along the way.
+  - title: You review and edit
+    text: You change the text yourself, or you leave a comment on a sentence and let Studio rework it. A post is only finished when you approve it. Then you put it on your own website.
+  - title: Studio learns from your feedback
+    text: Correct the same thing a few times, and Studio takes it into account in the next posts. You can see what it learned, and you can switch that off again.
+
+price:
+  label: Availability
+  amount: Still in testing
+  text: Not everyone can join yet, and there's no fixed price. Tell us what you'd like to write, and we'll work out together whether and when you can start.
+  button: Email us for more info
+
+fit:
+  yes_title: A good fit if
+  yes:
+  - you or someone on your team wants to do the writing
+  - you mainly need blog posts
+  - you know who your customers are and why they choose you
+  - you'll make time to review every post
+  no_title: Not a good fit if
+  no:
+  - you'd rather hand over the writing, because that's what In-house is for
+  - you still need to find out why customers choose you, because that's what a Sprint is for
+  - you need case studies or website pages, because Studio only writes blog posts for now
+
+faq:
+  title: Questions about Studio
+  items:
+  - q: How is it different from ChatGPT?
+    a: In ChatGPT, you steer every step yourself. Studio always starts from what you told it about your company, and then follows fixed steps, from the topic to the review. It also remembers what you corrected in earlier posts.
+  - q: Does anyone at Very Klear read along?
+    a: No, in Studio you review and approve everything yourself. If you'd rather have us check it, In-house or a Sprint is a better fit.
+  - q: Which languages does it work in?
+    a: English and Dutch, for both the tool and the posts.
+  - q: Does Studio publish the posts on my website?
+    a: No, you do that yourself. Once a post is finished, you take it out of Studio and put it on your own site.
+  - q: Can I use it already?
+    a: Not everyone can join yet, because we're still testing it. Send us an email about what your company does and what you'd like to write, and we'll see together what's possible.
+
+cta:
+  heading: Want to write it yourself?
+  body: Tell us what your company does and what you'd like to write about, and we'll let you know whether Studio is ready for that.
+  button: Email us for more info

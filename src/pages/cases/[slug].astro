@@ -1,0 +1,11 @@
+---
+// Dutch case studies. Layout: src/components/CaseStudy.astro. Text: src/content/cases/nl/<case>.md.
+import CaseStudy from '../../components/CaseStudy.astro';
+import { caseSlug, getCases } from '../../lib/cases.js';
+
+export async function getStaticPaths() {
+  return (await getCases('nl')).map((entry) => ({ params: { slug: caseSlug(entry) }, props: { entry } }));
+}
+---
+
+<CaseStudy entry={Astro.props.entry} />

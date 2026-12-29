@@ -27,11 +27,11 @@ const copy = defineCollection({
   schema: z.record(z.string(), z.any()),
 });
 
-/* Case studies, one Markdown file per case, images in a folder next to it.
-   Linked from the home page and /in-house. Never use a `slug:`
+/* Case studies, one Markdown file per case and per language (cases/nl, cases/en), with the
+   images in cases/<case>. Linked from both home pages. Never use a `slug:`
    key: the glob loader would turn it into the id. */
 const cases = defineCollection({
-  loader: glob({ pattern: '*.md', base: './src/content/cases' }),
+  loader: glob({ pattern: '{nl,en}/*.md', base: './src/content/cases' }),
   schema: z.object({
     title: z.string(),
     summary: z.string(),

@@ -1,0 +1,79 @@
+# English Sprint page (www.veryklear.com/en/sprint). Same offer and structure as sprint.yaml,
+# written for an international B2B reader. The workshop is only sold in Flanders, so it isn't
+# mentioned here. Length and customer calls: Kjell, 2026-12-29.
+
+meta:
+  title: A Sprint for your content marketing | Very Klear Marketing Agency
+  description: We call three to five of your customers, work out why they chose you, and teach your team to turn that into content. €8,000 fixed price, excl. VAT.
+
+# Which blocks the page shows, in this order (src/components/ServicePage.astro).
+sections: [when, steps, price, fit, faq]
+
+hero:
+  label: Sprint
+  title_html: Find out why customers choose you, and turn it into your own content.
+  lead: First we call a few of your customers and work out why they went with you. Then we teach your team to turn that into content, in the AI tool you already use.
+  button_primary: Book a strategy session
+  button_secondary: See how it works
+  secondary: steps
+
+when:
+  title: Sound familiar?
+  items:
+  - Someone on your team already makes content, even if it's between other jobs.
+  - Everyone in your company tells your story a little differently.
+  - You use ChatGPT or Copilot, but a competitor could have published the same text.
+  - You want to keep your marketing in your own hands.
+
+steps:
+  title: How does a Sprint work?
+  items:
+  - title: We call your customers
+    text: You choose three to five customers and tell them we'll be in touch. We ask how they found you, why they chose you and what they tell others about you. If you already have recordings of conversations like that, we start from those.
+  - title: We write down your story
+    text: Their answers show who your ideal customer is, what you promise them and what sets you apart from the competition. That's your positioning. You read along and correct it.
+  - title: We teach it to your AI tool
+    text: Your positioning, your voice and your best texts go into the tool your team already uses, such as ChatGPT, Claude or Copilot. That way, nobody has to explain who you are every time.
+  - title: We set up two workflows
+    text: A workflow is a fixed set of steps for a text you need often, such as a blog post or a case study. Your team uses both to write the first four texts with us, and we review them.
+  - title: Your team takes over
+    text: We train your team for half a day. If someone gets stuck afterwards, they can ask us anything for another month.
+
+price:
+  label: Fixed price
+  amount: €8,000 excl. VAT
+  text: That covers everything above, from the customer calls to the month of questions afterwards.
+  button: Book a strategy session
+
+fit:
+  yes_title: A good fit if
+  yes:
+  - someone can carry on with it afterwards, even if marketing isn't their only job
+  - you have customers we can call, or recordings of customer conversations
+  - you sell to other businesses
+  - you already work with AI, or want to start
+  no_title: Not a good fit if
+  no:
+  - you'd rather hand over the content completely, because that's what In-house is for
+  - you're looking for a new website, a brand identity or a CRM
+  - you only want social media posts
+
+faq:
+  title: Questions about a Sprint
+  items:
+  - q: How long does a Sprint take?
+    a: Usually one to two months from the moment we start. How long exactly depends on how quickly you give us feedback.
+  - q: Who calls our customers, and what do you say?
+    a: We always make the calls ourselves. We say that we're calling on your behalf and that we'd like to hear how they experience working with you. We don't sell them anything. You choose who we call, and they know about it beforehand.
+  - q: What do we need to do ourselves?
+    a: You choose the customers, you review the positioning, and your team writes the first texts with us. On top of that comes half a day of training.
+  - q: Couldn't our team work this out alone?
+    a: They could, but they'd start from zero. We've built systems like this at very different companies, so we know what works and which mistakes you can skip. Your team learns it from someone who works on it every day, and can carry on alone afterwards.
+  - q: Which AI tool do we need?
+    a: The one your team already uses, such as ChatGPT, Claude or Copilot, on a paid plan. If you don't have one yet, we'll help you choose.
+  - q: What if we'd still like help afterwards?
+    a: Then you can switch to In-house. We join your team for one to three days a week and build on what we made in the Sprint.
+
+cta:
+  heading: Is a Sprint right for you?
+  body: Let's find out in a casual chat. You'll leave with a few ideas either way, to try yourself or with someone else.

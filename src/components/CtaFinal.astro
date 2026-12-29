@@ -5,8 +5,8 @@
 // `href` overrides where the button goes (the booking page by default).
 import { getCopy } from '../lib/copy.js';
 
-const site = await getCopy('site');
-const { copy = {}, variant = 'grad', href } = Astro.props;
+const { copy = {}, variant = 'grad', href, lang = 'nl' } = Astro.props;
+const site = await getCopy(lang === 'en' ? 'en/site' : 'site');
 const heading = copy.heading ?? site.cta.heading;
 const body = copy.body ?? site.cta.body;
 const button = copy.button ?? site.cta.button;

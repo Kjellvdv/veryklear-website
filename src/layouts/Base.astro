@@ -7,8 +7,9 @@ import { ogPath } from '../og/pages.js';
 import { getCopy } from '../lib/copy.js';
 
 // lang: 'nl' for the site, 'en' for the few English pages before the relaunch.
+// alternates: { nl, en } paths, for a page that exists in both languages.
 // noindex: unlisted pages (src/unlisted.js), reachable by link only.
-const { title, description, path = '', lang = 'nl', noindex = false } = Astro.props;
+const { title, description, path = '', lang = 'nl', noindex = false, alternates } = Astro.props;
 
 // PREVIEW MODE. Off since 2026-10-06: the site is live (www.veryklear.com since 2026-10-14).
 // While true every page ships noindex and no canonical. See DEPLOY.md.
@@ -61,14 +62,16 @@ const org = {
       : noindex
         ? <meta name="robots" content="noindex" />
         : <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href} />}
+    {!noindex && alternates && Object.entries(alternates).map(([code, href]) => <link rel="alternate" hreflang={code} href={new URL(href, Astro.site).href} />)}
+    {!noindex && alternates && <link rel="alternate" hreflang="x-default" href={new URL(alternates.en, Astro.site).href} />}
     <script type="application/ld+json" set:html={JSON.stringify(org)} />
   </head>
   <body>
     <LogoSymbol />
-    <Nav path={path} />
+    <Nav path={path} lang={lang} alternates={alternates} />
     <main>
       <slot />
     </main>
-    <Footer />
+    <Footer lang={lang} />
   </body>
 </html>

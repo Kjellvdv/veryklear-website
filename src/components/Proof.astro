@@ -1,12 +1,13 @@
 ---
 // The red block about who is behind Very Klear, on /in-house and /ai-marketing-workshop.
-// Copy lives in src/content/copy/home.yaml (proof), so both pages change together.
+// Copy lives in home.yaml (proof), or en/home.yaml for lang="en", so those pages change together.
 import { getCopy } from '../lib/copy.js';
 
-const c = await getCopy('home');
+const { lang = 'nl' } = Astro.props;
+const c = await getCopy(lang === 'en' ? 'en/home' : 'home');
 ---
 
-<section class="block" style="padding-top:0">
+<section class="block block-follow">
   <div class="wrap">
     <div class="card card-grad cut statement">
       <div class="grain"></div>
@@ -22,7 +23,7 @@ const c = await getCopy('home');
         </div>
         <div class="fact clients">
           <strong>{c.proof.clients.label}</strong>
-          <ul>{c.proof.clients.items.map((x) => <li><b>{x.href ? <a href={x.href} hreflang="en">{x.name}</a> : x.name}</b><span>{x.what}</span></li>)}</ul>
+          <ul>{c.proof.clients.items.map((x) => <li><b>{x.href ? <a href={x.href}>{x.name}</a> : x.name}</b><span>{x.what}</span></li>)}</ul>
         </div>
       </div>
     </div>

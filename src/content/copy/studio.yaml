@@ -1,0 +1,84 @@
+# Studio page (www.veryklear.com/studio). Asked for by Kjell on 2026-12-29.
+# Facts: the Studio app itself (~/Projects/content-studio/CLAUDE.md). Blog articles only for now.
+# In test, so no price, no date, and never how many places there are (Kjell, 2026-12-29).
+# In Studio the client approves; we don't read along.
+# Change the text after the colon, keep the indentation. Fields ending in _html
+# may contain <br> (line break). No bold in titles.
+
+meta:
+  title: Studio, zelf blogartikels schrijven met AI | Very Klear Marketing Agency
+  description: Vertel Studio één keer wie je klanten zijn en hoe je klinkt. Daarna stelt het onderwerpen voor en schrijft het een eerste versie van je blogartikels. Jij keurt goed.
+
+# Which blocks the page shows, in this order (src/components/ServicePage.astro).
+sections: [when, steps, price, fit, faq]
+# The buttons open a mail to us with this subject instead of the booking page.
+mail_subject: Very Klear Studio
+
+hero:
+  label: Studio
+  title_html: Schrijf zelf je blogartikels, en begin nooit meer van een leeg blad.
+  lead: Je vertelt Studio één keer wie je klanten zijn en hoe je klinkt. Daarna stelt het onderwerpen voor en schrijft het telkens een eerste versie. Jij past aan en beslist wat er online gaat.
+  button_primary: Mail ons voor meer info
+  button_secondary: Bekijk hoe het werkt
+  secondary: steps
+
+when:
+  title: Herkenbaar?
+  items:
+  - Je schrijft graag zelf, maar je weet niet altijd waarover.
+  - Je gebruikt ChatGPT al voor je teksten, en toch leg je elke keer opnieuw uit wie je bent.
+  - Je begint vol goede moed aan een artikel, en drie weken later is het nog altijd niet af.
+  - Je wil het laatste woord over elke tekst met je naam eronder.
+
+steps:
+  title: Hoe werkt Studio?
+  items:
+  - title: Je vertelt wie je bent
+    text: Je vult in wat je verkoopt, aan wie, en hoe je wil klinken. Je kan er ook documenten bij zetten, zoals een presentatie of teksten waar je trots op bent. Studio vat samen wat het begrepen heeft, en jij verbetert wat niet klopt.
+  - title: Je kiest een onderwerp
+    text: Studio stelt onderwerpen voor die passen bij wat je klanten willen weten. Je houdt wat je goed vindt, past aan wat beter kan en schrapt de rest.
+  - title: Studio schrijft een eerste versie
+    text: Je krijgt een kort of een lang blogartikel. Voor een lang artikel zoekt Studio ook informatie op, en je ziet welke bronnen het gebruikt. Wil je meer sturen, dan stelt het je onderweg een paar vragen.
+  - title: Je leest na en past aan
+    text: Je verandert de tekst zelf, of je zet een opmerking bij een zin en laat Studio die aanpassen. Een tekst is pas klaar als jij hem goedkeurt. Daarna zet je hem op je eigen website.
+  - title: Studio leert van je feedback
+    text: Verbeter je een paar keer hetzelfde, dan houdt Studio daar bij de volgende teksten rekening mee. Je ziet wat het geleerd heeft, en je kan dat ook weer uitzetten.
+
+# Same red block as the price on /sprint. No amount while Studio is in test.
+price:
+  label: Beschikbaarheid
+  amount: Nog in test
+  text: Voorlopig kan niet iedereen erbij, en er is nog geen vaste prijs. Vertel ons wat je wil schrijven, dan bekijken we samen of en wanneer je kan starten.
+  button: Mail ons voor meer info
+
+fit:
+  yes_title: Past goed als
+  yes:
+  - jij of iemand in je team zelf wil schrijven
+  - je vooral blogartikels nodig hebt
+  - je goed weet wie je klanten zijn en waarom ze voor jou kiezen
+  - je tijd maakt om elke tekst na te lezen
+  no_title: Past niet als
+  no:
+  - je het schrijven liever uit handen geeft, want daarvoor is er In-house
+  - je eerst nog wil uitzoeken waarom klanten voor jou kiezen, want daarvoor is er de Sprint
+  - je klantverhalen of websitepagina's zoekt, want Studio schrijft voorlopig enkel blogartikels
+
+faq:
+  title: Vragen over Studio
+  items:
+  - q: Wat is het verschil met ChatGPT?
+    a: In ChatGPT stuur je zelf elke stap. Studio vertrekt altijd van wat je over je bedrijf invulde en loopt daarna vaste stappen af, van het onderwerp tot het nalezen. Daarbij onthoudt het ook wat je bij eerdere teksten verbeterde.
+  - q: Leest er iemand van Very Klear mee?
+    a: Nee, in Studio lees je zelf alles na en keur je zelf goed. Heb je liever dat wij nalezen, dan past In-house of een Sprint beter.
+  - q: In welke talen werkt het?
+    a: In het Nederlands en het Engels, zowel het programma als de teksten.
+  - q: Zet Studio de artikels ook op mijn website?
+    a: Nee, dat doe je zelf. Is een tekst klaar, dan haal je hem uit Studio en zet je hem op je eigen site.
+  - q: Kan ik het al gebruiken?
+    a: Voorlopig kan niet iedereen erbij, want we testen het nog. Stuur ons een mail met wat je bedrijf doet en wat je wil schrijven, dan bekijken we samen wat er kan.
+
+cta:
+  heading: Wil je zelf aan de slag?
+  body: Vertel ons wat je bedrijf doet en waarover je wil schrijven, dan laten we je weten of Studio daar al bij past.
+  button: Mail ons voor meer info

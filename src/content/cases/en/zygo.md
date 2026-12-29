@@ -24,7 +24,7 @@ Before the first press release, ZYGO needed one agreed way to say what it sells.
 
 ZYGO's in-house UI designer designed the new website, and I wrote the copy, planned the pages and built a good share of it with him in Webflow. It went live on 12 March, a day before the announcement.
 
-![The ZYGO homepage hero in September 2026](./zygo/zygo-homepage-hero-sep-2026.png)
+![The ZYGO homepage hero in September 2026](../zygo/zygo-homepage-hero-sep-2026.png)
 
 A week after the press release and [an article in De Tijd](https://www.tijd.be/ondernemen/technologie/west-vlaamse-robothonden-maken-zich-klaar-voor-beveiligingstaken/10652350.html) came a second press release, in which ZYGO and inMotion Robotic unveiled Protector together.
 

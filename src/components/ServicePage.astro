@@ -1,0 +1,206 @@
+---
+// Every page that sells something: /in-house, /sprint, /studio, /ai-marketing-workshop
+// and their English versions. Layout only. The copy file decides which blocks a page
+// shows and in what order, with its `sections:` list, so all service pages are built
+// from the same blocks (Kjell, 2026-12-29). A new service page is one copy file per
+// language plus a three-line page file. How to add one: CLAUDE.md, "Service pages".
+//
+// Props: name (copy file), lang ('nl' or 'en'), alternates ({ nl, en } paths, only for
+// a page that exists in both languages).
+import Base from '../layouts/Base.astro';
+import Hero from './Hero.astro';
+import Steps from './Steps.astro';
+import Faq from './Faq.astro';
+import CtaFinal from './CtaFinal.astro';
+import ArticleCard from './ArticleCard.astro';
+import Proof from './Proof.astro';
+import { getCopy } from '../lib/copy.js';
+import { getArticles } from '../lib/articles.js';
+
+const { name, lang = 'nl', alternates } = Astro.props;
+const dir = lang === 'en' ? 'en/' : '';
+const c = await getCopy(`${dir}${name}`);
+const site = await getCopy(`${dir}site`);
+const path = `/${dir}${name}`;
+
+// Anchors, in the page's language.
+const ids = lang === 'en'
+  ? { steps: 'how-it-works', price: 'price', compare: 'compare' }
+  : { steps: 'verloop', price: 'prijs', compare: 'vergelijking' };
+// A mail subject in the copy file turns the main buttons into a mail to us. Otherwise
+// they open the booking page.
+const email = (await getCopy('site')).footer.email;
+const action = c.mail_subject ? `mailto:${email}?subject=${encodeURIComponent(c.mail_subject)}` : site.booking_page;
+// hero.secondary: 'booking', or the section the second button jumps to.
+const second = c.hero.secondary === 'booking' ? site.booking_page : `#${ids[c.hero.secondary]}`;
+
+// The artikels named in the copy, in that order; a missing slug is skipped.
+const all = c.articles ? await getArticles() : [];
+const posts = (c.articles?.slugs ?? []).map((s) => all.find((p) => p.id === s)).filter(Boolean);
+
+// A page with a red price block closes on a light one, so red never comes twice in a row.
+const closing = c.sections.includes('price') ? 'paper' : 'grad';
+---
+
+<Base title={c.meta.title} description={c.meta.description} path={path} lang={lang} alternates={alternates}>
+  <Hero title={c.hero.title_html} lead={c.hero.lead} label={c.hero.label}>
+    <a class="btn btn-white" href={action}>{c.hero.button_primary}</a>
+    <a class="btn btn-ghost-white" href={second}>{c.hero.button_secondary}</a>
+  </Hero>
+
+  {c.sections.map((s, i) => {
+    const block = i === 0 ? 'block block-first' : 'block block-follow';
+
+    if (s === 'proof') return <Proof lang={lang} />;
+
+    if (s === 'when') return (
+      <section class={block}>
+        <div class="wrap">
+          <div class="s-head"><h2 class="h-section">{c.when.title}</h2></div>
+          <div class="grid-2 when">{c.when.items.map((w) => <div class="when-item">{w}</div>)}</div>
+        </div>
+      </section>
+    );
+
+    if (s === 'difference') return (
+      <section class={block}>
+        <div class="wrap">
+          <div class="s-head"><h2 class="h-section">{c.difference.title}</h2><p class="lead">{c.difference.lead}</p></div>
+        </div>
+      </section>
+    );
+
+    if (s === 'steps') return (
+      <section class={block} id={ids.steps}>
+        <div class="wrap">
+          <div class="s-head"><h2 class="h-section">{c.steps.title}</h2></div>
+          <Steps items={c.steps.items} />
+        </div>
+      </section>
+    );
+
+    if (s === 'price') return (
+      <section class={block} id={ids.price}>
+        <div class="wrap">
+          <div class="card card-grad cut cta-final">
+            <div class="grain"></div>
+            <div style="position:relative">
+              <span class="label">{c.price.label}</span>
+              <h2 style="margin-top:6px">{c.price.amount}</h2>
+              <p class="muted">{c.price.text}</p>
+            </div>
+            <div style="position:relative"><a class="btn btn-white" href={action}>{c.price.button}</a></div>
+          </div>
+        </div>
+      </section>
+    );
+
+    if (s === 'example') return (
+      <section class={block}>
+        <div class="wrap">
+          <div class="s-head"><h2 class="h-section">{c.example.title}</h2><p class="lead">{c.example.lead}</p></div>
+          <div class="grid-3">
+            {c.example.steps.map((e) => (
+              <div class="card card-paper"><h3 class="h-card">{e.title}</h3><p class="muted">{e.text}</p></div>
+            ))}
+          </div>
+          {c.example.quote && (
+            <figure class="example-quote">
+              <blockquote>“{c.example.quote}”</blockquote>
+              <figcaption class="muted">{c.example.quote_by}</figcaption>
+            </figure>
+          )}
+          <p class="example-links">{c.example.links.map((l) => <a class="link-arrow" href={l.href}>{l.text}</a>)}</p>
+        </div>
+      </section>
+    );
+
+    if (s === 'fit') return (
+      <section class={block}>
+        <div class="wrap">
+          <div class="grid-2 fit">
+            <div class="card card-paper yes"><h3 class="h-card">{c.fit.yes_title}</h3><ul>{c.fit.yes.map((l) => <li>{l}</li>)}</ul></div>
+            <div class="card card-tint no"><h3 class="h-card">{c.fit.no_title}</h3><ul>{c.fit.no.map((l) => <li>{l}</li>)}</ul></div>
+          </div>
+        </div>
+      </section>
+    );
+
+    if (s === 'included') return (
+      <section class={block}>
+        <div class="wrap">
+          <div class="s-head"><h2 class="h-section">{c.included.title}</h2>{c.included.lead && <p class="lead">{c.included.lead}</p>}</div>
+          {/* Six cards sit three by three, four sit two by two: never a row with a hole in it. */}
+          <div class={c.included.items.length % 3 === 0 ? 'grid-3' : 'grid-2'}>
+            {c.included.items.map((e) => (
+              <div class="card card-paper"><h3 class="h-card">{e.title}</h3><p class="muted">{e.text}</p></div>
+            ))}
+          </div>
+        </div>
+      </section>
+    );
+
+    if (s === 'transformation') return (
+      <section class={block}>
+        <div class="wrap">
+          <div class="s-head"><h2 class="h-section">{c.transformation.title}</h2><p class="lead">{c.transformation.lead}</p></div>
+          <div class="before-after">
+            <div class="card card-paper ba-before"><span class="label">{c.transformation.before_title}</span><ul>{c.transformation.before.map((l) => <li>{l}</li>)}</ul></div>
+            <div class="card card-tint ba-after"><span class="label">{c.transformation.after_title}</span><ul>{c.transformation.after.map((l) => <li>{l}</li>)}</ul></div>
+          </div>
+        </div>
+      </section>
+    );
+
+    if (s === 'mid_cta') return (
+      <section class={block}>
+        <div class="wrap">
+          <div class="card card-paper mid-cta">
+            <div><h3 class="h-card">{c.mid_cta.title}</h3><p class="muted">{c.mid_cta.text}</p></div>
+            <a class="btn btn-red" href={action}>{c.mid_cta.button}</a>
+          </div>
+        </div>
+      </section>
+    );
+
+    if (s === 'compare') return (
+      <section class={block} id={ids.compare}>
+        <div class="wrap">
+          <div class="s-head"><h2 class="h-section">{c.compare.title}</h2></div>
+          <div class="compare">
+            {c.compare.columns.map((col) => (
+              <div class="card card-paper">
+                <h3 class="h-card">{col.title}</h3>
+                <dl>{col.rows.map((r) => <><dt>{r.label}</dt><dd>{r.value}</dd></>)}</dl>
+                {col.href && <div class="card-foot"><a class="link-arrow" href={col.href}>{col.link}</a></div>}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    );
+
+    if (s === 'articles') return posts.length > 0 && (
+      <section class={block}>
+        <div class="wrap">
+          <div class="s-head"><h2 class="h-section">{c.articles.title}</h2></div>
+          <div class="grid-3">{posts.map((post, n) => <ArticleCard post={post} index={n} />)}</div>
+        </div>
+      </section>
+    );
+
+    if (s === 'faq') return (
+      <section class={block}>
+        <div class="wrap faq-layout">
+          <div class="s-head" style="margin-bottom:0"><h2 class="h-section">{c.faq.title}</h2></div>
+          <Faq items={c.faq.items} />
+        </div>
+      </section>
+    );
+
+    // A typo in `sections:` should stop the build, not drop a block without a word.
+    throw new Error(`Unknown section "${s}" in src/content/copy/${dir}${name}.yaml`);
+  })}
+
+  <CtaFinal copy={c.cta} variant={closing} href={action} lang={lang} />
+</Base>

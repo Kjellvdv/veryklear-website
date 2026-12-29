@@ -1,0 +1,92 @@
+---
+// A case study in either language: /cases/<case> in Dutch, /en/case-studies/<case> in
+// English (Kjell: English 2026-12-16, Dutch 2026-12-29). Case text:
+// src/content/cases/<lang>/<case>.md. Copy around it: case-study.yaml and en/case-study.yaml.
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import CtaFinal from './CtaFinal.astro';
+import { getCopy } from '../lib/copy.js';
+import { casePath, caseSlug, getCases } from '../lib/cases.js';
+import { isUnlisted } from '../unlisted.js';
+
+const { entry } = Astro.props;
+const { lang } = entry.data;
+const { Content } = await render(entry);
+const c = await getCopy(lang === 'en' ? 'en/case-study' : 'case-study');
+const site = await getCopy('site');
+const path = casePath(entry);
+// The same case in the other language, when there is one.
+const twin = (await getCases()).find((o) => o.data.lang !== lang && caseSlug(o) === caseSlug(entry));
+const alternates = twin && { [lang]: path, [twin.data.lang]: casePath(twin) };
+const name = c.page_name.replace('{client}', entry.data.client);
+const mail = `mailto:${site.footer.email}?subject=${encodeURIComponent(name)}`;
+// A long number like "1–2 hours → 15 min" may only break after its arrow, never
+// between a figure and its unit.
+const unbroken = (value) => value.replaceAll(' ', '\u00a0').replaceAll('→\u00a0', '→ ');
+---
+
+<Base
+  title={`${name} | Very Klear Marketing Agency`}
+  description={entry.data.summary}
+  path={path}
+  lang={lang}
+  alternates={alternates}
+  noindex={isUnlisted(path)}
+>
+  <section class="hero hero-page">
+    <div class="grain"></div>
+    <div class="wrap">
+      <div class="article-hero">
+        <span class="label" style="color:#fff;display:block">{c.label}</span>
+        <h1 class="h-page" style="margin-top:8px">{entry.data.title}</h1>
+        <p class="lead" style="margin-top:18px;color:rgba(255,255,255,.9)">{entry.data.summary}</p>
+      </div>
+    </div>
+  </section>
+
+  {entry.data.numbers.length > 0 && (
+    <section class="block block-first">
+      <div class="wrap">
+        <div class="grid-3 case-numbers">
+          {entry.data.numbers.map((n) => (
+            <div class="card card-paper">
+              <p class="case-number">{unbroken(n.value)}</p>
+              <p class="muted" style="margin-top:8px">{n.label}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class={entry.data.numbers.length > 0 ? 'block' : 'block block-first'} style={entry.data.numbers.length > 0 ? 'padding-top:0' : undefined}>
+    <div class="wrap article-layout">
+      <article class="article-body article-main case-body">
+        <Content />
+      </article>
+      <aside class="toc">
+        <div class="card card-paper" style="padding:26px">
+          <div class="byline">
+            <img src="/kjell-avatar.jpg" alt="" width="56" height="56" />
+            <div>
+              <span class="label">{c.author_label}</span>
+              <p style="margin-top:4px;font-weight:700">{c.author}</p>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <CtaFinal copy={c.cta} variant="paper" href={mail} lang={lang} />
+</Base>
+
+<style>
+  /* Sized so "1–2 hours → 15 min" stays on one line in a desktop tile. */
+  .case-number{font-size:1.75rem;font-weight:800;line-height:1.1}
+  /* Three tiles never sit two and one: straight from three columns to one. */
+  @media (max-width:900px){.case-numbers{grid-template-columns:1fr}}
+  /* Longer texts: more air above a heading, none above the one that opens the card. */
+  .case-body :global(> h2){margin-top:52px}
+  .case-body :global(> h2:first-child){margin-top:0}
+</style>

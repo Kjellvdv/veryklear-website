@@ -2,14 +2,18 @@
 // Dark bar above the gradient hero (Kjell, 2026-10-01: "menu can stay dark").
 import { getCopy } from '../lib/copy.js';
 
-const site = await getCopy('site');
-const { path = '' } = Astro.props;
+const { path = '', lang = 'nl', alternates } = Astro.props;
+const en = lang === 'en';
+const site = await getCopy(en ? 'en/site' : 'site');
+// Opens the same page in the other language, or the home page when there isn't one.
+const other = en ? { href: alternates?.nl ?? '/', label: 'NL', lang: 'nl', title: 'Nederlands' } : { href: alternates?.en ?? '/en', label: 'EN', lang: 'en', title: 'English' };
 
 // The Diensten dropdown went with the three services (Kjell, 2026-12-23). A link can
 // still take a `sub` list, which opens as a dropdown.
-const links = [
+const links = en ? site.nav.links : [
   { href: '/#aanpak', label: 'Aanpak' },
   { href: '/in-house', label: 'In-house' },
+  { href: '/#cases', label: 'Cases' },
   { href: '/artikels', label: 'Artikels' },
   { href: '/contact', label: 'Contact' },
 ];
@@ -18,8 +22,8 @@ const isActive = (href) => (href === '/' ? path === '' || path === '/' : path ==
 
 <header class="nav" id="nav">
   <div class="wrap nav-row">
-    <a href="/" aria-label="Very Klear, naar de startpagina"><svg class="logo" viewBox="0 0 960 163" aria-hidden="true"><use href="#vk-lockup" /></svg></a>
-    <nav class="nav-links" aria-label="Hoofdmenu">
+    <a href={en ? '/en' : '/'} aria-label={en ? site.nav.home_label : 'Very Klear, naar de startpagina'}><svg class="logo" viewBox="0 0 960 163" aria-hidden="true"><use href="#vk-lockup" /></svg></a>
+    <nav class="nav-links" aria-label={en ? site.nav.menu_label : 'Hoofdmenu'}>
       {links.map((l) => l.sub ? (
         <div class="nav-drop">
           <a href={l.href} class={isActive(l.href) || l.sub.some((s) => isActive(s.href)) ? 'is-active' : undefined} aria-current={isActive(l.href) ? 'page' : undefined} aria-haspopup="true">{l.label}<span class="nav-caret" aria-hidden="true"></span></a>
@@ -31,8 +35,11 @@ const isActive = (href) => (href === '/' ? path === '' || path === '/' : path ==
         <a href={l.href} class={isActive(l.href) ? 'is-active' : undefined} aria-current={isActive(l.href) ? 'page' : undefined}>{l.label}</a>
       ))}
     </nav>
-    <a class="nav-cta" href={site.booking_page}>{site.nav.cta}</a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">{site.nav.menu_button}</button>
+    <div class="nav-end">
+      <a class="nav-lang" href={other.href} hreflang={other.lang} lang={other.lang} aria-label={other.title}>{other.label}</a>
+      <a class="nav-cta" href={site.booking_page}>{site.nav.cta}</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">{site.nav.menu_button}</button>
+    </div>
   </div>
 </header>
 

@@ -10,12 +10,16 @@ meta:
   title: Sprint voor je contentmarketing | Very Klear Marketing Agency
   description: We bellen drie tot vijf van je klanten, werken uit waarom ze voor jou kozen, en leren je team daar zelf content mee te maken. €8.000 vaste prijs, excl. btw.
 
+# Which blocks the page shows, in this order (src/components/ServicePage.astro).
+sections: [when, steps, price, fit, faq]
+
 hero:
   label: Sprint
   title_html: Weet waarom klanten voor jou kiezen, en maak daar zelf content van.
   lead: We bellen eerst een paar van je klanten en werken uit waarom ze met jou in zee gaan. Daarna leren we je team om daar zelf content van te maken, met de AI-tool die jullie al gebruiken.
   button_primary: Plan een strategiesessie
   button_secondary: Bekijk hoe het verloopt
+  secondary: steps
 
 when:
   title: Herkenbaar?

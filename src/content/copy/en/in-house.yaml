@@ -1,0 +1,187 @@
+# English In-house page (www.veryklear.com/en/in-house). Written for an international
+# B2B reader from the same offer as in-house.yaml, not translated from it.
+# Shorter on purpose: no before/after block and no second call to action halfway.
+# In line with the Dutch page since 2026-12-29 (Kjell): "we" instead of his name outside the
+# red block, expertise instead of "no need for a full-timer", marketing operations.
+# Term and prices from Kjell, 2026-12-23. Willow facts come from the approved case study.
+
+meta:
+  title: Fractional head of marketing | Very Klear Marketing Agency
+  description: Hand your marketing to a fractional head of marketing for one to three days a week. We start from your positioning and publish content that sounds like your company.
+
+# Which blocks the page shows, in this order (src/components/ServicePage.astro).
+sections: [when, steps, proof, example, fit, included, compare, faq]
+
+hero:
+  label: In-house
+  title_html: Hand your marketing to a fractional head of marketing.
+  lead: >-
+    We join your team for one to three days a week and take over the marketing
+    you do yourself today. We decide with you what's worth doing, and then we
+    also do the work.
+  button_primary: Book a strategy session
+  button_secondary: Compare with a Sprint
+  secondary: compare
+
+when:
+  title: Sound familiar?
+  items:
+  - You do the marketing yourself, in between your customers and your admin.
+  - You have a small marketing team, but nobody senior to set the direction.
+  - You're looking for a marketer with experience you don't have in the company today.
+  - You've tried AI tools and freelancers, and you still end up rewriting everything.
+
+steps:
+  title: How we work together
+  items:
+  - title: Find the story
+    text: We talk to a few of your customers and work out who you're for and why they choose you.
+  - title: Write it down
+    text: Your positioning, your voice and good examples go into files that your team and your AI tools can work from.
+  - title: Get to work
+    text: We start with what you need most, whether that's new content, a sharper website or material for your sales team.
+  - title: Adjust as we learn
+    text: We look at what your buyers and your sales team respond to, and we do more of that.
+
+# ZYGO rather than Willow: the red block above already covers Willow, and three out of
+# three test readers found Willow repeated. Every fact comes from the approved case study.
+example:
+  title: What ten months at ZYGO looked like
+  lead: ZYGO makes software for autonomous security robots. When Kjell joined as its freelance marketing lead in February 2026, nobody was doing marketing yet.
+  steps:
+  - title: The launch came first
+    text: Kjell settled with the founders how to describe the company. The new website went live a day before they announced their seed round.
+  - title: Then a steady rhythm
+    text: He kept adding pages to the website, planned the LinkedIn content for the company and both founders, and set up a CRM and a quarterly report.
+  - title: Now the team runs it
+    text: ZYGO kept the templates, the AI instructions and an onboarding guide, and its own team now does the marketing with them.
+  quote: He knows what works in 2026 and set us up with the right tooling, so we can keep building our communication and branding ourselves.
+  quote_by: Arne Depuydt, co-founder and CTO of ZYGO
+  links:
+  - text: Read the ZYGO case study →
+    href: /en/case-studies/zygo
+
+fit:
+  yes_title: A good fit if
+  yes:
+  - you want to grow and you have a budget for it
+  - you sell something that takes some explaining
+  - you'd rather have an experienced marketer one day a week than a beginner every day
+  - you want to use AI well in your marketing, without working it all out yourself
+  - you can free up some time in the first weeks to tell us about your customers
+  no_title: Not a good fit if
+  no:
+  - you only need social media posts
+  - you want to keep writing everything yourself
+  - you already know exactly what you want and only need someone to carry it out
+  - you don't have customers yet
+
+# Kjell, 2026-12-23: always a product marketing and content marketing approach, and the
+# client decides where the focus goes.
+included:
+  title: You decide where we focus
+  lead: >-
+    Product marketing and content marketing are always the basis, so everything
+    starts from who your customers are and why they choose you. What we work on
+    then depends on what you need most, and that can change along the way.
+  items:
+  - title: More content
+    text: Articles, case studies and reports that sound like your company. We read everything, and you choose whether you want to approve it too.
+  - title: A sharper website
+    text: Pages that explain what you do more clearly, and answer the questions your buyers ask.
+  - title: Sales enablement
+    text: Decks, comparisons and answers to common objections that your sales team can use with prospects.
+  - title: Marketing operations
+    text: We choose the tools you need and set them up, such as a CRM to keep track of your customers and prospects. Once that's in place, we can also help you with outreach and ads.
+  - title: Systems that keep running
+    text: We set up your automation and your reporting so that they also work on the days we're not there.
+  - title: Working with your team
+    text: With AI around, marketing is less of an island than ever. So we work closely with your team, and help them use the same tools.
+
+compare:
+  id: compare
+  title: In-house or a Sprint?
+  columns:
+  - title: In-house
+    rows:
+    - label: What you get
+      value: A head of marketing who runs the system for you, one to three days a week
+    - label: How long
+      value: At least three months, then one month's notice
+    - label: Best if
+      value: You want to hand over the work
+    - label: Price
+      value: From €3,000 a month, excl. VAT
+    - label: Afterwards
+      value: We continue together, or your team takes over
+  - title: Sprint
+    rows:
+    - label: What you get
+      value: Your positioning, worked out with your customers, and a system your team runs
+    - label: How long
+      value: Usually one to two months, depending on your feedback
+    - label: Best if
+      value: You have people who can run it afterwards
+    - label: Price
+      value: €8,000 fixed, excl. VAT
+    - label: Afterwards
+      value: Your team carries on, with a month of questions included
+    link: More about Sprint →
+    href: /en/sprint
+
+faq:
+  title: Questions about In-house
+  items:
+  - q: What does a fractional head of marketing do?
+    a: >-
+      Set the direction, choose what matters and make sure it gets done. We do that
+      one to three days a week as part of your team, and we bring along what we see
+      working at other companies. The hands-on work is included too, so you don't
+      need to hire someone else to carry out the plan.
+  - q: Why not just hire a marketer ourselves?
+    a: >-
+      Because with us, you get someone who sees what works and what doesn't at
+      several companies. Someone who spends years in the same job mostly sees their
+      own company, and often has little time to keep learning next to the daily
+      work. We work with AI every day and keep trying new things, and when something
+      works well somewhere, we bring it to you too. That's how you get a top-level
+      marketer on your team, for one to three days a week.
+  - q: Who will we work with?
+    a: >-
+      With Kjell, from the first call. He leads the work and checks what goes out.
+      If you need a specialist, for design or photography for instance, we can
+      bring in one of our partners. And if you already have a designer or a junior
+      marketer, they get someone senior to ask for advice.
+  - q: Our field is technical or regulated. How do you get the facts right?
+    a: >-
+      We work from your own documents and from interviews with your experts, and we
+      don't publish a claim we can't trace back to a source. For sensitive
+      topics, we recommend that someone on your side approves the text too.
+  - q: How many days do we need?
+    a: >-
+      Between one and three days a week, depending on what you need. We work that
+      out together in the strategy session.
+  - q: How much of our own time does it take?
+    a: >-
+      About half an hour a week, once the first few weeks are behind us. If you like
+      to read everything yourself before it's published, it'll be a bit more.
+  - q: What happens after three months?
+    a: >-
+      We decide together whether to continue. If we do, you can stop at any time
+      with one month's notice.
+  - q: Do you work on site?
+    a: >-
+      We're based in Ypres, Belgium, and we mostly work over video calls. If you're
+      nearby, we're happy to come to your office.
+  - q: What happens to our customer data?
+    a: >-
+      You decide what goes into the AI tools. Marketing rarely needs confidential
+      data, and when we do use customer data, we can anonymise it first.
+  - q: What does it cost?
+    a: >-
+      From €3,000 a month, excl. VAT, for one day a week. For two or three days, we
+      agree a fixed monthly price after the strategy session.
+
+cta:
+  heading: Find out if we're a good match
+  body: Let's find out in a casual chat. You'll leave with a few ideas either way, to try yourself or with someone else.

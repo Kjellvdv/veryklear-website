@@ -2,7 +2,10 @@
 // White footer, no black surfaces. Copy lives in src/content/copy/site.yaml.
 import { getCopy } from '../lib/copy.js';
 
+const { lang = 'nl' } = Astro.props;
 const { footer: f } = await getCopy('site');
+// English pages: own text and links, same contact and legal details.
+const en = lang === 'en' ? (await getCopy('en/site')).footer : null;
 const year = new Date().getFullYear();
 ---
 
@@ -11,12 +14,17 @@ const year = new Date().getFullYear();
     <div class="f-top">
       <div>
         <svg class="logo" viewBox="0 0 960 163" role="img" aria-label="Very Klear"><use href="#vk-lockup" /></svg>
-        <p>{f.about}</p>
+        <p>{en ? en.about : f.about}</p>
       </div>
+      {en ? en.columns.map((col) => (
+        <div class="f-col"><h4>{col.title}</h4><ul>
+          {col.links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+        </ul></div>
+      )) : <>
       <div class="f-col"><h4>{f.col_services}</h4><ul>
         <li><a href="/in-house">In-house</a></li>
         <li><a href="/sprint">Sprint</a></li>
-        <li><a href="/#samenwerken">Studio</a></li>
+        <li><a href="/studio">Studio</a></li>
         <li><a href="/ai-marketing-workshop">AI-marketingworkshop</a></li>
       </ul></div>
       <div class="f-col"><h4>{f.col_company}</h4><ul>
@@ -26,12 +34,13 @@ const year = new Date().getFullYear();
         <li><a href="/artikels">Artikels</a></li>
         <li><a href="/contact">Contact</a></li>
       </ul></div>
-      <div class="f-col"><h4>{f.col_contact}</h4><ul>
+      </>}
+      <div class="f-col"><h4>{en ? en.contact : f.col_contact}</h4><ul>
         <li><a href={`mailto:${f.email}`}>{f.email}</a></li>
         {f.phone && <li><a href={`tel:${f.phone.replace(/[^+\d]/g, '')}`}>{f.phone}</a></li>}
         <li>{f.address}</li>
       </ul></div>
     </div>
-    <div class="f-bottom"><span>&copy; {year} {f.copyright}</span><span><a href="/privacy">{f.privacy}</a> &middot; BTW {f.vat_number}</span></div>
+    <div class="f-bottom"><span>&copy; {year} {f.copyright}</span><span><a href="/privacy">{en ? en.privacy : f.privacy}</a> &middot; {en ? en.vat_label : 'BTW'} {f.vat_number}</span></div>
   </div>
 </footer>

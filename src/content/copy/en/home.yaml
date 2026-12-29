@@ -1,0 +1,239 @@
+# English home page copy (www.veryklear.com/en). Same structure as home.yaml, written for an
+# international B2B reader. Brought in line with the Dutch page on 2026-12-29 (Kjell's round
+# of changes that day): "we" instead of his name, Sprint without timing, Studio in test
+# without a price, new reasons and FAQ answers.
+# "We read everything" holds for In-house and Sprint. In Studio the client approves.
+
+meta:
+  title: B2B content marketing | Very Klear Marketing Agency
+  description: We take content marketing off the hands of ambitious B2B companies. Content that sounds like your company, every week, starting from your positioning.
+
+hero:
+  label: Content marketing agency
+  title_html: Grow with content that sounds like your company.
+  lead: >-
+    We take over the content marketing of ambitious B2B companies. We start from
+    your positioning, AI writes a first draft, and we read everything before it's
+    published.
+  button_primary: Book a strategy session
+  button_secondary: See how we work
+
+audience:
+  title: Your marketing grows with your company
+  body: >-
+    For ambitious companies that sell to other businesses: a software company, a
+    consultancy, a recruitment or IT services firm, a manufacturer, or a start-up
+    with a product that takes some explaining. You still do the marketing
+    yourself, and you're looking for someone with more experience to take it over
+    and help it grow with your company.
+  now:
+    title: Today
+    body: You do the marketing in between everything else.
+  later:
+    title: With us
+    body: Something new is online every week, and your time goes to your customers and your growth.
+
+method:
+  title: Publish more and stay in control
+  body: >-
+    We start with product marketing: who your customers are, why they choose you
+    and how you tell that story. On top of that, we build a system in which AI
+    writes the first drafts from that story. That's called content engineering.
+    You don't have to write everything yourself, and still nothing gets published
+    that nobody has read.
+  steps:
+  - title: Positioning
+    benefit: You know why customers choose you and not a competitor.
+    body: >-
+      We call a few of your best customers and ask why they work with you. That
+      gives you a clear picture of your ideal customer, of what you promise them
+      and of what sets you apart from the competition.
+  - title: Context
+    benefit: Everyone on your team tells the same story, and so does AI.
+    body: >-
+      We put what your customers say on paper, together with how you sound and a
+      few of your best texts as examples. Your team can fall back on it when they
+      write something, and you can give it to ChatGPT or Copilot too.
+  - title: Writing
+    benefit: The first draft is already about your company, and not about just any company.
+    body: >-
+      Ask ChatGPT for a text out of the blue, and you get something that could fit
+      any company. That's why we first give it what we put on paper about yours.
+      Only then does AI write a first draft of your blog post, your case study or
+      your presentation.
+  - title: Review
+    benefit: You know that every text fits your company.
+    body: >-
+      We read every text and hold it against your positioning and your voice, so
+      we're sure that everything in it matches.
+  - title: Getting found
+    # No promise about results in Google or in AI answers.
+    benefit: Buyers who search on Google or ask ChatGPT find a clear answer on your site.
+    body: >-
+      People search with a question, such as what something costs, how it works or
+      who can supply it. We write pages that answer those questions, with the same
+      information about your company everywhere. That helps Google and AI tools
+      understand who you are and what you do.
+
+content_types:
+  title: Content is anything you can send a customer
+  body: >-
+    A blog post is only one part of it, because your case studies and your
+    presentations can tell the same story.
+  items:
+  - title: Getting found
+    body: Blog posts, guides and website pages that answer what your customers want to know.
+  - title: Building trust
+    body: Case studies, reports and insights that show what you can do.
+  - title: Helping your sales team
+    body: >-
+      Decks, comparisons and answers to the doubts that come up in a sales
+      conversation. Sales enablement can be made for one specific prospect or for
+      many at once.
+
+tiers:
+  title: Choose how much you hand over
+  items:
+  - name: In-house
+    for_whom: You want to hand your marketing to someone with more experience.
+    body: >-
+      We work as part of your team for one to three days a week, online or at
+      your office. We get access to your tools and subscriptions, and make content
+      with everything you already have. Your website and your search visibility are
+      included too. The minimum is three months, and after that you can stop with
+      one month's notice.
+    price: From €3,000 a month, excl. VAT
+    link: More about In-house →
+    href: /en/in-house
+  - name: Sprint
+    for_whom: You want to know why customers choose you, and build on that with your own team.
+    body: >-
+      First we call three to five of your customers and work out your positioning
+      from their answers. Then we set up two workflows, write the first four texts
+      together and teach your team to work with them.
+    price: €8,000 fixed price, excl. VAT
+    link: More about Sprint →
+    href: /en/sprint
+  - name: Studio
+    for_whom: You want to write yourself, with a strong starting point.
+    body: >-
+      In Studio, you fill in who your customers are and how you sound. It suggests
+      topics and drafts your blog posts. You edit and approve them, and Studio
+      learns from your feedback. We're still testing it, so not everyone can join
+      yet.
+    status: Still in testing
+    link: More about Studio →
+    href: /en/studio
+
+# Used by src/components/Proof.astro on /en/in-house, not on this page.
+proof:
+  title: Who's behind Very Klear?
+  intro: >-
+    Kjell Vandevyvere founded Very Klear and is the person you'll talk to. He's a
+    B2B marketer and has been freelancing since 2019.
+  body: >-
+    In that time, he built a start-up's marketing from scratch, and he also worked
+    on the marketing of established software companies.
+  person: Kjell Vandevyvere
+  role: Founder of Very Klear
+  clients:
+    label: Experience at, among others
+    items:
+    - name: Willow
+      what: software for social media
+      href: /en/case-studies/willow
+    - name: ZYGO
+      what: software for robots
+      href: /en/case-studies/zygo
+    - name: SOFICO
+      what: software for leasing
+
+cases:
+  title: What it looks like in practice
+  link: Read the case study →
+  items:
+  - client: Willow
+    body: >-
+      How a software company publishes new pages every week in two languages, and
+      which checks every page goes through first.
+    href: /en/case-studies/willow
+  - client: ZYGO
+    body: >-
+      How a robotics software start-up began without any marketing, and ten months
+      later had a foundation its own team could build on.
+    href: /en/case-studies/zygo
+
+why:
+  title: Why Very Klear
+  items:
+  - title: We listen to your customers first
+    body: >-
+      They tell us why they chose you, and everything starts from there. That's how
+      your content sounds like your company, even though AI helps with the writing.
+  - title: We know AI from the inside
+    body: >-
+      We've built systems with AI inside very different companies, from a start-up
+      with a small budget to an established company with a full team. So we know
+      what works at a company like yours, and what you're better off leaving for now.
+  - title: We aim for revenue, not likes
+    body: >-
+      We start from where you want to take your company. From there, we suggest a
+      strategy for your content or for how you bring your product to market. Only
+      then do we make something, and we check whether it brings in customers too.
+
+faq:
+  title: Frequently asked questions
+  button: Ask your own question
+  items:
+  - q: Doesn't all AI content sound the same?
+    a: >-
+      It does when nobody tells the tool who you are. That's why we write down your
+      positioning, your voice and your best examples first. With In-house and a
+      Sprint, we also read everything before it's published.
+  - q: Couldn't we do this ourselves with ChatGPT?
+    a: >-
+      You could. What's usually missing isn't the tool but the story it should
+      start from. With In-house and in a Sprint, we work that story out with you.
+      In Studio, which we're still testing, you do that yourself.
+  - q: All our work comes through referrals. Do we need this?
+    a: >-
+      Referrals are one of the best ways to win customers, so keep them coming. But
+      will they be enough if you want to grow? And someone who gets your name from a
+      friend usually looks you up first. It helps when they see right away what you
+      do and why customers choose you.
+  - q: We've worked with an agency before, and not much came of it.
+    a: >-
+      That usually happens when the work starts from a channel, or from as many
+      posts as possible, without looking at the whole. That's why we start from
+      where you want to take your company, and only then choose what to make.
+  - q: Wouldn't we be better off hiring a marketer?
+    a: >-
+      A marketer of your own mostly gets to know your company. We work for several
+      companies, so we see sooner what works, and we follow closely what AI can do.
+      With In-house, you bring that experience in for one to three days a week. And
+      if you already have a marketer, we simply work together.
+  - q: We don't really have time to start on this.
+    a: >-
+      That's why you choose how much you do. In a Sprint, your team joins in, so it
+      can carry on alone afterwards. With In-house, we take over the work, and after
+      the first few weeks we need about half an hour of your time a week. If you
+      like to read everything yourself, it'll be a bit more.
+  - q: Our product is technical. Can you write about it?
+    a: >-
+      Yes, and we start by asking a lot of questions. We talk to your customers and
+      to the people who build the product. If you want, you can also approve every
+      text before it's published.
+  - q: Do we need to be in Belgium?
+    a: No. We work over video calls in English or Dutch, and we're used to working with teams remotely.
+  - q: Do you do social media too?
+    a: We work with partners for that.
+  - q: What does the strategy session cost?
+    a: >-
+      Nothing, because that first session is free. We get to know each other and
+      look at where your marketing stands and what's possible.
+
+cta:
+  heading: Tell us what you're working on
+  body: >-
+    In a casual chat, we'll look at what's possible and whether we're a good match.
+    You'll leave with a few ideas either way, to try yourself or with someone else.

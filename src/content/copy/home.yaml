@@ -106,9 +106,8 @@ content_types:
       verkoopgesprek kan gebruiken. Sales enablement kan zowel voor één
       specifieke prospect als voor meerdere ingezet worden.
 
-# In-house leads: it takes the work off the owner's hands. Studio has no button
-# on purpose: it's a trial with almost no room, so never mention the number of
-# places. Prices from Kjell, 2026-12-23.
+# In-house leads: it takes the work off the owner's hands. Studio is a trial with almost
+# no room, so never mention the number of places. Prices from Kjell, 2026-12-23.
 tiers:
   title: Kies zelf hoeveel je uit handen geeft
   items:
@@ -142,8 +141,8 @@ tiers:
       past aan en keurt goed, en Studio leert van je feedback. We testen het nog,
       dus voorlopig kan niet iedereen erbij.
     status: Nog in test
-    link: Mail ons voor meer info →
-    mail_subject: Very Klear Studio
+    link: Meer over Studio →
+    href: /studio
 
 # Not on the home page since 2026-12-29 (Kjell: too much about Willow, too personal). Still
 # used by src/components/Proof.astro on /in-house and /ai-marketing-workshop.
@@ -166,29 +165,29 @@ proof:
     items:
     - name: Willow
       what: software voor sociale media
-      href: /en/case-studies/willow
+      href: /cases/willow
     - name: ZYGO
       what: software voor robots
-      href: /en/case-studies/zygo
+      href: /cases/zygo
     - name: SOFICO
       what: software voor leasing
 
-# Links to the two approved case studies (Kjell, 2026-12-29). They are in English for now,
-# so the link says so. Told as work for that company, never as "we deden".
+# The two approved case studies (Kjell, 2026-12-29). Told as work for that company,
+# never as "we deden".
 cases:
   title: Zo ziet het er in de praktijk uit
-  link: Lees de case (in het Engels) →
+  link: Lees de case →
   items:
   - client: Willow
     body: >-
       Hoe een softwarebedrijf elke week nieuwe pagina's online zet in twee
       talen, en welke controles elke pagina eerst doorloopt.
-    href: /en/case-studies/willow
+    href: /cases/willow
   - client: ZYGO
     body: >-
       Hoe een start-up in robotsoftware zonder marketing begon, en na tien
       maanden een basis had waar het team zelf mee verder kan.
-    href: /en/case-studies/zygo
+    href: /cases/zygo
 
 why:
   title: Waarom Very Klear

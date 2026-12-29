@@ -1,0 +1,16 @@
+---
+// The numbered steps on every service page: number, title, explanation, one per row.
+// Same number style as the five steps in the dark band on the home page (.step-num).
+// items: [{ title, text }] from the page's copy file.
+const { items = [] } = Astro.props;
+---
+
+<ol class="step-list card card-paper">
+  {items.map((s, i) => (
+    <li>
+      <span class="step-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+      <h3 class="h-card">{s.title}</h3>
+      <p class="muted">{s.text}</p>
+    </li>
+  ))}
+</ol>

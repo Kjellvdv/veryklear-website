@@ -1,0 +1,14 @@
+# Tekst rond een Nederlandse case (www.veryklear.com/cases/<case>). Toegevoegd 2026-12-29 (Kjell).
+# De tekst van de case zelf staat in src/content/cases/nl/<case>.md.
+# Pas de tekst na de dubbele punt aan en laat de inspringing staan.
+
+label: Case
+# Voor de titel in de browser en het onderwerp van de mail.
+page_name: 'Case {client}'
+author_label: Geschreven door
+author: Kjell Vandevyvere
+
+cta:
+  heading: Werk je aan iets gelijkaardigs?
+  body: Stuur Kjell een mailtje over waar je marketing vandaag staat, dan laat hij je weten wat hij eerst zou doen.
+  button: Mail Kjell

@@ -16,6 +16,7 @@ npm run serve        # build, then the server on :3011 (needs .env, see .env.exa
 npm run dev:server   # server only, against the existing dist/
 npm run check        # tsc on server/ and tests/
 npm run lint
+npm run check:dist   # after a build: dead links and anchors, share images, language pairs, titles
 npm test             # vitest + supertest against tests/fixtures/site
 ```
 
@@ -25,7 +26,9 @@ Railway builds and runs it on every push to `main`. Domains, variables, volume a
 ## Architecture
 - `src/layouts/Base.astro`: every page; canonical, `og:url` and `og:image` come from `Astro.site`.
 - `src/redirects.js`: the one map of retired URLs. Astro builds stubs from it, the server 301s from it.
-- `src/unlisted.js`: path prefixes of pages that exist but that nothing links to, shared by link only. They get `noindex` (Base's `noindex` prop) and the sitemap filter in `astro.config.mjs` leaves them out. Visits still count. The list is empty since the home page and /in-house link to the English case studies (`/en/case-studies/<case>`, collection `cases` in `src/content/cases/`, copy around them in `copy/en/case-study.yaml`). `draft: true` in a case's frontmatter takes its page and share image out of the build and leaves the file. Base also takes `lang` (`nl` default, `en` sets `<html lang>` and `og:locale`); the nav and footer stay Dutch until the bilingual relaunch.
+- `src/unlisted.js`: path prefixes of pages that exist but that nothing links to, shared by link only. They get `noindex` (Base's `noindex` prop) and the sitemap filter in `astro.config.mjs` leaves them out. Visits still count. The list is empty since 2026-12-29, when the home page started linking to the case studies.
+- **Two languages.** Dutch at the root, English under `/en`. Every page that exists in both has one layout component (`Home.astro`, `ServicePage.astro`, `CaseStudy.astro`) that takes `lang` and reads `copy/<name>.yaml` or `copy/en/<name>.yaml`. The page files only pass `lang` and `alternates` (`{ nl, en }` paths), which Base turns into hreflang and `Nav.astro` into the EN/NL button. Without `alternates` the button opens the other language's home page. English nav, footer and closing block come from `copy/en/site.yaml`; address, VAT number and email only from the Dutch `site.yaml`. Contact, artikels, partners, workshop, strategiesessie and privacy are Dutch only. English copy is written for an international reader, not translated, but facts, prices and promises must match: change both files in one commit.
+- **Case studies.** `src/content/cases/nl/<case>.md` and `cases/en/<case>.md` (images in `cases/<case>/`), at `/cases/<case>` and `/en/case-studies/<case>`; `src/lib/cases.js` pairs them by file name. `draft: true` takes a case out of the build and leaves the file. A client's quote stays in the language the client approved.
 - `server/app.ts`: wiring, in order: request log → helmet (strict policy on the numbers page, site policy elsewhere; above everything so redirects and `/healthz` carry it too) → `/healthz` → canonical-host 301 (drops `Referrer-Policy`, which would otherwise strip the referrer on that hop) → compression → numbers router → URL normaliser → static assets with cache headers → pages → error handler.
 - `server/pages.ts`: `listPages()` reads every `*/index.html` once at boot into a Set; `normalizeUrl()` 301s slashes, `index.html`, encodings and retired URLs; `servePages()` counts and sends, or sends `404.html` with 404.
 - `server/count.ts`: `classify()` judges a request on its headers (count, ignore, or the reason it is automated); `createCounter()` adds the network check, then writes path, referrer (another site's host, or the path of our own page the click came from), UTM, device, language, daily visitor hash, or adds one to the day's `filtered` total for that reason.
@@ -38,6 +41,18 @@ Railway builds and runs it on every push to `main`. Domains, variables, volume a
 - `server/sessions.ts`: `readSessions()` turns stored rows into sessions (one visitor-day, new session after 30 minutes, reloads collapsed). Nothing extra is stored for any of it.
 - `server/config.ts`: env via Zod; errors name keys, never values.
 - `server/db.ts`: schema plus `migrate()`, one guarded `ALTER TABLE` per column added after the first deploy.
+
+## Service pages
+`/in-house`, `/sprint`, `/studio`, `/ai-marketing-workshop` and the English versions are all built by `src/components/ServicePage.astro`. The copy file's `sections:` list decides which blocks show and in what order; the build fails on an unknown name. Blocks: `when`, `difference`, `steps`, `price`, `proof`, `example`, `fit`, `included`, `transformation`, `mid_cta`, `compare`, `articles`, `faq`. The hero opens every page and the closing block ends it.
+
+House order: when → steps → price → proof/example → fit → included → compare → faq. Rules: the hero label is the page's name, steps are always the numbered rows of `Steps.astro`, and two red blocks never touch (that's why a page with a `price` block closes on paper, not red). `mail_subject` turns the main buttons into a mail instead of a booking. No page gets its own `<style>` for a block that exists here: extend the component, so every page gets it.
+
+A new service page:
+1. `src/content/copy/<name>.yaml` and `copy/en/<name>.yaml`; copy `studio.yaml` for the shape.
+2. `src/pages/<name>.astro` and `src/pages/en/<name>.astro`, three lines each; copy `studio.astro`.
+3. Its name in `src/og/pages.js` (share image), `SERVICE_PATHS` in `server/report-types.ts` (numbers page) and `PAGES` in `scripts/copy-review.py`.
+4. A link: a tier on both home pages, the footer in `Footer.astro` and `copy/en/site.yaml`.
+5. `npm run build && npm run check:dist`.
 
 ## Key invariants
 - **The IP address is never stored or logged.** In `count.ts` it is compared to the datacenter ranges and hashed, and that is all. The request log is method, path, status, time. A test dumps every table, `filtered` included, and asserts the IP and user agent aren't in it.
