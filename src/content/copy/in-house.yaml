@@ -63,11 +63,13 @@ included:
   - title: Elke week nieuwe content
     text: Artikels, klantverhalen, websitepagina's en materiaal voor je sales. AI schrijft een eerste versie vanuit je positionering, en we lezen elke tekst na.
   - title: Systemen die blijven draaien
-    text: Tools, automatisering en rapportering worden zo opgezet dat ze ook werken op de dagen dat we er niet zijn.
+    text: We zetten je automatisering en je rapportering zo op dat ze ook werken op de dagen dat we er niet zijn.
   - title: Samenwerken met je team
     text: In tijden van AI is marketing minder dan ooit een apart eilandje. We werken nauw samen met je team om de juiste tools en ondersteuning te voorzien.
-  - title: Klantenbeheer
-    text: Een CRM dat georganiseerd blijft, met gespreksnotities die achteraf nog iets zeggen.
+  # Was "Klantenbeheer", only about the CRM. Wider since 2026-12-29 (Kjell): choosing and
+  # setting up tools, the basis for go-to-market, outreach and ads.
+  - title: Marketing operations
+    text: We kiezen de tools die je nodig hebt en zetten ze op, zoals een CRM om je klanten en prospecten op te volgen. Staat die basis er, dan helpen we je ook om prospecten aan te schrijven en advertenties te laten lopen.
 
 transformation:
   title: En na een paar maanden?
@@ -84,7 +86,7 @@ transformation:
   - Er komt elke week iets online, en jouw tijd gaat naar je klanten en je groei.
   - Je weet welke kanalen werken, en daar gaat je budget naartoe.
   - Sales heeft de juiste ondersteuning om consistent te werken.
-  - Je CRM en je leadlijsten zijn bijgehouden, dus je weet wie je nog kan bellen.
+  - Je CRM en je lijsten met prospecten zijn bijgehouden, dus je weet wie je nog kan bellen.
   - Je tools sluiten op elkaar aan en blijven draaien op de dagen dat we er niet zijn.
 
 mid_cta:
