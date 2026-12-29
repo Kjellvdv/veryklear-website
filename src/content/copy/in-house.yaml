@@ -12,7 +12,7 @@ meta:
 
 hero:
   title_html: Je marketing uitbesteden<br />aan een freelance head of marketing.
-  lead: We draaien een tot drie dagen per week mee in je bedrijf en nemen de marketing over die je nu zelf doet. We beginnen bij je positionering, bouwen daar een systeem rond en maken ook de content. Kjell leest alles na voor het online gaat.
+  lead: We draaien een tot drie dagen per week mee in je bedrijf en nemen de marketing over die je nu zelf doet. We beginnen bij je positionering, bouwen daar een systeem rond en maken ook de content. We lezen alles na voor het online gaat.
   button_primary: Plan een strategiesessie
   button_secondary: Vergelijk met een Sprint
 
@@ -61,7 +61,7 @@ included:
   # Broadened 2026-10-21: systems get set up, and the operational work happens too.
   extras:
   - title: Elke week nieuwe content
-    text: Artikels, klantverhalen, websitepagina's en materiaal voor je sales. AI schrijft een eerste versie vanuit je positionering, en Kjell leest elk stuk na.
+    text: Artikels, klantverhalen, websitepagina's en materiaal voor je sales. AI schrijft een eerste versie vanuit je positionering, en we lezen elke tekst na.
   - title: Systemen die blijven draaien
     text: Tools, automatisering en rapportering worden zo opgezet dat ze ook werken op de dagen dat we er niet zijn.
   - title: Samenwerken met je team
@@ -101,13 +101,15 @@ compare:
     - label: Wat je krijgt
       value: Je positionering, uitgewerkt met je klanten, en een systeem dat je team zelf draait
     - label: Duur
-      value: Een project met een duidelijk einde
+      value: Meestal een tot twee maanden, afhankelijk van je feedback
     - label: Goed als
       value: Je het daarna zelf wil draaien, met je eigen team
     - label: Prijs
       value: €8.000 vaste prijs, excl. btw
     - label: Daarna
       value: Je team werkt er zelf mee verder
+    link: Meer over Sprint →
+    href: /sprint
   - title: In-house
     rows:
     - label: Wat je krijgt

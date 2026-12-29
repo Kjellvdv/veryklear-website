@@ -150,19 +150,26 @@ tiers:
 # Kjell's own work, told by name and never as "we". No exact page count: it
 # dates too fast (Kjell, 2026-12-23).
 proof:
-  title: Je werkt met Kjell
+  # Founder and B2B marketer with years of experience, not tied to Willow alone (Kjell, 2026-12-29).
+  # Facts: kjellvandevyvere/gtm/messaging.yml, facts_for_bios. Freelance since 2019, never "zeven jaar".
+  title: Wie zit er achter Very Klear?
   intro: >-
-    Kjell Vandevyvere richtte Very Klear op en is je vaste aanspreekpunt. Een
-    van zijn klanten is het softwarebedrijf Willow.
-  # Goedgekeurd: body.
+    Kjell Vandevyvere is de oprichter van Very Klear en je vaste aanspreekpunt.
+    Hij is B2B-marketeer en werkt al sinds 2019 als freelancer.
   body: >-
-    Kjell bouwde dit systeem eerst bij Willow. Die site telt honderden pagina's
-    in het Nederlands en het Engels, en elke week komen er minstens tien bij.
+    In die jaren bouwde hij de marketing van een start-up van nul op, en hij
+    werkte ook mee in de marketing van gevestigde softwarebedrijven.
   person: Kjell Vandevyvere
   role: Oprichter van Very Klear
-  fact:
-    value: 15 minuten nalezen
-    text: Zoveel tijd kost een klantverhaal bij Willow nog. Vroeger was dat een tot twee uur handwerk.
+  clients:
+    label: Ervaring bij onder meer
+    items:
+    - name: Willow
+      what: software voor sociale media
+    - name: ZYGO
+      what: software voor robots
+    - name: SOFICO
+      what: software voor leasing
 
 why:
   title: Waarom Very Klear

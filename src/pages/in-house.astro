@@ -167,6 +167,7 @@ const last = c.timeline.steps.length - 1;
             <dl>
               {col.rows.map((r) => <><dt>{r.label}</dt><dd>{r.value}</dd></>)}
             </dl>
+            {col.href && <div class="card-foot"><a class="link-arrow" href={col.href}>{col.link}</a></div>}
           </div>
         ))}
       </div>

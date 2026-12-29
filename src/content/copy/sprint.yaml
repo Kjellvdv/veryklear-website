@@ -1,6 +1,7 @@
 # Sprint page (www.veryklear.com/sprint). Asked for by Kjell on 2026-12-29.
 # Scope and price: ~/brands/very-klear/gtm/products.yml (tiers, dwy), agreed 2026-12-23.
-# No number of weeks anywhere on the site (Kjell, 2026-12-29).
+# How long it takes is only said in the FAQ here and in the comparison on /in-house: one to two
+# months, depending on the feedback. We make the customer calls ourselves (Kjell, 2026-12-29).
 # "Werkwijze" is the word here for what we call a workflow internally.
 # Change the text after the colon, keep the indentation. Fields ending in _html
 # may contain <br> (line break). No bold in titles.
@@ -28,7 +29,7 @@ steps:
   title: Hoe verloopt een Sprint?
   items:
   - title: We bellen je klanten
-    text: Jij kiest drie tot vijf klanten en laat hun weten dat we bellen. We vragen hoe ze bij jou terechtkwamen, waarom ze voor jou kozen en wat ze over je vertellen aan anderen.
+    text: Jij kiest drie tot vijf klanten en laat hun weten dat we bellen. We vragen hoe ze bij jou terechtkwamen, waarom ze voor jou kozen en wat ze over je vertellen aan anderen. Heb je al opnames van zulke gesprekken, dan vertrekken we daarvan.
   - title: We schrijven je verhaal uit
     text: Met hun antwoorden maken we een duidelijk beeld van je ideale klant, van wat je die belooft en van wat jou onderscheidt van de concurrentie. Dat heet je positionering. Jij leest mee en stuurt bij.
   - title: We leren het aan je AI-tool
@@ -48,7 +49,7 @@ fit:
   yes_title: Past goed als
   yes:
   - er iemand is die er daarna mee verder kan, ook al doet die marketing er maar bij
-  - je klanten hebt die we mogen bellen
+  - je klanten hebt die we mogen bellen, of al opnames van klantgesprekken hebt
   - je aan andere bedrijven verkoopt
   - je al met AI werkt, of ermee wil beginnen
   no_title: Past niet als
@@ -61,8 +62,10 @@ fit:
 faq:
   title: Vragen over een Sprint
   items:
-  - q: Wat zeggen jullie tegen onze klanten?
-    a: Dat we voor jou bellen, en dat we graag horen hoe zij de samenwerking ervaren. We verkopen hun niets. Jij kiest wie we bellen, en ze weten het vooraf.
+  - q: Hoelang duurt een Sprint?
+    a: Meestal een tot twee maanden vanaf het moment dat we starten. Hoelang precies hangt af van hoe snel je ons feedback geeft.
+  - q: Wie belt onze klanten, en wat zeggen jullie dan?
+    a: We bellen altijd zelf. We zeggen dat we voor jou bellen, en dat we graag horen hoe zij de samenwerking ervaren. We verkopen hun niets. Jij kiest wie we bellen, en ze weten het vooraf.
   - q: Wat moeten we zelf doen?
     a: Je kiest de klanten, je leest de positionering na en je team maakt samen met ons de eerste teksten. Daar komt nog een halve dag opleiding bij.
   - q: Welke AI-tool hebben we nodig?
