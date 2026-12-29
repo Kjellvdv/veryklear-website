@@ -186,42 +186,45 @@ why:
       zet. Pas daarna maken we iets, en we kijken of het ook klanten oplevert.
 
 faq:
-  title: Wat we af en toe eens horen
+  title: Veelgestelde vragen
   button: Stel je eigen vraag
+  # Rewritten with Kjell's answers, 2026-12-29.
   items:
   - q: Klinkt AI-content niet allemaal hetzelfde?
     a: >-
       Ja, als niemand de tool vertelt wie je bent. Daarom schrijven we eerst je
       positionering, je toon en je beste voorbeelden uit. Bij In-house en een
       Sprint lezen we daarna alles na voor het online gaat.
-  # Goedgekeurd: het ChatGPT-antwoord.
   - q: Kunnen we dat niet zelf met ChatGPT?
     a: >-
       Dat kan. Wat meestal ontbreekt, is niet de tool maar het verhaal waar die
-      tool van vertrekt. In Very Klear Studio leg je dat verhaal eerst vast, en
-      daarna vertrekt elk artikel daarvan.
+      tool van vertrekt. Bij In-house en in een Sprint leggen wij dat verhaal
+      samen met jou vast. In Studio, dat we nog testen, doe je dat zelf.
   - q: We krijgen al ons werk via via. Hebben wij dat wel nodig?
     a: >-
-      Mond-tot-mond is een kanaal, en meestal een goed. De vraag is of je weet
-      waarom het werkt, want dat vertelt je hoe je er meer van krijgt. Daarom
-      begint het werk hier bij de klanten die je al hebt.
+      Via via is een van de beste manieren om klanten te krijgen, dus hou dat
+      zeker zo. Maar blijft het ook genoeg als je wil groeien? En wie je naam van
+      iemand krijgt, zoekt je meestal toch nog even op. Dan is het mooi als die
+      meteen ziet wat je doet en waarom klanten voor jou kiezen.
   - q: We hebben al eens met een bureau gewerkt en daar kwam weinig uit.
     a: >-
       Dat gebeurt meestal omdat er begonnen wordt bij een kanaal of bij zoveel
-      mogelijk posts, en niet bij je klanten. Achteraf kan dan niemand zeggen of
-      het iets gedaan heeft. Hier is de eerste stap klein genoeg om op zich te
-      beoordelen.
+      mogelijk posts, zonder naar het geheel te kijken. Daarom vertrekken we van
+      waar je met je bedrijf naartoe wil, en kiezen we pas daarna wat we maken.
   - q: We hebben eigenlijk geen tijd om daaraan te beginnen.
     a: >-
-      Daarom is de eerste stap één gesprek, en begint de positionering met een
-      paar telefoontjes naar je eigen klanten. Kies je In-house, dan doen wij het
-      werk en gaat jouw tijd naar het nalezen.
+      Daarom kies je zelf hoeveel je doet. In een Sprint werkt je team mee, zodat
+      het daarna zelf verder kan. Bij In-house nemen wij het werk over, en dan
+      hebben we ongeveer een halfuur per maand van je nodig. Lees je graag alles
+      zelf na, dan wordt dat wat meer.
   # The only mention of social media on this page (Kjell, 2026-12-23).
   - q: Doen jullie ook sociale media?
     a: Daarvoor werken we met partners.
-  # Answered here, quietly, and nowhere else on the page.
+  # "Gratis" is said here and nowhere else on the site (Kjell, 2026-12-29).
   - q: Wat kost de strategiesessie?
-    a: De strategiesessie zelf kost niets.
+    a: >-
+      Niets, want die eerste sessie is gratis. We leren elkaar kennen en bekijken
+      samen waar je marketing nu staat en wat er kan.
 
 # Closing red block. Leave out to use the default from site.yaml.
 cta:
