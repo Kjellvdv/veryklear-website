@@ -22,7 +22,7 @@ when:
   items:
   - Je doet de marketing nu zelf, tussen je klanten en je administratie door.
   - Je bedrijf groeit, en je wil dat je marketing mee kan groeien.
-  - Je zoekt iemand met meer ervaring, maar voor een voltijdse marketeer is het nog te vroeg.
+  - Je zoekt een marketeer met ervaring die je nu niet in huis hebt.
   - Je wil iemand die mee nadenkt over wat je nodig hebt, en het daarna ook uitvoert.
 
 # Four steps. Was "Marketing opzetten van 0 naar 1" until 2026-12-23: three out of three
@@ -129,8 +129,8 @@ fit:
   yes_title: Past goed als
   yes:
   - je wil groeien en daar ook budget voor hebt
-  - je je marketing wil uitbesteden, zonder voltijdse aanwerving
-  - er niemand voltijds met marketing bezig is
+  - je liever één dag per week een ervaren marketeer hebt dan elke dag een beginner
+  - je AI goed wil gebruiken in je marketing, zonder het allemaal zelf uit te zoeken
   - je een partner zoekt, geen uitvoerder zonder mening
   - je expertise verkoopt, zoals een dienst of een technisch product
   no_title: Past niet als
@@ -140,13 +140,15 @@ fit:
   - je elk stuk liever zelf blijft schrijven
   - je enkel uitvoering wil, niet het denkwerk
 
+# Why In-house is about the level of expertise, never about "no need for a full-timer"
+# (Kjell, 2026-12-29): someone who works across companies and stays ahead on AI.
 faq:
   title: Vragen over in-house
   items:
   - q: Wat doet een freelance head of marketing?
-    a: 'Hetzelfde als een head of marketing in loondienst: richting geven, kiezen wat telt en zorgen dat het ook gebeurt. Alleen werk je samen voor een tot drie dagen per week, zonder voltijdse aanwerving. Je geeft het werk uit handen, maar je beslist nog altijd mee, want we werken als een deel van je team.'
-  - q: Waarom geen voltijdse marketeer aanwerven?
-    a: 'Als er genoeg werk is voor een voltijdse marketingverantwoordelijke, doe dat zeker. Een freelance head of marketing is voor de fase ervoor: je hebt iemand nodig die richting geeft en het geheel opbouwt, maar nog geen volle job.'
+    a: 'Richting geven, kiezen wat telt en zorgen dat het ook gebeurt. We doen dat een tot drie dagen per week als deel van je team, en we brengen mee wat we bij andere bedrijven zien werken. Je geeft het werk dus uit handen, maar je beslist nog altijd mee.'
+  - q: Waarom niet gewoon zelf een marketeer aanwerven?
+    a: 'Omdat je met ons iemand krijgt die bij verschillende bedrijven ziet wat werkt en wat niet. Wie jaren in dezelfde functie zit, ziet vooral het eigen bedrijf en heeft naast het dagelijkse werk vaak weinig tijd om bij te leren. Wij werken elke dag met AI en proberen voortdurend nieuwe dingen uit, en wat ergens goed werkt, brengen we ook naar jou. Zo haal je een marketeer van topniveau in huis, een tot drie dagen per week.'
   - q: Wat als we al een klein marketingteam hebben?
     a: Dan werken we samen. We geven richting en bouwen de systemen, en je designer of junior krijgt iemand om mee te sparren en extra handen voor het uitvoerende werk.
   - q: Hoe lang loopt een in-house samenwerking?
