@@ -138,7 +138,7 @@ button,input,textarea,select{font:inherit}
 .hero-std__text{max-width:960px}
 /* Watermark: white at low opacity, touching the bottom and right edge. */
 .hero-mark{position:absolute;right:0;bottom:0;height:44%;width:auto;fill:#fff;opacity:.06;pointer-events:none;z-index:0}
-.hero-std .lead{max-width:62ch}
+.hero-std .lead{max-width:62ch;text-wrap:pretty}
 .hero-std__label{display:block;color:#fff;opacity:.85;margin-bottom:10px}
 .hero-ctas .hero-chips{margin-top:0}
 @media (max-width:900px){

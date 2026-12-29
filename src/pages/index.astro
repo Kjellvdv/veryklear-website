@@ -13,7 +13,7 @@ const booking = (await getCopy('site')).booking_page;
 ---
 
 <Base title={c.meta.title} description={c.meta.description} path="/">
-  <Hero title={c.hero.title_html} lead={c.hero.lead}>
+  <Hero title={c.hero.title_html} lead={c.hero.lead} label={c.hero.label}>
     <a class="btn btn-white" href={booking}>{c.hero.button_primary}</a>
     <a class="btn btn-ghost-white" href="#aanpak">{c.hero.button_secondary}</a>
   </Hero>

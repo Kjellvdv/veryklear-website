@@ -15,12 +15,13 @@ meta:
   description: Wij nemen de contentmarketing over van ambitieuze kmo's. Elke week content die klinkt als jouw bedrijf, vertrekkend van je positionering.
 
 hero:
-  # Goedgekeurd: title_html en lead.
-  title_html: Elke week content die klinkt als jouw bedrijf.
+  # Eyebrow, an active title and "we" instead of Kjell's name: Kjell, 2026-12-29.
+  label: Contentmarketingbureau
+  title_html: Groei met content die klinkt als jouw bedrijf.
   lead: >-
     Wij nemen de contentmarketing over van ambitieuze kmo's. We vertrekken van
-    je positionering, AI schrijft een eerste versie, en Kjell leest alles na
-    voor het online gaat.
+    je positionering, AI schrijft een eerste versie, en we lezen alles na voor
+    het online gaat.
   button_primary: Plan een strategiesessie
   button_secondary: Bekijk hoe we werken
 
