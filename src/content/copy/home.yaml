@@ -115,10 +115,12 @@ tiers:
   items:
   - name: In-house
     for_whom: Je wil je marketing uit handen geven aan iemand met meer ervaring.
+    # Part of the team, at their office, with their tools (Kjell, 2026-12-29).
     body: >-
-      Wij draaien het systeem een tot drie dagen per week: je content, je site
-      en je vindbaarheid. We lezen alles na. Minstens drie maanden, en
-      daarna maandelijks opzegbaar.
+      We werken een tot drie dagen per week mee als deel van je team, bij jou op
+      kantoor of online. We krijgen toegang tot je tools en je abonnementen, en
+      maken content met alles wat je in huis hebt. Ook je site en je vindbaarheid
+      nemen we mee. Minstens drie maanden, en daarna maandelijks opzegbaar.
     price: Vanaf €3.000 per maand, excl. btw
     link: Meer over In-house →
     href: /in-house
