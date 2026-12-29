@@ -31,7 +31,7 @@ audience:
     body: You do the marketing in between everything else.
   later:
     title: With us
-    body: Something new is online every week, and your time goes to your customers and your growth.
+    body: Something new goes out every week, and your time goes to your customers and your growth.
 
 method:
   title: Publish more and stay in control
@@ -39,8 +39,8 @@ method:
     We start with product marketing: who your customers are, why they choose you
     and how you tell that story. On top of that, we build a system in which AI
     writes the first drafts from that story. That's called content engineering.
-    You don't have to write everything yourself, and still nothing gets published
-    that nobody has read.
+    You don't have to write everything yourself, and every text still gets read
+    before it's published.
   steps:
   - title: Positioning
     benefit: You know why customers choose you and not a competitor.
@@ -52,20 +52,20 @@ method:
     benefit: Everyone on your team tells the same story, and so does AI.
     body: >-
       We put what your customers say on paper, together with how you sound and a
-      few of your best texts as examples. Your team can fall back on it when they
+      few of your best texts as examples. Your team can work from it when they
       write something, and you can give it to ChatGPT or Copilot too.
   - title: Writing
-    benefit: The first draft is already about your company, and not about just any company.
+    benefit: The very first draft is already about your company.
     body: >-
-      Ask ChatGPT for a text out of the blue, and you get something that could fit
-      any company. That's why we first give it what we put on paper about yours.
+      Ask ChatGPT for a text without any background, and you get something that
+      could fit any company. That's why we first give it what we put on paper about yours.
       Only then does AI write a first draft of your blog post, your case study or
       your presentation.
   - title: Review
     benefit: You know that every text fits your company.
     body: >-
-      We read every text and hold it against your positioning and your voice, so
-      we're sure that everything in it matches.
+      We read every text. First we check that it fits your positioning and your
+      voice, and then that every claim matches its source.
   - title: Getting found
     # No promise about results in Google or in AI answers.
     benefit: Buyers who search on Google or ask ChatGPT find a clear answer on your site.
@@ -87,9 +87,9 @@ content_types:
     body: Case studies, reports and insights that show what you can do.
   - title: Helping your sales team
     body: >-
-      Decks, comparisons and answers to the doubts that come up in a sales
-      conversation. Sales enablement can be made for one specific prospect or for
-      many at once.
+      Decks, comparisons and answers to the hard questions in a sales
+      conversation, also known as sales enablement. We tailor them to one prospect,
+      or make them so you can use them with everyone.
 
 tiers:
   title: Choose how much you hand over
@@ -102,15 +102,15 @@ tiers:
       with everything you already have. Your website and your search visibility are
       included too. The minimum is three months, and after that you can stop with
       one month's notice.
-    price: From €3,000 a month, excl. VAT
+    price: From €3,000 a month for one day a week, excl. VAT
     link: More about In-house →
     href: /en/in-house
   - name: Sprint
     for_whom: You want to know why customers choose you, and build on that with your own team.
     body: >-
       First we call three to five of your customers and work out your positioning
-      from their answers. Then we set up two workflows, write the first four texts
-      together and teach your team to work with them.
+      from their answers. Then we set up a workflow for two types of text, write
+      the first four together and teach your team to work that way.
     price: €8,000 fixed price, excl. VAT
     link: More about Sprint →
     href: /en/sprint
@@ -137,7 +137,7 @@ proof:
   person: Kjell Vandevyvere
   role: Founder of Very Klear
   clients:
-    label: Experience at, among others
+    label: Experience at companies like
     items:
     - name: Willow
       what: software for social media
@@ -172,18 +172,18 @@ why:
       your content sounds like your company, even though AI helps with the writing.
   - title: We know AI from the inside
     body: >-
-      We've built systems with AI inside very different companies, from a start-up
+      We've built AI systems at very different companies, from a start-up
       with a small budget to an established company with a full team. So we know
       what works at a company like yours, and what you're better off leaving for now.
-  - title: We aim for revenue, not likes
+  - title: We work towards more revenue
     body: >-
-      We start from where you want to take your company. From there, we suggest a
-      strategy for your content or for how you bring your product to market. Only
-      then do we make something, and we check whether it brings in customers too.
+      We first ask where you want to take your company. Then we suggest a strategy
+      that fits, for your content or for how you bring your product to market. Only
+      after that do we make something, and we track with you what it brings in.
 
 faq:
   title: Frequently asked questions
-  button: Ask your own question
+  button: Ask us a question
   items:
   - q: Doesn't all AI content sound the same?
     a: >-
@@ -226,7 +226,7 @@ faq:
   - q: Do we need to be in Belgium?
     a: No. We work over video calls in English or Dutch, and we're used to working with teams remotely.
   - q: Do you do social media too?
-    a: We work with partners for that.
+    a: Yes, as part of a bigger plan. We work with partners for that.
   - q: What does the strategy session cost?
     a: >-
       Nothing, because that first session is free. We get to know each other and

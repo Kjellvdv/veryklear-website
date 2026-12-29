@@ -16,9 +16,9 @@ hero:
   label: In-house
   title_html: Hand your marketing to a fractional head of marketing.
   lead: >-
-    We join your team for one to three days a week and take over the marketing
-    you do yourself today. We decide with you what's worth doing, and then we
-    also do the work.
+    That's an experienced marketer who works on your team part-time, for one to
+    three days a week. We take over the marketing you do yourself today, decide
+    with you what's worth doing, and then we also do the work.
   button_primary: Book a strategy session
   button_secondary: Compare with a Sprint
   secondary: compare
@@ -26,7 +26,7 @@ hero:
 when:
   title: Sound familiar?
   items:
-  - You do the marketing yourself, in between your customers and your admin.
+  - You do the marketing yourself, between customer calls and admin.
   - You have a small marketing team, but nobody senior to set the direction.
   - You're looking for a marketer with experience you don't have in the company today.
   - You've tried AI tools and freelancers, and you still end up rewriting everything.
@@ -90,13 +90,13 @@ included:
   - title: A sharper website
     text: Pages that explain what you do more clearly, and answer the questions your buyers ask.
   - title: Sales enablement
-    text: Decks, comparisons and answers to common objections that your sales team can use with prospects.
+    text: Decks, comparisons and answers to hard questions that your sales team can use with prospects.
   - title: Marketing operations
     text: We choose the tools you need and set them up, such as a CRM to keep track of your customers and prospects. Once that's in place, we can also help you with outreach and ads.
   - title: Systems that keep running
     text: We set up your automation and your reporting so that they also work on the days we're not there.
   - title: Working with your team
-    text: With AI around, marketing is less of an island than ever. So we work closely with your team, and help them use the same tools.
+    text: We work closely with your team and help them use the same tools. That way, your marketing stays connected to the rest of the company.
 
 compare:
   id: compare
@@ -142,10 +142,10 @@ faq:
     a: >-
       Because with us, you get someone who sees what works and what doesn't at
       several companies. Someone who spends years in the same job mostly sees their
-      own company, and often has little time to keep learning next to the daily
+      own company, and often has little time to keep learning alongside the daily
       work. We work with AI every day and keep trying new things, and when something
-      works well somewhere, we bring it to you too. That's how you get a top-level
-      marketer on your team, for one to three days a week.
+      works well somewhere, we bring it to you too. That way, you have that
+      experience on your team for one to three days a week.
   - q: Who will we work with?
     a: >-
       With Kjell, from the first call. He leads the work and checks what goes out.

@@ -8,11 +8,11 @@
 
 meta:
   title: Partners | Very Klear Marketing Agency
-  description: Voor bijkomende noden werkt Very Klear met gespecialiseerde partners. Het denkwerk en het contact blijven bij ons.
+  description: Heb je meer nodig dan marketing, dan werkt Very Klear met gespecialiseerde partners. Het denkwerk en het contact blijven bij ons.
 
 hero:
-  title_html: Bijkomende noden?<br />Dan werken we met partners.
-  lead: Van design en fotografie tot GTM engineering, web platformen en cybersecurity. Het denkwerk en het contact blijven bij ons, de expertise besteden we uit.
+  title_html: Meer nodig dan marketing?<br />Dan werken we met partners.
+  lead: Van design en fotografie tot een CRM, een complexere website en cybersecurity. Het denkwerk en het contact blijven bij ons, de expertise besteden we uit.
 
 how:
   title: Hoe werkt dat?
@@ -48,7 +48,7 @@ items:
     text: Complexere websites en apps, of een site op het platform dat je al gebruikt.
     name: ''
   gtm_engineering:
-    title: GTM engineering
+    title: CRM en prospectie
     text: CRM en complexe systemen om nieuwe prospecten te vinden.
     name: ''
   ai_geletterdheid:

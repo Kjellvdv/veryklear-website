@@ -78,8 +78,8 @@ method:
   - title: Nalezen
     benefit: Je weet dat elke tekst past bij jouw bedrijf.
     body: >-
-      We lezen elke tekst na en leggen die naast je positionering en je toon. Zo
-      zijn we zeker dat alles wat er staat daarmee overeenkomt.
+      We lezen elke tekst na. Eerst kijken we of die past bij je positionering en
+      je toon, en daarna of elke bewering klopt met de bron.
   - title: Gevonden worden
     # No promise about results in Google or in AI answers.
     benefit: Wie iets opzoekt in Google of het aan ChatGPT vraagt, vindt bij jou een duidelijk antwoord.
@@ -102,9 +102,9 @@ content_types:
     body: Klantverhalen, rapporten en inzichten die tonen wat je in huis hebt.
   - title: Je sales helpen
     body: >-
-      Presentaties, vergelijkingen en antwoorden op twijfels die je in een
-      verkoopgesprek kan gebruiken. Sales enablement kan zowel voor één
-      specifieke prospect als voor meerdere ingezet worden.
+      Presentaties, vergelijkingen en antwoorden op lastige vragen uit een
+      verkoopgesprek, ook wel sales enablement. We maken die op maat van één
+      prospect, of zo dat je ze bij allemaal kan gebruiken.
 
 # In-house leads: it takes the work off the owner's hands. Studio is a trial with almost
 # no room, so never mention the number of places. Prices from Kjell, 2026-12-23.
@@ -119,7 +119,7 @@ tiers:
       kantoor of online. We krijgen toegang tot je tools en je abonnementen, en
       maken content met alles wat je in huis hebt. Ook je site en je vindbaarheid
       nemen we mee. Minstens drie maanden, en daarna maandelijks opzegbaar.
-    price: Vanaf €3.000 per maand, excl. btw
+    price: Vanaf €3.000 per maand voor een dag per week, excl. btw
     link: Meer over In-house →
     href: /in-house
   - name: Sprint
@@ -127,8 +127,9 @@ tiers:
     # No number of weeks (Kjell, 2026-12-29).
     body: >-
       We bellen eerst drie tot vijf van je klanten en werken met hun antwoorden
-      je positionering uit. Daarna maken we twee vaste werkwijzen en samen de
-      eerste vier teksten, en leren we je team ermee werken.
+      je positionering uit. Daarna leggen we voor twee soorten teksten een vast
+      stappenplan vast, maken we samen de eerste vier en leren we je team ermee
+      werken.
     price: €8.000 vaste prijs, excl. btw
     link: Meer over Sprint →
     href: /sprint
@@ -204,11 +205,13 @@ why:
       start-up met weinig middelen tot een gevestigd bedrijf met een heel team.
       Daardoor weten we wat bij een bedrijf zoals het jouwe werkt, en wat je
       beter nog even laat.
-  - title: We mikken op omzet, niet op likes
+  # The slogan "omzet, niet op likes" went after five of six panel readers didn't buy it.
+  - title: We werken naar meer omzet toe
     body: >-
-      We vertrekken van waar je met je bedrijf naartoe wil. Daarbij stellen we
-      een strategie voor, voor je content of voor hoe je je product in de markt
-      zet. Pas daarna maken we iets, en we kijken of het ook klanten oplevert.
+      We vragen eerst waar je met je bedrijf naartoe wil. Daar stellen we een
+      strategie bij voor, voor je content of voor de manier waarop je je aanbod in
+      de markt zet. Pas daarna maken we iets, en we volgen samen met jou op wat het
+      oplevert.
 
 faq:
   title: Veelgestelde vragen
@@ -252,7 +255,7 @@ faq:
       Lees je graag alles zelf na, dan wordt dat wat meer.
   # The only mention of social media on this page (Kjell, 2026-12-23).
   - q: Doen jullie ook sociale media?
-    a: Daarvoor werken we met partners.
+    a: Ja, als deel van een groter plan. Daarvoor werken we met partners.
   # "Gratis" is said here and nowhere else on the site (Kjell, 2026-12-29).
   - q: Wat kost de strategiesessie?
     a: >-

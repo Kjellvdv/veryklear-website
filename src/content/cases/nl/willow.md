@@ -4,8 +4,8 @@ summary: "De site van Willow telt honderden pagina's in het Engels en het Nederl
 numbers:
   - value: "1–2 uur → 15 min"
     label: "om een klantverhaal te maken, van handwerk naar nalezen"
-  - value: "+300%"
-    label: "kliks per week naar de gidsen sinds we ze vernieuwden, van ongeveer 5 naar meer dan 20"
+  - value: "5 → 21"
+    label: "kliks per week uit Google naar de gidsen, voor en na de vernieuwing"
   - value: "Honderden"
     label: "pagina's in één keer verhuisd uit Webflow, zonder kliks uit Google te verliezen"
 published_at: 2026-12-23

@@ -3,9 +3,9 @@ title: "How willow.co publishes every week in two languages"
 summary: "Willow's site has hundreds of pages in English and Dutch, and at least ten new ones go live every week. A system drafts from Willow's own context, I review the work I'm in charge of, and colleagues can publish to the same standard without waiting for me."
 numbers:
   - value: "1–2 hours → 15 min"
-    label: "to produce a customer story, from handwork to review"
-  - value: "+300%"
-    label: "weekly search clicks to the guides since their rebuild, from about 5 to over 20"
+    label: "to produce a customer story, from manual work to review"
+  - value: "5 → 21"
+    label: "weekly search clicks to the guides, before and after their rebuild"
   - value: "Hundreds"
     label: "of pages moved off Webflow at once, without losing search clicks"
 published_at: 2026-12-23

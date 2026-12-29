@@ -32,7 +32,7 @@ Een week na het persbericht en [een artikel in De Tijd](https://www.tijd.be/onde
 
 ## Online zichtbaar: nieuwe pagina's, drie LinkedIn-accounts en overal hetzelfde verhaal
 
-Na de lancering groeide de site telkens als het bedrijf een nieuwe pagina nodig had, zoals een pagina voor investeerders. Onderweg werkten we ze ook verder af, met onder meer een eigen cookiebanner, eigen formulieren en een 404-pagina waar Protector zijn ronde doet en niets vindt. ZYGO groeide dat jaar ook zelf, van zeven naar zestien bureaus. Daarom kwam ook employer branding in het plan, van de vacaturepagina's tot posts om nieuwe collega's te verwelkomen.
+Na de lancering groeide de site telkens als het bedrijf een nieuwe pagina nodig had, zoals een pagina voor investeerders. Onderweg werkten we ze ook verder af, met onder meer een eigen cookiebanner, eigen formulieren en een 404-pagina waar Protector zijn ronde doet en niets vindt. ZYGO groeide dat jaar ook zelf, van zeven naar zestien werkplekken. Daarom kwam ook employer branding in het plan, van de vacaturepagina's tot posts om nieuwe collega's te verwelkomen.
 
 <figure class="case-media">
   <video src="/cases/zygo/protector-patrol.mp4" poster="/cases/zygo/protector-patrol-poster.jpg" width="720" height="720" autoplay muted loop playsinline preload="metadata" aria-label="Animatie van Protector, de vierpotige bewakingsrobot van ZYGO, tijdens een ronde"></video>

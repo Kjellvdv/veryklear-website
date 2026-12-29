@@ -17,7 +17,7 @@ mail_subject: Very Klear Studio
 hero:
   label: Studio
   title_html: Schrijf zelf je blogartikels, en begin nooit meer van een leeg blad.
-  lead: Je vertelt Studio één keer wie je klanten zijn en hoe je klinkt. Daarna stelt het onderwerpen voor en schrijft het telkens een eerste versie. Jij past aan en beslist wat er online gaat.
+  lead: Studio is onze AI-tool voor blogartikels. Je vertelt één keer wie je klanten zijn en hoe je klinkt. Daarna stelt Studio onderwerpen voor en schrijft het telkens een eerste versie. Jij past aan en beslist wat er online gaat.
   button_primary: Mail ons voor meer info
   button_secondary: Bekijk hoe het werkt
   secondary: steps
@@ -62,7 +62,7 @@ fit:
   no:
   - je het schrijven liever uit handen geeft, want daarvoor is er In-house
   - je eerst nog wil uitzoeken waarom klanten voor jou kiezen, want daarvoor is er de Sprint
-  - je klantverhalen of websitepagina's zoekt, want Studio schrijft voorlopig enkel blogartikels
+  - je posts voor LinkedIn, klantverhalen of websitepagina's zoekt, want Studio schrijft voorlopig enkel blogartikels
 
 faq:
   title: Vragen over Studio
@@ -75,8 +75,6 @@ faq:
     a: In het Nederlands en het Engels, zowel het programma als de teksten.
   - q: Zet Studio de artikels ook op mijn website?
     a: Nee, dat doe je zelf. Is een tekst klaar, dan haal je hem uit Studio en zet je hem op je eigen site.
-  - q: Kan ik het al gebruiken?
-    a: Voorlopig kan niet iedereen erbij, want we testen het nog. Stuur ons een mail met wat je bedrijf doet en wat je wil schrijven, dan bekijken we samen wat er kan.
 
 cta:
   heading: Wil je zelf aan de slag?

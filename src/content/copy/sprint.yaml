@@ -2,7 +2,8 @@
 # Scope and price: ~/brands/very-klear/gtm/products.yml (tiers, dwy), agreed 2026-12-23.
 # How long it takes is only said in the FAQ here and in the comparison on /in-house: one to two
 # months, depending on the feedback. We make the customer calls ourselves (Kjell, 2026-12-29).
-# "Werkwijze" is the word here for what we call a workflow internally.
+# "Stappenplan" is the word here for what we call a workflow internally ("werkwijze" had
+# to be explained, reader panel 2026-12-29).
 # Change the text after the colon, keep the indentation. Fields ending in _html
 # may contain <br> (line break). No bold in titles.
 
@@ -38,8 +39,8 @@ steps:
     text: Met hun antwoorden maken we een duidelijk beeld van je ideale klant, van wat je die belooft en van wat jou onderscheidt van de concurrentie. Dat heet je positionering. Jij leest mee en stuurt bij.
   - title: We leren het aan je AI-tool
     text: Je positionering, je toon en je beste teksten komen in de tool die je team al gebruikt, zoals ChatGPT, Claude of Copilot. Zo moet niemand nog telkens opnieuw uitleggen wie jullie zijn.
-  - title: We leggen twee werkwijzen vast
-    text: Een werkwijze is een vast stappenplan voor een tekst die vaak terugkomt, zoals een blogartikel of een klantverhaal. Met die twee werkwijzen schrijft je team samen met ons de eerste teksten, vier in totaal, en wij lezen ze na.
+  - title: We leggen twee stappenplannen vast
+    text: Voor twee soorten teksten die vaak terugkomen, zoals een blogartikel en een klantverhaal, leggen we elke stap vast. Zo schrijft je team samen met ons de eerste teksten, vier in totaal, en wij lezen ze na.
   - title: Je team neemt het over
     text: We geven je team een halve dag opleiding. Loopt er daarna iemand vast, dan mag die ons nog een maand lang alles vragen.
 

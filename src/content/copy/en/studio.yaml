@@ -14,7 +14,7 @@ mail_subject: Very Klear Studio
 hero:
   label: Studio
   title_html: Write your own blog posts, and never start from a blank page again.
-  lead: You tell Studio once who your customers are and how you sound. After that, it suggests topics and writes a first draft each time. You make the changes and decide what gets published.
+  lead: Studio is our AI tool for blog posts. You tell it once who your customers are and how you sound. After that, it suggests topics and writes a first draft each time. You make the changes and decide what gets published.
   button_primary: Email us for more info
   button_secondary: See how it works
   secondary: steps
@@ -58,7 +58,7 @@ fit:
   no:
   - you'd rather hand over the writing, because that's what In-house is for
   - you still need to find out why customers choose you, because that's what a Sprint is for
-  - you need case studies or website pages, because Studio only writes blog posts for now
+  - you need LinkedIn posts, case studies or website pages, because Studio only writes blog posts for now
 
 faq:
   title: Questions about Studio
@@ -71,8 +71,6 @@ faq:
     a: English and Dutch, for both the tool and the posts.
   - q: Does Studio publish the posts on my website?
     a: No, you do that yourself. Once a post is finished, you take it out of Studio and put it on your own site.
-  - q: Can I use it already?
-    a: Not everyone can join yet, because we're still testing it. Send us an email about what your company does and what you'd like to write, and we'll see together what's possible.
 
 cta:
   heading: Want to write it yourself?
