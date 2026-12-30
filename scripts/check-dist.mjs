@@ -1,7 +1,7 @@
 // Checks the built site in dist/ for mistakes a build doesn't catch. Run after a build:
 //   npm run check:dist
 // Fails on: an internal link or anchor that goes nowhere or to a retired URL, a missing
-// share image, a language pair that doesn't point back, a missing or repeated title, a
+// picture, video, poster, script or drawing map (data-ink), a missing share image, a language pair that doesn't point back, a missing or repeated title, a
 // missing description, a sitemap entry without a page, and leftover notes in the text.
 // Added 2026-12-29, after a link on /in-house had pointed at a 404 on the live site.
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
@@ -56,6 +56,14 @@ for (const [path, html] of pages) {
     if (target in REDIRECTS) report(path, `link to the retired ${target}`);
     else if (!pages.has(target) && !existsSync(join(DIST, target))) report(path, `link to ${target}, which doesn't exist`);
     else if (anchor && pages.has(target) && !pages.get(target).includes(`id="${anchor}"`)) report(path, `link to ${target}#${anchor}, but that spot doesn't exist`);
+  }
+
+  for (const name of ['img', 'video', 'source', 'script', 'figure']) for (const tag of tags(html, name)) {
+    for (const key of ['src', 'poster', 'data-ink']) {
+      const file = attr(tag, key);
+      if (file?.startsWith('/') && !existsSync(join(DIST, decodeURI(file)))) report(path, `${name} ${key} ${file} doesn't exist`);
+    }
+    if (name === 'video' && !attr(tag, 'aria-label')) report(path, `video without a description: ${attr(tag, 'src')}`);
   }
 
   for (const note of ['[Check:', 'TODO', 'lorem ipsum', '>undefined<', '[object Object]']) if (html.includes(note)) report(path, `leftover "${note}"`);

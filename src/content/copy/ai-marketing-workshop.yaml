@@ -26,13 +26,69 @@ hero:
   button_secondary: Eerst kennismaken
   secondary: booking
 
+# A list to tick, with advice under it (Kjell, 2026-12-30). The points of the ticked items add
+# up, and the last advice whose `from` is reached shows. Every wish counts for 1, except
+# automating several tasks: that counts for 5, because the workshop builds one workflow. It
+# leans towards a Sprint without deciding it alone. Always an even number of statements.
+# How it adds up: src/components/Checklist.astro.
+#                     without automating    with automating
+#   one day           1 to 4 ticks          -
+#   one or two days   5 or 6 ticks          1 or 2 ticks
+#   a Sprint          7 ticks               3 to 7 ticks
+#   Sprint/In-house   -                     all 8
 when:
-  title: Herkenbaar?
+  title: Wat wil je met AI bereiken?
+  hint: Vink aan wat je wil, dan zie je waar je het best mee begint.
   items:
-  - Je gebruikt ChatGPT, Gemini of Claude, maar elke keer leg je opnieuw uit wie je bent.
-  - Wat eruit komt, klinkt als iedereen en ziet er ook zo uit.
-  - Een tekst of flyer uit AI vraagt je daarna toch nog een uur bijsturen.
-  - Je volgde al eens een opleiding, maar thuis lukt het niet meer zoals in de les.
+  - text: Je wil leren wat AI voor je marketing kan doen.
+    points: 1
+  - text: Je wil een dashboard dat toont wat je marketing opbrengt.
+    points: 1
+  - text: Je wil teksten uit AI die klinken als jouw bedrijf.
+    points: 1
+  - text: Je wil meerdere marketingtaken automatiseren.
+    points: 5
+  - text: Je wil dat je hele team op dezelfde manier met AI werkt.
+    points: 1
+  - text: Je wil minder tijd steken in je nieuwsbrief of je blog.
+    points: 1
+  - text: Je wil sneller materiaal maken voor je verkoopgesprekken.
+    points: 1
+  - text: Je wil van je beste projecten een klantverhaal maken.
+    points: 1
+  # Say what a Sprint and In-house are and what they cost. Prices are also on the home page and the service pages, so change them
+  # everywhere. The two-day workshop is the exception: 2.400 EUR, a month of questions included,
+  # and it exists only here. Don't add it to the price block, the FAQ or the home page (Kjell,
+  # 2026-12-30).
+  # Here a Sprint is a short period of working closely together: no customer calls and no number
+  # of workflows in these texts (Kjell, 2026-12-30). The Sprint page explains the rest.
+  # href: 'action' is the page's main button (a mail), 'booking' the booking page.
+  advice:
+  - from: 1
+    text: Dan begin je het best met de workshop. Op één dag zetten we je AI-tool samen op en bouwen we je eerste workflow, bijvoorbeeld voor je nieuwsbrief of een klantverhaal. Daarna mag je ons nog een maand lang alles vragen.
+    button: Vraag een datum aan
+    href: action
+  - from: 5
+    text: Daar hebben we een of twee dagen voor nodig, afhankelijk van hoe ver je wil gaan. De eerste dag zetten we je AI-tool op en bouwen we je eerste workflow, en met een tweede dag is er tijd voor meer. Eén dag kost €1.400 en twee dagen €2.400, excl. btw. Daarna mag je ons nog een maand lang alles vragen.
+    button: Bespreek het met ons
+    href: booking
+    second:
+      text: Of vraag meteen een datum aan
+      href: action
+  - from: 7
+    text: Daar is meer tijd voor nodig dan een workshop, dus misschien past een Sprint beter. Dan werken we een tot twee maanden nauw samen met jou en je team, tot jullie er zelf mee verder kunnen. Dat kost €8.000 excl. btw.
+    button: Meer over Sprint
+    href: /sprint
+    second:
+      text: Of begin met de workshop
+      href: action
+  - from: 12
+    text: Zoveel plannen kan je op twee manieren aanpakken. In een Sprint werken we een tot twee maanden nauw samen, en daarna bouwt je team zelf verder. Dat kost €8.000. Bij In-house werken we elke week een tot drie dagen mee, vanaf €3.000 per maand. Prijzen excl. btw, en we bekijken graag samen wat bij je past.
+    button: Plan een strategiesessie
+    href: booking
+    second:
+      text: Of vergelijk ze eerst zelf
+      href: /in-house#vergelijking
 
 # Done with you vs a classic workshop (Kjell, 2026-11-16).
 difference:
@@ -43,7 +99,7 @@ included:
   title: Wat heb je na één dag?
   items:
   - title: Je merk staat vast in je tool
-    text: Je krijgt een project in ChatGPT, Claude of Gemini met je verhaal, je schrijfstijl, je huisstijl en je beste voorbeelden erin. Zo hoef je niet telkens opnieuw uit te leggen wie je bent.
+    text: Je krijgt een vaste plek in ChatGPT, Claude, Gemini of Copilot met je verhaal, je schrijfstijl, je huisstijl en je beste voorbeelden erin. Zo hoef je niet telkens opnieuw uit te leggen wie je bent.
   - title: Je eerste workflow werkt
     text: 'Je kiest één taak die vaak terugkomt, zoals je nieuwsbrief, een klantverhaal of een blogartikel. Daar schrijven we de vaste stappen voor uit: wat jij aanlevert, wat de tool ermee doet en waar jij nakijkt. Aan het einde heb je een tekst die klaar is om na te lezen.'
   - title: Je bouwt zelf verder
@@ -77,7 +133,7 @@ fit:
   - je AI al gebruikt of wil gebruiken voor je marketing
   - je wil dat alles klinkt en eruitziet als jouw bedrijf
   - je liever één dag goed investeert dan maanden zelf zoekt
-  - je een betalend abonnement hebt op Claude, Gemini of ChatGPT, of er een wil nemen
+  - je een betalend abonnement hebt op Claude, Gemini, ChatGPT of Copilot, of er een wil nemen
   no_title: Past niet als
   no:
   - je een opleiding AI-geletterdheid zoekt voor een grote groep, want daarvoor werken we met een partner
@@ -96,7 +152,7 @@ faq:
   title: Vragen over de AI-marketingworkshop
   items:
   - q: Welke AI-tool heb ik nodig?
-    a: Claude, Gemini of ChatGPT, met een betalend abonnement. Heb je er nog geen, dan helpen we je kiezen voor de dag.
+    a: Claude, Gemini, ChatGPT of Copilot, met een betalend abonnement. Heb je er nog geen, dan helpen we je kiezen voor de dag.
   - q: Welke workflow bouwen we?
     a: Die kies je zelf. Een taak die elke week of elke maand terugkomt, werkt het best, want daar heb je er meteen iets aan. Twijfel je tussen een paar, dan kiezen we samen voor de dag.
   - q: Wat is het verschil met een Sprint?

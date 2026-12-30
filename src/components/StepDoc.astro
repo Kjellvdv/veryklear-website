@@ -1,0 +1,54 @@
+---
+// The document next to each of the five steps on the home page: what that step gives you.
+// Copy: method.steps[].doc in home.yaml and en/home.yaml. Always an invented example,
+// and `label` says so.
+//
+// kind: quotes (customer calls), sheet (label and value rows), draft (paragraphs with their
+// source), review (paragraphs with a remark), answer (a question and the page that answers it).
+// In the texts, ==words== get a red highlight and ~~words~~ a red strike.
+const { doc } = Astro.props;
+const esc = (s = '') => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const mark = (s) => esc(s).replace(/==(.+?)==/g, '<mark>$1</mark>').replace(/~~(.+?)~~/g, '<del>$1</del>');
+---
+
+<div class={`doc doc-${doc.kind}`}>
+  <p class="doc-label">{doc.label}</p>
+  {doc.kind === 'answer' && <p class="doc-ask">{doc.question}</p>}
+  <div class={doc.kind === 'answer' ? 'doc-page' : undefined}>
+    <p class="doc-title">{doc.title}</p>
+    {doc.kind === 'quotes' && doc.items.map((q) => <blockquote set:html={mark(q)} />)}
+    {doc.kind === 'sheet' && (
+      <dl>{doc.items.map((r) => <div><dt>{r.label}</dt><dd set:html={mark(r.text)} /></div>)}</dl>
+    )}
+    {['draft', 'review', 'answer'].includes(doc.kind) && doc.items.map((p) => (
+      <div class="doc-par">
+        <p set:html={mark(p.text)} />
+        {p.source && <span class="doc-source">{p.source}</span>}
+        {p.note && <p class="doc-note">{p.note}</p>}
+      </div>
+    ))}
+  </div>
+  {doc.sum && <p class="doc-sum">{doc.sum}</p>}
+</div>
+
+<style is:global>
+  .doc{background:#fff;color:var(--ink);border-radius:var(--radius-card);padding:26px 28px;font-size:.97rem;line-height:1.5}
+  .doc-label{font-size:.82rem;color:var(--muted)}
+  .doc-title{margin-top:4px;font-size:1.12rem;font-weight:800;line-height:1.3;text-wrap:balance}
+  .doc blockquote{margin:10px 0 0;padding:11px 14px;background:var(--card);border:1px solid var(--line);border-radius:10px;font-weight:500}
+  .doc dl{margin:12px 0 0}
+  .doc dl div{display:grid;grid-template-columns:98px 1fr;gap:14px;padding:10px 0;border-top:1px solid var(--line)}
+  .doc dl div:last-child{padding-bottom:0}
+  .doc dt,.doc-source{color:var(--red-deep);font-weight:700;font-size:.88rem;line-height:1.7}
+  .doc dd{margin:0;font-weight:500}
+  .doc-par{display:grid;grid-template-columns:1fr auto;gap:0 14px;margin-top:12px}
+  .doc-note{grid-column:1/-1;color:var(--red-deep);font-weight:600;font-size:.88rem}
+  .doc-sum{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-weight:700}
+  .doc-ask{margin-top:10px;padding:11px 18px;border:1px solid var(--line);border-radius:9999px;font-weight:500}
+  .doc-page{margin-top:0}
+  .doc-answer .doc-page{margin-top:12px;padding:16px 18px 18px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+  .doc mark{color:inherit;background:linear-gradient(#f9ccd3,#f9ccd3) no-repeat 0 0/100% 100%;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+  .doc del{color:var(--muted);text-decoration:none;background:linear-gradient(var(--red-deep),var(--red-deep)) no-repeat 0 58%/100% 2px}
+  .doc mark,.doc del{transition:background-size .7s ease-out .45s}
+  @media (max-width:560px){.doc{padding:22px 20px}.doc-par{grid-template-columns:1fr}.doc-source{grid-column:1/-1}.doc dl div{grid-template-columns:86px 1fr}}
+</style>

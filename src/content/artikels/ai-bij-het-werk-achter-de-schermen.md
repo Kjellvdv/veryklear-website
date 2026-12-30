@@ -33,6 +33,11 @@ Als alles gelukt is, doe je het volgende keer opnieuw zo. Moet je niet meer bijs
 
 Wil je nog enige controle, vraag dan om op het einde een mailtje of Slack bericht te krijgen met een overzicht. Of zet een tweede taak op die maandelijks het werk evalueert en je op eventuele onduidelijkheden of fouten wijst.
 
+<figure class="explainer">
+  <video src="/artikels/video/in-week-3-komt-er-niets.mp4" poster="/artikels/video/in-week-3-komt-er-niets.jpg" width="840" height="1050" muted loop playsinline controls preload="none" aria-label="Animatie: waarom je altijd een bericht vraagt, ook als er niets te melden valt"></video>
+  <figcaption>Vraag altijd een bericht, ook als er niets te melden valt.</figcaption>
+</figure>
+
 ## Hoe vang je een fout op voor ze schade doet?
 
 Administratief werk kan pijnlijk fout lopen. Daarom stel ik voor om bovenstaande stappen te volgen. Er moet volgens mij altijd eerst een 'human in the loop' zijn.

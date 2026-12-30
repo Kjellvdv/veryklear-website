@@ -6,6 +6,8 @@ import Base from '../layouts/Base.astro';
 import Hero from './Hero.astro';
 import Faq from './Faq.astro';
 import CtaFinal from './CtaFinal.astro';
+import LogoOpening from './LogoOpening.astro';
+import StepDoc from './StepDoc.astro';
 import { getCopy } from '../lib/copy.js';
 
 const { lang = 'nl' } = Astro.props;
@@ -21,6 +23,11 @@ const ids = en
 ---
 
 <Base title={c.meta.title} description={c.meta.description} path={en ? '/en' : '/'} lang={lang} alternates={{ nl: '/', en: '/en' }}>
+  <script is:inline src="/opening.js" slot="head"></script>
+  <LogoOpening />
+
+  {/* Everything the red thread runs through. How it finds its way: src/scripts/thread.js. */}
+  <div class="threaded" data-thread>
   <Hero title={c.hero.title_html} lead={c.hero.lead} label={c.hero.label}>
     <a class="btn btn-white" href={booking}>{c.hero.button_primary}</a>
     <a class="btn btn-ghost-white" href={`#${ids.method}`}>{c.hero.button_secondary}</a>
@@ -37,7 +44,7 @@ const ids = en
           <h3 class="h-card">{c.audience.now.title}</h3>
           <p class="muted">{c.audience.now.body}</p>
         </div>
-        <div class="card card-tint">
+        <div class="card card-tint" data-thread-ring>
           <h3 class="h-card">{c.audience.later.title}</h3>
           <p>{c.audience.later.body}</p>
         </div>
@@ -52,20 +59,26 @@ const ids = en
         <h2 class="h-section">{c.method.title}</h2>
         <p>{c.method.body}</p>
       </div>
-      <ol class="method-steps">
+      {/* Each step with what it gives you next to it, left and right in turn. */}
+      <ol class="method-steps" data-thread-steps>
         {c.method.steps.map((s, i) => (
           <li>
-            <span class="step-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-            <h3 class="h-card">{s.title}</h3>
-            <p class="benefit">{s.benefit}</p>
-            <p class="how">{s.body}</p>
+            <div class="step-text">
+              <span class="thread-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+              <div>
+                <h3 class="h-card">{s.title}</h3>
+                <p class="benefit">{s.benefit}</p>
+                <p class="how">{s.body}</p>
+              </div>
+            </div>
+            <StepDoc doc={s.doc} />
           </li>
         ))}
       </ol>
     </div>
   </section>
 
-  <section class="block">
+  <section class="block" data-lane>
     <div class="wrap">
       <div class="s-head types-head">
         <h2 class="h-section">{c.content_types.title}</h2>
@@ -79,7 +92,7 @@ const ids = en
     </div>
   </section>
 
-  <section class="block" style="padding-top:0">
+  <section class="block" style="padding-top:0" data-lane>
     <div class="wrap">
       <div class="s-head" id={ids.tiers} style="scroll-margin-top:32px"><h2 class="h-section">{c.tiers.title}</h2></div>
       <div class={c.tiers.items.length === 3 ? 'grid-3 even-3' : 'grid-2'}>
@@ -107,7 +120,7 @@ const ids = en
     </div>
   </section>
 
-  <section class="block" style="padding-top:0">
+  <section class="block" style="padding-top:0" data-lane>
     <div class="wrap">
       <div class="s-head" id={ids.cases} style="scroll-margin-top:32px"><h2 class="h-section">{c.cases.title}</h2></div>
       <div class="grid-2">
@@ -122,7 +135,7 @@ const ids = en
     </div>
   </section>
 
-  <section class="block" style="padding-top:0">
+  <section class="block" style="padding-top:0" data-lane>
     <div class="wrap">
       <div class="s-head"><h2 class="h-section">{c.why.title}</h2></div>
       <div class="grid-3 even-3">
@@ -133,7 +146,7 @@ const ids = en
     </div>
   </section>
 
-  <section class="block" style="padding-top:0">
+  <section class="block" style="padding-top:0" data-lane>
     <div class="wrap faq-layout">
       <div class="s-head" style="margin-bottom:0">
         <h2 class="h-section">{c.faq.title}</h2>
@@ -143,8 +156,16 @@ const ids = en
     </div>
   </section>
 
-  <CtaFinal copy={c.cta} lang={lang} />
+  <CtaFinal copy={c.cta} lang={lang} thread />
+
+  <svg class="thread" aria-hidden="true" focusable="false"><defs><linearGradient id="thread-red" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="0" y2="1"></linearGradient></defs></svg>
+  <svg class="thread-top" aria-hidden="true" focusable="false"><defs><clipPath id="thread-card"><rect rx="12" /></clipPath></defs></svg>
+  </div>
 </Base>
+
+<script>
+  import '../scripts/thread.js';
+</script>
 
 <style>
   .audience{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
@@ -153,11 +174,38 @@ const ids = en
 
   .method-head{display:grid;grid-template-columns:1fr 1.25fr;gap:24px 56px;align-items:start;margin-bottom:56px}
   .method-head p{font-size:1.08rem;line-height:1.65;color:rgba(255,255,255,.82)}
-  .method-steps{list-style:none;margin:0;padding:0;border-bottom:1px solid #2b2b2b}
-  /* Tops line up, not baselines: the number is much bigger than the text beside it. */
-  .method-steps li{display:grid;grid-template-columns:76px 176px 1fr 1.6fr;gap:32px;align-items:start;padding:30px 0;border-top:1px solid #2b2b2b}
-  .benefit{font-weight:600;line-height:1.5}
-  .how{font-size:.95rem;line-height:1.6;color:rgba(255,255,255,.72);text-wrap:pretty}
+  .method-steps{list-style:none;margin:0;padding:0;display:grid;gap:76px}
+  .method-steps li{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .method-steps li:nth-child(even) .step-text{order:2}
+  .step-text{display:grid;grid-template-columns:64px 1fr;gap:22px;align-self:start}
+  .thread-num{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--red-deep);border:2px solid var(--red-light);font-size:1.25rem;font-weight:600;font-variant-numeric:tabular-nums}
+  .step-text .h-card{font-size:1.5rem;line-height:1.2;margin-top:16px}
+  .benefit{margin-top:14px;font-weight:600;line-height:1.5}
+  .how{margin-top:10px;font-size:.97rem;line-height:1.6;color:rgba(255,255,255,.76);text-wrap:pretty}
+
+  /* The thread. Section backgrounds sit at the bottom, then the line, then the content
+     (.wrap is z-index 1), so it can pass behind a card but never over a word. */
+  .threaded{position:relative;isolation:isolate}
+  .threaded > :global(section.block-dark){z-index:auto}
+  .threaded > :global(section.block::after){display:none!important}
+  .thread,.thread-top{position:absolute;inset:0;width:100%;height:100%;max-width:none;pointer-events:none;z-index:0;fill:none;stroke:url(#thread-red);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+  /* On the red card it takes the pink of the tint, the red's counterpart (Kjell, 2026-12-30). */
+  .thread-top{z-index:2;stroke:var(--red-tint);clip-path:url(#thread-card)}
+  /* Room for the ring around the second card. */
+  .now-later{gap:46px}
+  .threaded :global([data-thread-end]){transition:transform .5s cubic-bezier(.3,1.8,.5,1),background .15s}
+  .threaded :global([data-thread-end].is-lit){transform:scale(1.04)}
+
+  /* A step waits for the line. Without the script everything is simply there. */
+  @media (prefers-reduced-motion:no-preference){
+    .has-thread .thread-num{transition:background .35s,color .35s,border-color .35s,transform .55s cubic-bezier(.3,1.8,.5,1)}
+    .has-thread li:not(.is-lit) .thread-num{background:#1c1c1c;border-color:#3a3a3a;color:#8a8a8a;transform:scale(.86)}
+    .has-thread li > :global(.doc){transition:opacity .5s ease-out,transform .7s cubic-bezier(.16,1,.3,1)}
+    .has-thread li:not(.is-lit) > :global(.doc){opacity:.13;transform:translateY(34px) rotate(1.6deg)}
+    .has-thread li:nth-child(even):not(.is-lit) > :global(.doc){transform:translateY(34px) rotate(-1.6deg)}
+    .has-thread li:not(.is-lit) :global(.doc mark){background-size:0 100%}
+    .has-thread li:not(.is-lit) :global(.doc del){background-size:0 2px}
+  }
 
   /* Wide enough for the title and the intro to stay on one line each. */
   .types-head{max-width:none}
@@ -185,10 +233,14 @@ const ids = en
     .even-3,.audience,.method-head{grid-template-columns:1fr}
     .audience{gap:36px}
     .method-head{margin-bottom:40px}
-    .method-steps li{grid-template-columns:64px 1fr;gap:10px 16px;padding:26px 0}
-    .benefit,.how{grid-column:2}
-  }
-  @media (max-width:560px){
-    .benefit,.how{grid-column:1/-1}
+    .method-steps{gap:60px}
+    .method-steps li{grid-template-columns:minmax(0,1fr);gap:26px}
+    /* The numbers keep changing sides, so the line does too. */
+    .method-steps li:nth-child(even) .step-text{order:0;grid-template-columns:1fr 56px}
+    .method-steps li:nth-child(even) .thread-num{order:2}
+    .step-text{grid-template-columns:56px 1fr;gap:18px}
+    .thread-num{width:56px;height:56px}
+    .step-text .h-card{margin-top:13px}
+    .thread,.thread-top{stroke-width:4}
   }
 </style>

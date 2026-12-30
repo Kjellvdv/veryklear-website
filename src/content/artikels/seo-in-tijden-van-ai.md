@@ -48,4 +48,9 @@ Ik nam zelf de proef op de som. Toen ik zocht op "boekhoudkantoor ieper", kreeg 
 
 Ook bij AI heb je dan minder concurrentie. Zet dus op je website wat je doet, voor wie en in welke regio. Komt daar nog een vermelding in een lijst bij, enkele posts op sociale media en een artikel in de krant, dan sta je volgens mij al een flink stuk voor op de meeste kantoren in je streek.
 
+<figure class="explainer">
+  <video src="/artikels/video/een-vraag-een-pagina.mp4" poster="/artikels/video/een-vraag-een-pagina.jpg" width="840" height="1050" muted loop playsinline controls preload="none" aria-label="Animatie: van een lijst met diensten naar een pagina die op één vraag antwoordt"></video>
+  <figcaption>Van een lijstje met diensten naar een pagina die op één vraag antwoordt.</figcaption>
+</figure>
+
 Hoe wij zoiets aanpakken, lees je bij [onze aanpak](/#aanpak).

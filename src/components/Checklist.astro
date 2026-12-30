@@ -1,0 +1,60 @@
+---
+// A list to tick, with advice under it (Kjell, 2026-12-30). ServicePage shows it in place of
+// the plain `when` block as soon as a copy file has `when.advice`.
+//
+// Copy: when.items: [{ text, points }] and when.advice: [{ from, text, button, href, second }],
+// lowest `from` first. The points of the ticked items add up, and the last advice whose
+// `from` is reached shows. `second` is an optional smaller link, { text, href }.
+// The ticks stay on the page: nothing is stored or sent (src/scripts/checklist.js).
+const { copy, action, booking } = Astro.props;
+const { hint, items, advice } = copy;
+const link = (to) => (to === 'action' ? action : to === 'booking' ? booking : to);
+if (items.length % 2) throw new Error('Checklist: an odd number of statements leaves a hole in the grid');
+---
+
+<div data-checklist>
+  <div class="ticks">
+    {items.map((i) => (
+      <label><input type="checkbox" autocomplete="off" data-points={i.points} /><span>{i.text}</span></label>
+    ))}
+  </div>
+  <div class="advice" aria-live="polite">
+    <p data-from="0">{hint}</p>
+    {advice.map((a) => (
+      <div data-from={a.from} class="off">
+        <p>{a.text}</p>
+        <span class="go">
+          <a class="btn btn-red" href={link(a.href)}>{a.button}</a>
+          {a.second && <a class="second" href={link(a.second.href)}>{a.second.text}</a>}
+        </span>
+      </div>
+    ))}
+  </div>
+</div>
+
+<script>
+  import '../scripts/checklist.js';
+</script>
+
+<style>
+  .ticks{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px}
+  .ticks label{display:flex;gap:14px;align-items:flex-start;padding:15px 18px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);font-weight:600;font-size:.97rem;line-height:1.45;cursor:pointer;transition:background .2s,border-color .2s}
+  .ticks label:hover{border-color:#b9b6b1}
+  .ticks label:has(:checked){background:var(--red-tint);border-color:var(--red-light)}
+  .ticks label:has(:focus-visible){outline:3px solid var(--red-light);outline-offset:2px}
+  .ticks input{appearance:none;flex:none;width:24px;height:24px;margin:0;border:1.5px solid #85827d;border-radius:7px;background:#fff;cursor:pointer;outline:none}
+  .ticks input:checked{border-color:var(--red-deep);background:var(--red-deep) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E")}
+  .advice{margin-top:14px;display:grid;align-items:center;background:var(--ink);color:#fff;border-radius:var(--radius-sm);padding:22px 26px}
+  /* On a wide screen the answers share one cell: the box is as tall as the longest, so the
+     page doesn't jump at a tick. On a phone it would be mostly empty, so there it grows. */
+  @media (min-width:701px){.advice > *{grid-area:1/1}.advice > .off{visibility:hidden}}
+  @media (max-width:700px){.advice > .off{display:none!important}}
+  .advice div{display:flex;gap:16px 28px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+  .go{display:grid;gap:10px;justify-items:center}
+  .second{color:rgba(255,255,255,.8);font-size:.9rem;text-underline-offset:3px}
+  .second:hover{color:#fff}
+  .advice p{flex:1 1 300px;max-width:62ch;font-size:1.05rem;font-weight:500;line-height:1.5;text-wrap:pretty}
+  /* Without scripts there is no advice, so it stays the plain list it used to be. */
+  @media (scripting:none){.advice,.ticks input{display:none}.ticks label{cursor:auto}}
+  @media (max-width:700px){.ticks{grid-template-columns:minmax(0,1fr)}.advice{padding:20px}.go{justify-items:start}}
+</style>

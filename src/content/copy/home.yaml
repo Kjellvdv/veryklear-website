@@ -55,6 +55,8 @@ method:
     dat niemand nagelezen heeft.
   # Rewritten for readers who don't know marketing (Kjell, 2026-12-29): say what
   # happens and why, and never suggest they don't know their own customers.
+  # `doc` is the document next to the step: an invented accountancy office, and its label says so.
+  # ==words== get a highlight, ~~words~~ a red strike. Kinds: see src/components/StepDoc.astro.
   steps:
   - title: Positionering
     benefit: Je weet waarom klanten voor jou kiezen en niet voor een concurrent.
@@ -62,24 +64,69 @@ method:
       We bellen een paar van je beste klanten en vragen waarom ze met jou werken.
       Zo krijg je een duidelijk beeld van je ideale klant, van wat je die
       belooft en van wat jou onderscheidt van de concurrentie.
+    doc:
+      kind: quotes
+      label: "Voorbeeld: een boekhoudkantoor"
+      title: Drie gesprekken met klanten
+      items:
+      - '"Ze ==bellen mij== voor ik zelf zie dat er iets niet klopt."'
+      - '"==Elk kwartaal aan de telefoon==, dat had ik bij mijn vorige boekhouder niet."'
+      - '"Ik ==hoor het van hen==, en niet van de belastingen."'
+      sum: "Wat terugkomt: ze bellen voor er een probleem is."
   - title: Vastleggen
     benefit: Iedereen in je team vertelt hetzelfde verhaal, en AI ook.
     body: >-
       Wat je klanten vertellen, zetten we op papier, samen met hoe jij klinkt en
       een paar van je beste teksten als voorbeeld. Je team kan daarop terugvallen
       als het iets schrijft, en je kan het ook aan ChatGPT of Copilot geven.
+    doc:
+      kind: sheet
+      label: "Voorbeeld: een boekhoudkantoor"
+      title: Je verhaal op één pagina
+      items:
+      - label: Voor wie
+        text: Zaakvoerders van groeiende kmo's
+      - label: Belofte
+        text: We bellen je voor er een probleem is.
+      - label: Toon
+        text: Gewoon en kort, met je en jij
+      - label: Voorbeeld
+        text: De mail over de btw-aangifte die klanten doorstuurden
+      - label: Niet zeggen
+        text: ~~ontzorgen~~, ~~totaalaanpak~~, ~~op maat~~
   - title: Schrijven
-    benefit: De eerste versie gaat al over jouw bedrijf, en niet over eender welk.
+    benefit: De eerste versie gaat al over jouw bedrijf, en niet over eender welk bedrijf.
     body: >-
       Vraag je ChatGPT zomaar een tekst, dan krijg je iets wat bij elk bedrijf
       kan passen. Daarom geven wij eerst mee wat er over jouw bedrijf op papier
       staat. Pas daarna schrijft AI een eerste versie van je blogartikel, je
       klantverhaal of je presentatie.
+    doc:
+      kind: draft
+      label: "Voorbeeld: eerste versie, geschreven door AI"
+      title: Wat doet een boekhouder als je cijfers tegenvallen?
+      items:
+      - text: Een goede boekhouder belt je voor je het zelf merkt. Zo heb je nog tijd om iets te veranderen.
+        source: Gesprek 1
+      - text: Daarom overlopen we elke maand samen je cijfers, ook als alles goed gaat.
+        source: Gesprek 2
+      - text: Wij zijn dé partner voor elke ondernemer.
+      sum: Bij de laatste zin staat geen bron, en dat valt op bij het nalezen.
   - title: Nalezen
     benefit: Je weet dat elke tekst past bij jouw bedrijf.
     body: >-
       We lezen elke tekst na. Eerst kijken we of die past bij je positionering en
       je toon, en daarna of elke bewering klopt met de bron.
+    doc:
+      kind: review
+      label: "Voorbeeld: dezelfde tekst, nagelezen"
+      title: Wat doet een boekhouder als je cijfers tegenvallen?
+      items:
+      - text: Een goede boekhouder belt je voor je het zelf merkt. Zo heb je nog tijd om iets te veranderen.
+      - text: Daarom overlopen we ~~elke maand~~ ==elk kwartaal== samen je cijfers, ook als alles goed gaat.
+        note: "De klant zei: elk kwartaal."
+      - text: ~~Wij zijn dé partner voor elke ondernemer.~~
+        note: Past niet bij je toon, dus dit gaat eruit.
   - title: Gevonden worden
     # No promise about results in Google or in AI answers.
     benefit: Wie iets opzoekt in Google of het aan ChatGPT vraagt, vindt bij jou een duidelijk antwoord.
@@ -88,6 +135,15 @@ method:
       kan leveren. We schrijven pagina's die op zulke vragen antwoorden, met
       overal dezelfde informatie over je bedrijf. Dat helpt Google en AI-tools om
       te begrijpen wie je bent en wat je doet.
+    doc:
+      kind: answer
+      label: "Voorbeeld: iemand zoekt, en vindt jouw website"
+      question: Wat doet een boekhouder als je cijfers tegenvallen?
+      title: Wat doet een boekhouder als je cijfers tegenvallen?
+      items:
+      - text: ==Een goede boekhouder belt je voor je het zelf merkt.== Zo heb je nog tijd om iets te veranderen.
+      - text: Daarom overlopen we elk kwartaal samen je cijfers, ook als alles goed gaat.
+      sum: De vraag van je klant is de titel, en het antwoord staat er meteen onder.
 
 # "Sales enablement" is named here once. No posts for social media in this list.
 content_types:

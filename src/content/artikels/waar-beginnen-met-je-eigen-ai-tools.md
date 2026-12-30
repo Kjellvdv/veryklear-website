@@ -42,6 +42,11 @@ De eerste versie staat zelden helemaal op punt. Dat is normaal. Bepaalde details
 
 Door wekelijks te controleren of alles klopt en die details bij te sturen, krijg je ook telkens meer vertrouwen in wat je gebouwd hebt. Na een paar weken zonder aanpassingen, kan je het (zo goed als) volledig loslaten en hoef je zelfs niet meer na te lezen.
 
+<figure class="explainer">
+  <video src="/artikels/video/wanneer-stop-je-met-nakijken.mp4" poster="/artikels/video/wanneer-stop-je-met-nakijken.jpg" width="840" height="1050" muted loop playsinline controls preload="none" aria-label="Animatie: hoe lang je het werk van AI blijft nakijken"></video>
+  <figcaption>Hoe lang je alles blijft nakijken, hangt af van hoeveel je nog moet aanpassen.</figcaption>
+</figure>
+
 En alles wat je leert, neem je mee als inzichten voor een volgende project. Zo gaat het ook telkens sneller.
 
 Toch liever wat hulp om van start te gaan? Ontdek [hoe wij werken](/#aanpak). Na een eerste project samen ben je er misschien wel volledig klaar voor. 

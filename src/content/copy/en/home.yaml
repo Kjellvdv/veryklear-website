@@ -48,12 +48,36 @@ method:
       We call a few of your best customers and ask why they work with you. That
       gives you a clear picture of your ideal customer, of what you promise them
       and of what sets you apart from the competition.
+    doc:
+      kind: quotes
+      label: "Example: an accounting firm"
+      title: Three calls with customers
+      items:
+      - '"They ==call me== before I even see that something is off."'
+      - '"We ==speak every quarter==. My last accountant never did that."'
+      - '"I ==hear it from them==, and not from the tax office."'
+      sum: "What keeps coming back: they call before there's a problem."
   - title: Context
     benefit: Everyone on your team tells the same story, and so does AI.
     body: >-
       We put what your customers say on paper, together with how you sound and a
       few of your best texts as examples. Your team can work from it when they
       write something, and you can give it to ChatGPT or Copilot too.
+    doc:
+      kind: sheet
+      label: "Example: an accounting firm"
+      title: Your story on one page
+      items:
+      - label: For whom
+        text: Owners of growing companies
+      - label: Promise
+        text: We call you before there's a problem.
+      - label: Voice
+        text: Plain and short, the way you'd say it
+      - label: Example
+        text: The email about the VAT return that customers forwarded
+      - label: Never say
+        text: ~~one-stop shop~~, ~~tailor-made~~, ~~full service~~
   - title: Writing
     benefit: The very first draft is already about your company.
     body: >-
@@ -61,11 +85,32 @@ method:
       could fit any company. That's why we first give it what we put on paper about yours.
       Only then does AI write a first draft of your blog post, your case study or
       your presentation.
+    doc:
+      kind: draft
+      label: "Example: first draft, written by AI"
+      title: What does an accountant do when your numbers drop?
+      items:
+      - text: A good accountant calls before you notice it yourself, so you still have time to change something.
+        source: Call 1
+      - text: That's why we go through your numbers together every month, even when all is well.
+        source: Call 2
+      - text: We're the trusted partner for every business.
+      sum: The last line has no source, and the review picks that up.
   - title: Review
     benefit: You know that every text fits your company.
     body: >-
       We read every text. First we check that it fits your positioning and your
       voice, and then that every claim matches its source.
+    doc:
+      kind: review
+      label: "Example: the same text, reviewed"
+      title: What does an accountant do when your numbers drop?
+      items:
+      - text: A good accountant calls before you notice it yourself, so you still have time to change something.
+      - text: That's why we go through your numbers together ~~every month~~ ==every quarter==, even when all is well.
+        note: "The customer said: every quarter."
+      - text: ~~We're the trusted partner for every business.~~
+        note: Doesn't sound like you, so it goes.
   - title: Getting found
     # No promise about results in Google or in AI answers.
     benefit: Buyers who search on Google or ask ChatGPT find a clear answer on your site.
@@ -74,6 +119,15 @@ method:
       who can supply it. We write pages that answer those questions, with the same
       information about your company everywhere. That helps Google and AI tools
       understand who you are and what you do.
+    doc:
+      kind: answer
+      label: "Example: someone searches, and finds your website"
+      question: What does an accountant do when your numbers drop?
+      title: What does an accountant do when your numbers drop?
+      items:
+      - text: ==A good accountant calls before you notice it yourself==, so you still have time to change something.
+      - text: That's why we go through your numbers together every quarter, even when all is well.
+      sum: Your customer's question is the title, with the answer right under it.
 
 content_types:
   title: Content is anything you can send a customer

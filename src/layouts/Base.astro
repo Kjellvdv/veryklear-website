@@ -64,6 +64,7 @@ const org = {
         : <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href} />}
     {!noindex && alternates && Object.entries(alternates).map(([code, href]) => <link rel="alternate" hreflang={code} href={new URL(href, Astro.site).href} />)}
     {!noindex && alternates && <link rel="alternate" hreflang="x-default" href={new URL(alternates.en, Astro.site).href} />}
+    <slot name="head" />
     <script type="application/ld+json" set:html={JSON.stringify(org)} />
   </head>
   <body>

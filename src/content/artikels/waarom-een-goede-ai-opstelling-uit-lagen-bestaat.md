@@ -42,6 +42,11 @@ Elke nieuwe sessie heeft duidelijke grenzen over het betreffende bedrijf. Per vr
 
 Veranderen er toch dingen, dan pas je de richtlijnen van het bedrijf aan. In principe, gebeurt dat ook zo goed als automatisch, maar dat is iets voor een volgende keer.
 
+<figure class="explainer">
+  <video src="/artikels/video/waar-hoort-deze-regel.mp4" poster="/artikels/video/waar-hoort-deze-regel.jpg" width="840" height="1050" muted loop playsinline controls preload="none" aria-label="Animatie: in welke laag een nieuwe regel thuishoort"></video>
+  <figcaption>Krijgt je AI een nieuwe regel, dan wijzen vier vragen je de juiste laag.</figcaption>
+</figure>
+
 ## Hoe ga je zelf aan de slag met deze structuur?
 
 Begin onderaan. Schrijf op wat altijd moet gelden voor je zaak en jezelf. Hou het kort want dit bestand (bv. Claude.md) wordt altijd geladen. Hoe meer info, hoe groter de kans dat er iets over het hoofd gezien wordt.

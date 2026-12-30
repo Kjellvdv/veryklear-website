@@ -7,7 +7,7 @@ meta:
   description: We call three to five of your customers, work out why they chose you, and teach your team to turn that into content. €8,000 fixed price, excl. VAT.
 
 # Which blocks the page shows, in this order (src/components/ServicePage.astro).
-sections: [when, steps, price, fit, faq]
+sections: [when, story, steps, price, fit, faq]
 
 hero:
   label: Sprint
@@ -24,6 +24,32 @@ when:
   - Everyone in your company tells your story a little differently.
   - You use ChatGPT or Copilot, but a competitor could have published the same text.
   - You want to keep your marketing in your own hands.
+
+# Loose notes that become one page while you scroll. See the note in sprint.yaml.
+story:
+  before: Today, your story is all over the place.
+  after: Soon, it fits on one page.
+  label: "Example: an accounting firm"
+  title: Your story on one page
+  items:
+  - label: For whom
+    source: Old website
+    text: Owners of growing companies
+  - label: Proof
+    source: Email from a customer
+    text: You called before I saw it myself
+  - label: Offer
+    source: Proposal
+    text: One fixed fee per month
+  - label: Promise
+    source: Old flyer
+    text: On the phone every quarter
+  - label: Voice
+    source: Newsletter
+    text: Tell it like it is
+  - label: Never say
+    source: Sticky note
+    text: One-stop shop, full service
 
 steps:
   title: How does a Sprint work?

@@ -12,7 +12,7 @@ meta:
   description: We bellen drie tot vijf van je klanten, werken uit waarom ze voor jou kozen, en leren je team daar zelf content mee te maken. €8.000 vaste prijs, excl. btw.
 
 # Which blocks the page shows, in this order (src/components/ServicePage.astro).
-sections: [when, steps, price, fit, faq]
+sections: [when, story, steps, price, fit, faq]
 
 hero:
   label: Sprint
@@ -29,6 +29,33 @@ when:
   - Iedereen in je bedrijf vertelt je verhaal een beetje anders.
   - Jullie gebruiken ChatGPT of Copilot, maar de teksten zouden ook van een concurrent kunnen zijn.
   - Je wil je marketing in eigen handen houden.
+
+# Loose notes that become one page while you scroll. An invented accountancy office, the same
+# one as in the documents on the home page. Always six items.
+story:
+  before: Je verhaal zit nu overal.
+  after: En straks op één pagina.
+  label: "Voorbeeld: een boekhoudkantoor"
+  title: Je verhaal op één pagina
+  items:
+  - label: Voor wie
+    source: Oude website
+    text: Zaakvoerders van groeiende kmo's
+  - label: Bewijs
+    source: Mail van een klant
+    text: Jullie belden voor ik het zelf zag
+  - label: Aanbod
+    source: Offerte
+    text: Een vast bedrag per maand
+  - label: Belofte
+    source: Oude flyer
+    text: Elk kwartaal aan de telefoon
+  - label: Toon
+    source: Nieuwsbrief
+    text: Zeggen waar het op staat
+  - label: Niet zeggen
+    source: Post-it
+    text: Ontzorgen, totaalaanpak
 
 steps:
   title: Hoe verloopt een Sprint?

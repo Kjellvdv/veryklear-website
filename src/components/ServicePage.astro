@@ -9,7 +9,9 @@
 // a page that exists in both languages).
 import Base from '../layouts/Base.astro';
 import Hero from './Hero.astro';
+import Checklist from './Checklist.astro';
 import Steps from './Steps.astro';
+import StoryScene from './StoryScene.astro';
 import Faq from './Faq.astro';
 import CtaFinal from './CtaFinal.astro';
 import ArticleCard from './ArticleCard.astro';
@@ -57,10 +59,14 @@ const closing = c.sections.includes('price') ? 'paper' : 'grad';
       <section class={block}>
         <div class="wrap">
           <div class="s-head"><h2 class="h-section">{c.when.title}</h2></div>
-          <div class="grid-2 when">{c.when.items.map((w) => <div class="when-item">{w}</div>)}</div>
+          {c.when.advice
+            ? <Checklist copy={c.when} action={action} booking={site.booking_page} />
+            : <div class="grid-2 when">{c.when.items.map((w) => <div class="when-item">{w}</div>)}</div>}
         </div>
       </section>
     );
+
+    if (s === 'story') return <StoryScene copy={c.story} />;
 
     if (s === 'difference') return (
       <section class={block}>

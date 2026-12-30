@@ -1,0 +1,70 @@
+---
+// Loose notes that gather into one page while you scroll (Kjell, 2026-12-30). A block of
+// the service pages: `story` in a copy file's sections list. One per site is enough, so it
+// sits on Sprint, whose first two steps are exactly this.
+//
+// The section grows taller than the screen and its content sticks once the script adds
+// .is-live, so only with motion allowed. Everywhere else you simply see the finished page.
+// copy: { before, after, title, label, items: [{ label, source, text }] }, six items: the
+// starting spots of the notes are in src/scripts/story-scene.js.
+const { copy } = Astro.props;
+---
+
+<section class="story" data-story>
+  <div class="story-stage">
+    <div class="wrap story-grid">
+      <h2 class="h-page story-say"><span class="story-before">{copy.before}</span>{' '}<span class="story-after">{copy.after}</span></h2>
+      <div class="story-page">
+        <i aria-hidden="true"></i>
+        <div class="story-head">
+          <p class="muted">{copy.label}</p>
+          <h3 class="h-card">{copy.title}</h3>
+        </div>
+        <dl>
+          {copy.items.map((n) => (
+            <div>
+              <dt>{n.label}</dt>
+              <dd><small aria-hidden="true">{n.source}</small>{n.text}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  import '../scripts/story-scene.js';
+</script>
+
+<style>
+  .story{background:var(--ink);color:#fff;margin-bottom:104px}
+  .story-stage{display:flex;align-items:center;padding:88px 0;overflow:hidden}
+  .story-grid{width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:center}
+  .story-say span{display:block}
+  .story-page{position:relative;background:#fff;color:var(--ink);border-radius:var(--radius-card);padding:28px 32px}
+  .story-page > i{display:none;position:absolute;inset:-1px;background:var(--ink);pointer-events:none}
+  .story-head .muted{font-size:.85rem}
+  .story-head h3{margin:2px 0 16px}
+  .story-page dl{margin:0}
+  .story-page dl div{display:grid;grid-template-columns:108px 1fr;gap:14px;align-items:center;min-height:60px;border-top:1px solid var(--line)}
+  .story-page dt{color:var(--red-deep);font-weight:700;font-size:.92rem}
+  .story-page dd{position:relative;z-index:2;width:fit-content;margin:0 0 0 -14px;padding:9px 14px;border-radius:9px;font-weight:600;line-height:1.35}
+  .story-page small{display:none;overflow:hidden;font-size:.82rem;color:var(--red-deep)}
+
+  .story.is-live{height:280vh}
+  .is-live .story-stage{position:sticky;top:0;height:100vh;height:100svh;min-height:600px;padding:0}
+  .is-live .story-say{display:grid}
+  .is-live .story-say span{grid-area:1/1;will-change:opacity}
+  .is-live .story-page > i,.is-live .story-page small{display:block}
+  .is-live .story-page dd{will-change:transform}
+  @media (max-width:860px){
+    .story{margin-bottom:72px}
+    .story-grid{grid-template-columns:minmax(0,1fr);gap:26px}
+    .story-page{padding:20px 20px 12px}
+    .story-page dl div{grid-template-columns:88px 1fr;gap:10px;min-height:56px}
+    .story.is-live{height:230vh}
+    .story-page dt{font-size:.86rem}
+    .story-page dd{font-size:.93rem}
+  }
+</style>

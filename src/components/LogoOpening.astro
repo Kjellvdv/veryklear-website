@@ -1,0 +1,39 @@
+---
+// The opening of the home page: the strokes of the monogram slide into place and you fly
+// through them into the red hero (Kjell, 2026-12-30). It plays for someone who arrives
+// from elsewhere, not on a click inside the site, a reload or the back button, and never
+// with reduced motion. public/opening.js decides that before the first paint and remembers
+// nothing on the visitor's device. Without it, this block stays hidden.
+// Timing in one place: the strokes 0 to .85s, the flight .95 to 1.5s, gone at 1.9s.
+---
+
+<div class="opening" id="opening" aria-hidden="true">
+  <svg viewBox="143 111 456.6 163" focusable="false">
+    <defs><linearGradient id="opening-red" gradientUnits="userSpaceOnUse" x1="143" y1="111" x2="600" y2="274"><stop stop-color="#e23b5b" /><stop offset="1" stop-color="#c8102e" /></linearGradient></defs>
+    <g fill="url(#opening-red)">
+      <path d="M461.69,110.98l-34.36,60.7-48.43,85.53-9.52,16.81h-68.74l34.36-60.7,43.77-77.31c8.76-15.47,25.16-25.03,42.94-25.03h39.97Z"/>
+      <path d="M358.49,110.97c-11.46,20.24-22.93,40.48-34.38,60.72-16.04,28.29-32.05,56.6-48.09,84.91-6.1,10.76-17.53,17.42-29.9,17.42h-28.68c-12.37,0-23.8-6.66-29.9-17.42-13.89-24.55-27.79-49.09-41.68-73.62-3.96-7-3.96-15.57,0-22.57l28-49.43h68.75l-28.01,49.43c-3.97,7-3.97,15.57,0,22.58,5.73,10.11,11.46,20.23,17.18,30.34l.02-.02c7.87-13.87,15.71-27.75,23.56-41.61,11.46-20.24,22.93-40.48,34.38-60.72h68.75Z"/>
+      <path d="M498.05,175.19l-1.99-3.51h-68.74c14.32,25.29,28.64,50.59,42.97,75.88,9.26,16.35,26.6,26.46,45.39,26.46h38.33c-18.65-32.94-37.3-65.89-55.95-98.83Z"/>
+      <path d="M515.59,137.18l-19.53,34.5h68.73l34.37-60.71h-38.62c-18.61,0-35.78,10.01-44.95,26.21Z"/>
+    </g>
+  </svg>
+</div>
+
+<style is:global>
+  .opening{display:none}
+  /* Black from the very first paint, before the block itself has arrived. */
+  html.is-opening body::before{content:"";position:fixed;inset:0;z-index:98;background:var(--ink);animation:opening-cut 0s linear 1.6s forwards}
+  html.is-opening .opening{position:fixed;inset:0;z-index:99;display:grid;place-items:center;overflow:hidden;pointer-events:none;animation:opening-fade .28s linear 1.62s forwards}
+  .opening svg{width:min(62vw,560px);max-width:none;overflow:visible}
+  .opening g{transform-origin:382.6px 190px;animation:opening-fly .55s linear .95s both}
+  .opening path{animation:opening-slide .6s cubic-bezier(.16,1,.3,1) both}
+  .opening path:nth-child(1){--x:560px;--y:-990px;animation-delay:.05s}
+  .opening path:nth-child(2){--x:-560px;--y:990px;animation-delay:.12s}
+  .opening path:nth-child(3){--x:560px;--y:990px;animation-delay:.19s}
+  .opening path:nth-child(4){--x:560px;--y:-990px;animation-delay:.25s}
+  @keyframes opening-slide{from{transform:translate(var(--x),var(--y))}}
+  /* Steps of a growing zoom: a plain ease from 1 to 90 would jump at the start. */
+  @keyframes opening-fly{0%{transform:scale(1)}20%{transform:scale(1.03)}40%{transform:scale(1.25)}55%{transform:scale(1.9)}70%{transform:scale(4)}80%{transform:scale(9)}90%{transform:scale(26)}100%{transform:scale(90)}}
+  @keyframes opening-cut{to{visibility:hidden}}
+  @keyframes opening-fade{to{opacity:0;visibility:hidden}}
+</style>

@@ -2,6 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import ArticleCard from '../../../components/ArticleCard.astro';
+import InkFigure from '../../../components/InkFigure.astro';
 import { getArticles, readingMinutes, formatDate, PILLAR_SLUG, pillarArticlesUrl } from '../../../lib/articles.js';
 import { getCopy } from '../../../lib/copy.js';
 
@@ -48,9 +49,7 @@ const related = [
   <section class="block block-first">
     <div class="wrap article-layout">
       <article class="article-body article-main">
-        {post.data.image && (
-          <figure class="article-figure"><img src={post.data.image} alt={post.data.image_alt} /></figure>
-        )}
+        {post.data.image && <InkFigure src={post.data.image} alt={post.data.image_alt} />}
         <Content />
         <div class="card card-grad cut inline-cta">
           <div class="grain"></div>
@@ -98,3 +97,7 @@ const related = [
     </section>
   )}
 </Base>
+
+<script>
+  import '../../../scripts/explainers.js';
+</script>

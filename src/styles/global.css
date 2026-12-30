@@ -452,6 +452,10 @@ section.block-follow{padding-top:0;scroll-margin-top:32px}
 .article-body .testimonial figcaption span{color:var(--muted)}
 .article-body .case-media{margin:32px 0 0}
 .article-body .case-media video{display:block;width:100%;max-width:420px;height:auto;margin:0 auto;border-radius:var(--radius-card);background:#071102}
+/* Short animation inside an artikel, playing in view (src/scripts/explainers.js). */
+.article-body .explainer{margin:32px 0}
+.article-body .explainer video{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;border-radius:var(--radius-card);background:var(--red-deep)}
+.article-body .explainer figcaption{max-width:440px;margin:12px auto 0;font-size:.92rem;line-height:1.5;color:var(--muted)}
 .article-body .kit-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .article-body .kit{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-card);padding:22px 22px 20px}
 .article-body .kit-n{display:block;font-size:1.5rem;font-weight:500;line-height:1;color:var(--red-light)}

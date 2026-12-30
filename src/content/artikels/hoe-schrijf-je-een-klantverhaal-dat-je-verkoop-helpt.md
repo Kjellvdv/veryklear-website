@@ -56,3 +56,8 @@ Een klankverhaal is net zo duidelijk en je hoeft er niemand voor lastig te valle
 Kies één tevreden klant over wie je veel data hebt. Waarom zijn ze bij jou komen aankloppen? Wat was hun uitdaging? Hoe is de samenwerking verlopen? Wat was het resultaat?
 
 Een citaat heb je niet meteen nodig. Dat krijg je wel wanneer je het verhaal voorlegt. En zelfs al willen ze het niet publiceren, dan nog heb je er goed aan gedaan om de goede samenwerking nog eens duidelijk voor hen op papier te zetten. Dat appreciëren ze sowieso.
+
+<figure class="explainer">
+  <video src="/artikels/video/klant-zegt-nee.mp4" poster="/artikels/video/klant-zegt-nee.jpg" width="840" height="1050" muted loop playsinline controls preload="none" aria-label="Animatie: wat je doet als een klant zijn verhaal liever niet online ziet"></video>
+  <figcaption>Zegt je klant nee, of ja zonder zijn naam? Ook dan kan je het verhaal gebruiken.</figcaption>
+</figure>
