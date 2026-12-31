@@ -221,14 +221,14 @@ tiers:
 # dates too fast (Kjell, 2026-12-23).
 proof:
   # Founder and B2B marketer with years of experience, not tied to Willow alone (Kjell, 2026-12-29).
-  # Facts: kjellvandevyvere/gtm/messaging.yml, facts_for_bios. Freelance since 2019, never "zeven jaar".
+  # Facts: kjellvandevyvere/gtm/messaging.yml, facts_for_bios. Since 2019, never "zeven jaar", and not "freelancer" here: this is an agency's site (Kjell, 2026-12-31).
   title: Wie zit er achter Very Klear?
   intro: >-
     Kjell Vandevyvere is de oprichter van Very Klear en je vaste aanspreekpunt.
-    Hij is B2B-marketeer en werkt al sinds 2019 als freelancer.
+    Hij doet al sinds 2019 marketing voor B2B-bedrijven.
   body: >-
-    In die jaren bouwde hij de marketing van een start-up van nul op, en hij
-    werkte ook mee in de marketing van gevestigde softwarebedrijven.
+    Zo bouwde hij de marketing van een start-up van nul op, en hij werkte ook mee
+    bij gevestigde softwarebedrijven.
   person: Kjell Vandevyvere
   role: Oprichter van Very Klear
   clients:
