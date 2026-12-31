@@ -13,7 +13,7 @@ hero:
   label: Sprint
   title_html: Find out why customers choose you, and turn it into your own content.
   lead: First we call a few of your customers and work out why they went with you. Then we teach your team to turn that into content, in the AI tool you already use.
-  button_primary: Book a strategy session
+  button_primary: Book an intro call
   button_secondary: See how it works
   secondary: steps
 
@@ -69,7 +69,7 @@ price:
   label: Fixed price
   amount: €8,000 excl. VAT
   text: That covers everything above, from the customer calls to the month of questions afterwards.
-  button: Book a strategy session
+  button: Book an intro call
 
 fit:
   yes_title: A good fit if

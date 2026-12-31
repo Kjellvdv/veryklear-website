@@ -17,10 +17,12 @@ export async function ogPages() {
   const homeEn = await getCopy('en/home');
   const partners = await getCopy('partners');
   const contact = await getCopy('contact');
+  const contactEn = await getCopy('en/contact');
   const artikels = await getCopy('artikels');
   const privacy = await getCopy('privacy');
   const notFound = await getCopy('404');
-  const sessie = await getCopy('strategiesessie');
+  const booking = await getCopy('kennismaking');
+  const bookingEn = await getCopy('en/intro-call');
   const workshop = await getCopy('ai-marketing-workshop');
 
   const pages = [
@@ -28,7 +30,9 @@ export async function ogPages() {
     { path: '/en', title: plain(homeEn.hero.title_html), label: 'B2B content marketing' },
     { path: '/partners', title: plain(partners.hero.title_html), label: 'Partners' },
     { path: '/contact', title: contact.form.title, label: 'Contact' },
-    { path: '/strategiesessie', title: sessie.intro.title, label: 'Strategiesessie' },
+    { path: '/en/contact', title: contactEn.form.title, label: 'Contact' },
+    { path: '/kennismaking', title: booking.intro.title, label: 'Kennismaking' },
+    { path: '/en/intro-call', title: bookingEn.intro.title, label: 'Intro call' },
     { path: '/ai-marketing-workshop', title: plain(workshop.hero.title_html), label: 'AI-marketingworkshop' },
     { path: '/artikels', title: artikels.overview.title, label: 'Eén idee per artikel' },
     { path: '/privacy', title: privacy.hero.title, label: 'Privacy' },

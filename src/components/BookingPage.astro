@@ -1,22 +1,30 @@
 ---
-// Booking page with our own scheduler (Tempo) embedded. Every "Plan een
-// strategiesessie" button on the site points here. Copy lives in
-// src/content/copy/strategiesessie.yaml; the booking addresses in site.yaml.
+// Booking page in both languages, with our own scheduler (Tempo) embedded:
+// /kennismaking and /en/intro-call. Every booking button on the site points here.
+// Copy lives in src/content/copy/kennismaking.yaml and en/intro-call.yaml; the
+// booking addresses in site.yaml and en/site.yaml.
 // No hero, like contact (Kjell, 2026-10-14): it opens straight on the calendar.
 import Base from '../layouts/Base.astro';
 import { getCopy } from '../lib/copy.js';
 
-const c = await getCopy('strategiesessie');
-const { booking_url, booking_embed } = await getCopy('site');
+const { lang = 'nl' } = Astro.props;
+const en = lang === 'en';
+const alternates = { nl: '/kennismaking', en: '/en/intro-call' };
+const c = await getCopy(en ? 'en/intro-call' : 'kennismaking');
+const { booking_url, booking_embed } = await getCopy(en ? 'en/site' : 'site');
 ---
 
-<Base title={c.meta.title} description={c.meta.description} path="/strategiesessie">
+<Base title={c.meta.title} description={c.meta.description} path={alternates[lang]} lang={lang} alternates={alternates}>
   <section class="block" style="padding-top:72px">
     <div class="wrap booking-grid">
       <div class="card card-paper booking-card">
         <div class="booking-head">
           <h1 class="h-section" style="font-size:1.6rem">{c.intro.title}</h1>
           <p class="muted" style="margin-top:8px">{c.intro.lead}</p>
+          <div class="booking-host">
+            <img src="/kjell-photo.jpg" alt="" width="64" height="64" />
+            <p><b>{c.host.name}</b><span class="muted">{c.host.role}</span></p>
+          </div>
         </div>
         <div class="booking-embed">
           <iframe class="booking-frame" src={booking_embed} title={c.frame_title} loading="lazy"></iframe>
@@ -31,7 +39,7 @@ const { booking_url, booking_embed } = await getCopy('site');
           <h2 class="h-card" style="font-size:1.3rem">{c.side.title}</h2>
           <ul>{c.side.points.map((p) => <li>{p}</li>)}</ul>
           <p style="margin-top:24px;font-weight:600">{c.side.question}</p>
-          <a class="link-arrow" href="/contact" style="margin-top:6px">{c.side.question_link}</a>
+          <a class="link-arrow" href={en ? '/en/contact' : '/contact'} style="margin-top:6px">{c.side.question_link}</a>
         </div>
       </aside>
     </div>

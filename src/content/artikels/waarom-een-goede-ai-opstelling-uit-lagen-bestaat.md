@@ -55,4 +55,4 @@ Daarna zou ik focussen op [schrijfrichtlijnen voor je eigen stijl](/artikels/ai/
 
 Vervolgens bouw je skills en ga je manueel testen. Als alles op punt staat, kan je taken beginnen automatiseren.
 
-Klinkt dat wat te ingewikkeld, dan leg ik het je graag uit in een [strategiesessie](/strategiesessie). 
+Klinkt dat wat te ingewikkeld, dan leg ik het je graag uit tijdens een [kennismaking](/kennismaking). 

@@ -22,7 +22,7 @@ hero:
     Wij nemen de contentmarketing over van ambitieuze kmo's. We vertrekken van
     je positionering, AI schrijft een eerste versie, en we lezen alles na voor
     het online gaat.
-  button_primary: Plan een strategiesessie
+  button_primary: Plan een kennismaking
   button_secondary: Bekijk hoe we werken
 
 audience:
@@ -328,10 +328,10 @@ faq:
   # The only mention of social media on this page (Kjell, 2026-12-23).
   - q: Doen jullie ook sociale media?
     a: Ja, als deel van een groter plan. Daarvoor werken we met partners.
-  # "Gratis" is said here and nowhere else on the site (Kjell, 2026-12-29).
-  - q: Wat kost de strategiesessie?
+  # "Gratis" is also said on /kennismaking and /contact (Kjell, 2026-12-31).
+  - q: Wat kost een kennismaking?
     a: >-
-      Niets, want die eerste sessie is gratis. We leren elkaar kennen en bekijken
+      Niets, want dat eerste gesprek is gratis. We leren elkaar kennen en bekijken
       samen waar je marketing nu staat en wat er kan.
 
 # Closing red block. Leave out to use the default from site.yaml.

@@ -1,0 +1,40 @@
+# Booking page (www.veryklear.com/kennismaking). English version: en/intro-call.yaml.
+# The calendar itself is our own scheduler (Tempo), embedded below the intro; its
+# addresses are `booking_url` and `booking_embed` in site.yaml.
+# Was /strategiesessie until 2026-12-31. The page says it's free, and the conversation
+# is about getting to know each other (Kjell, 2026-12-31). Never a struck-through price.
+
+meta:
+  title: Plan een kennismaking | Very Klear Marketing Agency
+  description: Plan een gratis kennismaking van een halfuur met Very Klear. Je vertelt waar je mee bezig bent, en samen bekijken we of we bij elkaar passen.
+
+# Title and intro at the top of the calendar card (the page has no hero).
+intro:
+  title: Plan een gratis kennismaking
+  lead: Een halfuurtje online om elkaar te leren kennen, en daarna zit je nergens aan vast. Kies een moment dat je past.
+
+# Who the visitor will talk to. The copy says "we" everywhere else, but here Kjell's name
+# and photo help someone decide to book (Kjell, 2026-12-31).
+host:
+  name: Je spreekt met Kjell Vandevyvere
+  role: Oprichter van Very Klear, freelance marketeer sinds 2019
+
+side:
+  title: Wat je mag verwachten
+  points:
+  - Je vertelt over je bedrijf en waar je naartoe wil
+  - We denken mee over wat er kan
+  - Je houdt er sowieso een paar ideeën aan over
+  - Je hoort het ook als we je niet kunnen helpen
+  question: Liever gewoon een vraag stellen?
+  question_link: Stuur een bericht →
+
+# Read out by screen readers for the calendar frame.
+frame_title: Agenda om een kennismaking in te plannen
+# On small screens the calendar is not framed: a button opens the booking
+# page itself, which has more room there.
+open_button: Kies een moment
+
+# Shown if the calendar can't load (blocked frame, no connection).
+fallback: Lukt het niet om de agenda te laden? Open ze dan rechtstreeks.
+fallback_link: Open de agenda →

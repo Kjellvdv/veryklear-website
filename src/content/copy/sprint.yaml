@@ -18,7 +18,7 @@ hero:
   label: Sprint
   title_html: Weet waarom klanten voor jou kiezen, en maak daar zelf content van.
   lead: We bellen eerst een paar van je klanten en werken uit waarom ze met jou in zee gaan. Daarna leren we je team om daar zelf content van te maken, met de AI-tool die jullie al gebruiken.
-  button_primary: Plan een strategiesessie
+  button_primary: Plan een kennismaking
   button_secondary: Bekijk hoe het verloopt
   secondary: steps
 
@@ -75,7 +75,7 @@ price:
   label: Vaste prijs
   amount: €8.000 excl. btw
   text: Alles hierboven zit in die prijs. Volgde je binnen de drie maanden ervoor onze AI-marketingworkshop, dan trekken we wat je daarvoor betaalde ervan af.
-  button: Plan een strategiesessie
+  button: Plan een kennismaking
 
 fit:
   yes_title: Past goed als

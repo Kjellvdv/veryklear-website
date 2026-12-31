@@ -17,7 +17,7 @@ hero:
   label: In-house
   title_html: Je marketing uitbesteden<br />aan een freelance head of marketing.
   lead: We draaien een tot drie dagen per week mee in je bedrijf en nemen de marketing over die je nu zelf doet. We beginnen bij je positionering, bouwen daar een systeem rond en maken ook de content. We lezen alles na voor het online gaat.
-  button_primary: Plan een strategiesessie
+  button_primary: Plan een kennismaking
   button_secondary: Vergelijk met een Sprint
   secondary: compare
 
@@ -105,8 +105,8 @@ transformation:
 
 mid_cta:
   title: Benieuwd wat een dag per week voor jou kan doen?
-  text: In een strategiesessie bekijken we samen waar je marketing nu staat en of een vaste samenwerking de juiste vorm is.
-  button: Plan een strategiesessie
+  text: Tijdens een kennismaking bekijken we samen waar je marketing nu staat en of een vaste samenwerking de juiste vorm is.
+  button: Plan een kennismaking
 
 # Two identical columns, same rows. No "recommended" badge: both paths weigh the same.
 compare:
@@ -172,8 +172,8 @@ faq:
   - q: Wat gebeurt er met onze klantgegevens?
     a: Jij beslist wat er in de AI-tools gaat. Voor marketing hebben we meestal geen vertrouwelijke gegevens nodig, en als we toch met klantgegevens werken, kunnen we ze eerst anoniem maken.
   - q: Wat kost een freelance head of marketing?
-    a: Vanaf €3.000 per maand, excl. btw, voor een dag per week. Kies je voor twee of drie dagen, dan spreken we na de strategiesessie een vaste maandprijs af.
+    a: Vanaf €3.000 per maand, excl. btw, voor een dag per week. Kies je voor twee of drie dagen, dan spreken we na de kennismaking een vaste maandprijs af.
 
 cta:
   heading: Even testen of er een match is?
-  body: Plan een strategiesessie.
+  body: Dat weten we na een gratis gesprek van een halfuurtje.

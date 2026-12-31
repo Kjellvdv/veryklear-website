@@ -26,12 +26,13 @@ Yaml12Loader.add_implicit_resolver(
 
 ROOT = Path(__file__).resolve().parent.parent / "src/content/copy"
 PAGES = [
-    ("home", "/"), ("in-house", "/in-house"), ("sprint", "/sprint"), ("studio", "/studio"), ("partners", "/partners"), ("strategiesessie", "/strategiesessie"),
+    ("home", "/"), ("in-house", "/in-house"), ("sprint", "/sprint"), ("studio", "/studio"), ("partners", "/partners"), ("kennismaking", "/kennismaking"),
     ("ai-marketing-workshop", "/ai-marketing-workshop"),
     ("contact", "/contact"), ("artikels", "/artikels"), ("privacy", "/privacy"), ("404", "(404)"),
     ("case-study", "/cases/..."),
     ("site", "nav, footer, closing block"),
     ("en/home", "/en"), ("en/in-house", "/en/in-house"), ("en/sprint", "/en/sprint"), ("en/studio", "/en/studio"),
+    ("en/contact", "/en/contact"), ("en/intro-call", "/en/intro-call"),
     ("en/case-study", "/en/case-studies/..."), ("en/site", "English nav, footer, closing block"),
 ]
 SKIP = {"href", "sections", "secondary", "slugs", "keys", "booking_url", "booking_embed", "booking_page", "email", "vat_number"}

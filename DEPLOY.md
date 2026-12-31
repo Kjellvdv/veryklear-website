@@ -60,7 +60,7 @@ MX records for both domains stay on SiteGround, so `kjell@veryklear.be` keeps wo
 1. Merge the `railway` branch to `main`. GitHub Pages keeps serving the last build
    on the apex until step 6.
 2. Create the Railway service as above. Let it build. Open the
-   `*.up.railway.app` address: pages, `/strategiesessie` with the calendar and a
+   `*.up.railway.app` address: pages, `/kennismaking` with the calendar and a
    clean console, `/numeros` with the password.
 3. Phone on mobile data plus laptop on wifi, then `/numeros` → 2 visitors, and
    `/numeros/whoami` shows your own address in `ip`. If it shows Railway's, the

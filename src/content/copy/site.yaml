@@ -2,15 +2,15 @@
 # Same rules as the page files: change the text after the colon, keep the indentation.
 
 # Our own scheduler: a booking link in Tempo (~/Projects/tempo), embedded on
-# /strategiesessie since it replaced Google Calendar (Kjell, 2026-12-24). It sets no
-# cookies. Every "Plan een strategiesessie" button goes to that page. The link's name, length and hours are edited in Tempo, under Settings.
+# /kennismaking since it replaced Google Calendar (Kjell, 2026-12-24). It sets no
+# cookies. Every "Plan een kennismaking" button goes to that page. The link's name, length and hours are edited in Tempo, under Settings.
 # booking_url opens the page itself; booking_embed is the same page made to fit the card.
 booking_url: https://clndr.kjellv.com/book/veryklear?lang=nl
 booking_embed: https://clndr.kjellv.com/book/veryklear?lang=nl&embed=1
-booking_page: /strategiesessie
+booking_page: /kennismaking
 
 nav:
-  cta: Plan een strategiesessie
+  cta: Plan een kennismaking
   menu_button: Menu
   # The menu items themselves (Aanpak, In-house, ...) live in src/components/Nav.astro,
   # because each one is tied to a page address.
@@ -18,8 +18,8 @@ nav:
 # Default closing red block. A page can override it with its own cta: section.
 cta:
   heading: Even bellen?
-  body: Graag wat meer info? Wil je uitzoeken of het een goede match zal zijn? Of gewoon eens een uurtje sparren over marketing? No problemo.
-  button: Plan een strategiesessie
+  body: Graag wat meer info? Wil je uitzoeken of het een goede match zal zijn? Of gewoon eens een halfuurtje sparren over marketing? No problemo.
+  button: Plan een kennismaking
 
 footer:
   about: Contentmarketing voor ambitieuze kmo's die aan andere bedrijven verkopen. Vanuit Ieper, voor heel Vlaanderen.

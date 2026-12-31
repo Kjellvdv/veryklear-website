@@ -1,14 +1,17 @@
-# Contact page copy (www.veryklear.com/contact).
+# Contact page copy (www.veryklear.com/contact). English version: en/contact.yaml.
 # Change the text after the colon, keep the indentation.
 # The e-mail address, street address and VAT number come from site.yaml (footer).
 
 meta:
   title: Contact | Very Klear Marketing Agency
-  description: Boek een strategiesessie of stuur een bericht naar Very Klear.
+  description: Plan een gratis kennismaking of stuur een bericht naar Very Klear.
 
 form:
   title: Stuur een bericht
   intro: Je krijgt zo snel mogelijk een persoonlijk antwoord.
+  # Only on small screens, where the red card comes after the form.
+  call: Praat je liever?
+  call_link: Plan een gratis kennismaking
   name_label: Naam
   name_placeholder: Voornaam en naam
   company_label: Bedrijf
@@ -34,16 +37,10 @@ form:
   error: Probeer het zo meteen opnieuw, of mail ons rechtstreeks op
   close: Sluiten
 
-# The red card on the right. Never show a price or "gratis" here.
+# The red card on the right. It says that the conversation is free (Kjell, 2026-12-31).
 session:
-  label: De aanbevolen eerste stap
-  title: Strategiesessie
-  body: Een uurtje, en je weet waar je best begint.
-  points:
-  - 60 minuten online overleggen
-  - Een eerste richting waar je mee verder kan
-  - Een concreet voorstel voor een samenwerking
-  - Of een eerlijk 'nee' als er geen match is
+  title: Gratis kennismaking
+  body: Een halfuurtje online om elkaar te leren kennen. Je houdt er een paar ideeën aan over, en je zit daarna nergens aan vast.
   button: Kies een moment
 
 practical:
@@ -58,7 +55,7 @@ after:
   steps:
   - title: Antwoord
     text: Een eerste, persoonlijke reactie op wat je schreef.
-  - title: Strategiesessie
-    text: Een uurtje samen om te verkennen wat je zoekt en of een samenwerking zinvol lijkt.
+  - title: Kennismaking
+    text: Een gratis gesprek van een halfuurtje, over wat je zoekt en of we bij elkaar passen.
   - title: Voorstel
     text: Als we de juiste partij zijn, stellen we een samenwerking voor.

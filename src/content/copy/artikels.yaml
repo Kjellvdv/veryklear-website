@@ -38,8 +38,8 @@ article:
   author: Kjell Vandevyvere
   reading_time: min lezen
   cta_title: Benieuwd wat dit voor jouw zaak betekent?
-  cta_body: Daar is de strategiesessie voor. Een uurtje, over jouw situatie.
-  cta_button: Plan een strategiesessie
+  cta_body: Dat bekijken we graag met je tijdens een kennismaking. Een halfuurtje, over jouw situatie.
+  cta_button: Plan een kennismaking
   cta_more: Bekijk hoe we werken
   toc_label: In dit artikel
   author_label: Geschreven door
@@ -49,4 +49,4 @@ article:
 # Closing block on the overview and pillar pages (white, not red).
 cta:
   heading: Liever praten dan lezen?
-  body: Een uurtje, over jouw zaak in plaats van in het algemeen.
+  body: Een halfuurtje, over jouw zaak in plaats van in het algemeen.

@@ -84,7 +84,7 @@ when:
       href: action
   - from: 12
     text: Zoveel plannen kan je op twee manieren aanpakken. In een Sprint werken we een tot twee maanden nauw samen, en daarna bouwt je team zelf verder. Dat kost €8.000. Bij In-house werken we elke week een tot drie dagen mee, vanaf €3.000 per maand. Prijzen excl. btw, en we bekijken graag samen wat bij je past.
-    button: Plan een strategiesessie
+    button: Plan een kennismaking
     href: booking
     second:
       text: Of vergelijk ze eerst zelf
@@ -162,7 +162,7 @@ faq:
   - q: Wat gebeurt er met onze klantgegevens?
     a: Jij beslist wat er in de tool gaat. Voor marketing hebben we meestal geen vertrouwelijke gegevens nodig, en als je toch met klantgegevens wil werken, maken we ze eerst anoniem.
   - q: Hoe boek ik de workshop?
-    a: Stuur ons een mail met een paar data die je passen. Wil je eerst kennismaken, dan plan je een strategiesessie van een uurtje en bekijken we samen of de dag bij je past.
+    a: Stuur ons een mail met een paar data die je passen. Wil je eerst kennismaken, dan plan je een gratis gesprek van een halfuurtje en bekijken we samen of de dag bij je past.
 
 cta:
   heading: Klaar om je AI te leren hoe jij werkt?

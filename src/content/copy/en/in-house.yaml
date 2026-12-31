@@ -19,7 +19,7 @@ hero:
     That's an experienced marketer who works on your team part-time, for one to
     three days a week. We take over the marketing you do yourself today, decide
     with you what's worth doing, and then we also do the work.
-  button_primary: Book a strategy session
+  button_primary: Book an intro call
   button_secondary: Compare with a Sprint
   secondary: compare
 
@@ -160,7 +160,7 @@ faq:
   - q: How many days do we need?
     a: >-
       Between one and three days a week, depending on what you need. We work that
-      out together in the strategy session.
+      out together on the intro call.
   - q: How much of our own time does it take?
     a: >-
       About half an hour a week, once the first few weeks are behind us. If you like
@@ -180,7 +180,7 @@ faq:
   - q: What does it cost?
     a: >-
       From €3,000 a month, excl. VAT, for one day a week. For two or three days, we
-      agree a fixed monthly price after the strategy session.
+      agree a fixed monthly price after the intro call.
 
 cta:
   heading: Find out if we're a good match

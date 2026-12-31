@@ -133,7 +133,7 @@ button,input,textarea,select{font:inherit}
 .chip-dark:hover{border-color:var(--ink);background:#fff}
 .chip-dark.on{background:var(--grad);color:#fff;border-color:transparent}
 
-/* hero side card on home: the strategiesessie as the first step */
+/* hero side card on home: the kennismaking as the first step */
 /* The standard hero (components/Hero.astro): one height on every page, one
    left-aligned text column capped in width (2026-10-14). */
 .hero-std{padding:88px 0;min-height:580px;display:flex;align-items:center}
@@ -394,7 +394,10 @@ a.next-card:hover .h-card{color:var(--red-deep)}
 
 /* contact */
 .contact-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:20px;align-items:start}
-@media (max-width:900px){.contact-grid{grid-template-columns:1fr}}
+/* Next to the form there is a red card about the call; on small screens it comes after the form, so a line above it says so. */
+.contact-call{display:none;margin-top:6px}
+.contact-call a{color:var(--red-deep);font-weight:600}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr}.contact-call{display:block}}
 .form{display:grid;gap:18px}
 .form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media (max-width:600px){.form .row{grid-template-columns:1fr}}
@@ -514,8 +517,11 @@ footer.site::before{content:"";position:absolute;top:-1px;left:0;right:0;height:
 @media (max-width:900px){.booking-grid{grid-template-columns:1fr}}
 .booking-card{padding:20px;min-height:560px}
 .booking-head{padding:16px 16px 8px}
+.booking-host{display:flex;align-items:center;gap:14px;margin-top:18px}
+.booking-host img{width:64px;height:64px;border-radius:50%;flex:none}
+.booking-host p{margin:0;display:grid;gap:2px;font-size:.93rem;line-height:1.4}
 .booking-frame{display:block;width:100%;height:820px;border:0;background:transparent}
-.booking-open{display:none;margin-top:20px}
+.booking-open{display:none;margin-top:12px;padding:0 16px 12px}
 @media (max-width:900px){.booking-card{min-height:0}.booking-embed,.booking-fallback{display:none}.booking-open{display:block}}
 .booking-fallback{margin-top:16px;font-size:.88rem;text-align:center}
 .booking-fallback a{color:var(--red-deep);font-weight:600}

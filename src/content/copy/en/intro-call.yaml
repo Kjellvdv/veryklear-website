@@ -1,0 +1,30 @@
+# English booking page (www.veryklear.com/en/intro-call). Dutch version: copy/kennismaking.yaml.
+# The calendar's addresses are `booking_url` and `booking_embed` in en/site.yaml.
+
+meta:
+  title: Book an intro call | Very Klear Marketing Agency
+  description: Book a free half-hour intro call with Very Klear. Tell us what you're working on, and we'll find out together whether we're a good match.
+
+intro:
+  title: Book a free intro call
+  lead: Half an hour online to get to know each other, with no obligation afterwards. Pick a time that suits you.
+
+host:
+  name: You'll talk to Kjell Vandevyvere
+  role: Founder of Very Klear, freelance marketer since 2019
+
+side:
+  title: What to expect
+  points:
+  - You tell us about your company and where you want to take it
+  - We look at what's possible for you
+  - You leave with a few ideas to try either way
+  - You'll hear it from us if we can't help
+  question: Just have a question?
+  question_link: Send us a message →
+
+frame_title: Calendar to book an intro call
+open_button: Pick a time
+
+fallback: Is the calendar not loading? You can open it directly.
+fallback_link: Open the calendar →

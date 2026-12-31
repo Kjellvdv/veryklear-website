@@ -1,14 +1,16 @@
 # Menu, footer and booking for the English pages (/en). Dutch version: copy/site.yaml.
 # Contact and legal details aren't repeated here: they come from the Dutch file.
 
-# Opens our own scheduler's English link (Kjell, 2026-12-24), because /strategiesessie
-# is in Dutch.
-booking_page: https://clndr.kjellv.com/book/veryklear-en
+# Our own scheduler's English link, embedded on /en/intro-call like the Dutch one on
+# /kennismaking (2026-12-31). See the note in site.yaml.
+booking_url: https://clndr.kjellv.com/book/veryklear-en
+booking_embed: https://clndr.kjellv.com/book/veryklear-en?embed=1
+booking_page: /en/intro-call
 
 nav:
   home_label: Very Klear, to the home page
   menu_label: Main menu
-  cta: Book a strategy session
+  cta: Book an intro call
   menu_button: Menu
   links:
   - label: How it works
@@ -19,11 +21,13 @@ nav:
     href: /en/in-house
   - label: Case studies
     href: /en#case-studies
+  - label: Contact
+    href: /en/contact
 
 cta:
   heading: Tell us what you're working on
   body: In a casual chat, we'll look at what's possible and whether we're a good match.
-  button: Book a strategy session
+  button: Book an intro call
 
 footer:
   about: Content marketing for ambitious companies that sell to other businesses. Based in Ypres, Belgium.
@@ -46,4 +50,6 @@ footer:
       href: /en/case-studies/willow
     - label: ZYGO case study
       href: /en/case-studies/zygo
+    - label: Contact
+      href: /en/contact
   contact: Contact

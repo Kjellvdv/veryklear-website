@@ -1,0 +1,58 @@
+# English contact page (www.veryklear.com/en/contact). Dutch version: copy/contact.yaml.
+# The e-mail address, street address and VAT number come from the Dutch site.yaml (footer).
+
+meta:
+  title: Get in touch | Very Klear Marketing Agency
+  description: Book a free intro call or send a message to Very Klear.
+
+form:
+  title: Send us a message
+  intro: You'll get a personal reply as soon as possible.
+  # Only on small screens, where the red card comes after the form.
+  call: Would you rather talk?
+  call_link: Book a free intro call
+  name_label: Name
+  name_placeholder: First and last name
+  company_label: Company
+  company_placeholder: Your company's name
+  email_label: Email
+  email_placeholder: you@yourcompany.com
+  topics_label: What's it about?
+  topics:
+  - In-house
+  - Sprint
+  - Studio
+  - Not sure yet
+  message_label: What are you working on?
+  message_placeholder: A few sentences will do. What's going well, and what isn't?
+  message_hint: The more specific you are, the more useful our reply.
+  submit: Send
+  sending: Sending…
+  sent_ok_title: Thank you, your message has been sent.
+  sent_ok: You'll hear from us soon.
+  error_title: That didn't work.
+  error: Please try again in a moment, or email us directly at
+  close: Close
+
+session:
+  title: Free intro call
+  body: Half an hour online to get to know each other. You'll leave with a few ideas, and there's no obligation afterwards.
+  button: Pick a time
+
+practical:
+  label: Details
+  email_label: Email
+  phone_label: Phone
+  address_label: Address
+  country: Belgium
+  vat_label: VAT
+
+after:
+  title: What happens after your message
+  steps:
+  - title: Reply
+    text: A first, personal answer to what you wrote.
+  - title: Intro call
+    text: A free half-hour conversation about what you need and whether we're a good match.
+  - title: Proposal
+    text: If we're the right people for it, we'll suggest a way to work together.

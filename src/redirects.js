@@ -3,6 +3,8 @@
 // (astro.config.mjs), which only matters when dist/ is served by something else.
 // Add new ones here, nowhere else.
 export const REDIRECTS = {
+  // The strategiesessie became a kennismaking (Kjell, 2026-12-31).
+  '/strategiesessie': '/kennismaking',
   // The three services were retired at the relaunch (Kjell, 2026-12-23). The pages are in
   // archive/2026-12-diensten/. The artikel lists under /artikels/<pillar> stay.
   '/diensten': '/',
